@@ -1,4 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { categoryConfig as categoryPalette } from "@/lib/categoryDisplay";
+import { SITE } from "@/lib/site";
 import {
   GraduationCap,
   HandHeart,
@@ -20,7 +22,7 @@ import { opportunities } from "@/lib/opportunities";
 import { formatDeadline, parseLocalDate } from "@/lib/dates";
 import { useSavedOpportunities } from "@/hooks/useSavedOpportunities";
 import { ShareButton } from "@/components/ShareButton";
-import { LogoMark } from "@/components/LogoMark";
+import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 
 const categoryConfig: Record<
@@ -28,58 +30,67 @@ const categoryConfig: Record<
   { bg: string; color: string; Icon: React.ElementType; label: string }
 > = {
   scholarships: {
-    bg: "rgba(29, 78, 216, 0.08)",
-    color: "#1d4ed8",
+    bg: categoryPalette["scholarships"].soft,
+    color: categoryPalette["scholarships"].color,
     Icon: GraduationCap,
     label: "Scholarship",
   },
   volunteering: {
-    bg: "rgba(21, 128, 61, 0.09)",
-    color: "#15803d",
+    bg: categoryPalette["volunteering"].soft,
+    color: categoryPalette["volunteering"].color,
     Icon: HandHeart,
     label: "Volunteering",
   },
   competitions: {
-    bg: "rgba(180, 83, 9, 0.10)",
-    color: "#b45309",
+    bg: categoryPalette["competitions"].soft,
+    color: categoryPalette["competitions"].color,
     Icon: Trophy,
     label: "Competition",
   },
   internships: {
-    bg: "rgba(59, 91, 219, 0.09)",
-    color: "#3451c6",
+    bg: categoryPalette["internships"].soft,
+    color: categoryPalette["internships"].color,
     Icon: Briefcase,
     label: "Internship",
   },
   "summer-programs": {
-    bg: "rgba(234, 88, 12, 0.09)",
-    color: "#c2410c",
+    bg: categoryPalette["summer-programs"].soft,
+    color: categoryPalette["summer-programs"].color,
     Icon: Sun,
     label: "Summer Program",
   },
-  grants: { bg: "rgba(190, 24, 93, 0.08)", color: "#be185d", Icon: Banknote, label: "Grant" },
+  grants: {
+    bg: categoryPalette.grants.soft,
+    color: categoryPalette.grants.color,
+    Icon: Banknote,
+    label: "Grant",
+  },
 };
 
 /* Competitive is demanding, not dangerous — amber, never red (red reads as
    closed/warning). Easy green, Moderate neutral ink. Detail page only. */
 const difficultyColor = (d: string) =>
-  d === "Easy" ? "#15803d" : d === "Competitive" ? "#b45309" : "var(--text-primary)";
+  d === "Easy"
+    ? "#2f6b4f"
+    : d === "Competitive"
+      ? "var(--brand-yellow-text)"
+      : "var(--text-primary)";
 
 export const Route = createFileRoute("/opportunities_/$id")({
   head: ({ params }) => {
     const opp = opportunities.find((o) => o.id === Number(params.id));
     return {
       meta: [
-        { title: opp ? `${opp.name} — Summit Seeker` : "Opportunity — Summit Seeker" },
+        { title: opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}` },
         {
           name: "description",
           content: opp
             ? `${opp.description} Deadline: ${opp.deadline}. Award: ${opp.amount}. Open to: ${opp.eligibility}`
-            : "Canadian student opportunity on Summit Seeker.",
+            : `A student opportunity on ${SITE.name}.`,
         },
         {
           property: "og:title",
-          content: opp ? `${opp.name} — Summit Seeker` : "Opportunity — Summit Seeker",
+          content: opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}`,
         },
         {
           property: "og:description",
@@ -91,7 +102,7 @@ export const Route = createFileRoute("/opportunities_/$id")({
         { name: "twitter:card", content: "summary_large_image" },
         {
           name: "twitter:title",
-          content: opp ? `${opp.name} — Summit Seeker` : "Opportunity — Summit Seeker",
+          content: opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}`,
         },
         {
           name: "twitter:description",
@@ -161,33 +172,13 @@ function OpportunityDetail() {
 
   return (
     <>
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-      />
-
-      <nav className="nav">
-        <div className="nav-inner">
-          <span className="logo-lockup">
-            <Link to="/" className="logo">
-              <LogoMark size={22} />
-              Summit<span>Seeker</span>
-            </Link>
-            <span className="logo-tag">by BC Initiatives</span>
-          </span>
-          <Link to="/opportunities" className="nav-link">
-            ← All opportunities
-          </Link>
-        </div>
-      </nav>
+      <SiteHeader />
 
       <div
         style={{
           background: cfg?.bg ?? "var(--bg-secondary)",
           borderBottom: "1px solid var(--border-color)",
-          padding: "7.5rem 1.5rem 3rem",
+          padding: "3rem 1.5rem 3rem",
         }}
       >
         <div style={{ maxWidth: 860, margin: "0 auto" }}>

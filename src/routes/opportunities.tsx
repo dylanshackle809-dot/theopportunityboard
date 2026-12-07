@@ -4,6 +4,7 @@ import {
   stripSearchParams,
   type SearchSchemaInput,
 } from "@tanstack/react-router";
+import { pageMeta } from "@/lib/site";
 import { useEffect, useMemo, useState } from "react";
 import { Search, Heart, SlidersHorizontal } from "lucide-react";
 import { opportunities, categories, type Opportunity } from "@/lib/opportunities";
@@ -12,8 +13,8 @@ import { deadlineUrgency, type DeadlineUrgency } from "@/lib/dates";
 import { Reveal } from "@/components/Reveal";
 import { useSavedOpportunities } from "@/hooks/useSavedOpportunities";
 import { OppCard } from "@/components/OppCard";
-import { LogoMark } from "@/components/LogoMark";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 import {
   Select,
   SelectContent,
@@ -55,34 +56,17 @@ export const Route = createFileRoute("/opportunities")({
     middlewares: [stripSearchParams(defaultSearch)],
   },
   head: () => ({
-    meta: [
-      { title: "All Opportunities — Summit Seeker" },
-      {
-        name: "description",
-        content:
-          "Browse every curated Canadian and international student opportunity — scholarships, volunteering, competitions, internships, summer programs, and grants. Search and filter by category, difficulty, grade level, and location.",
-      },
-      { property: "og:title", content: "All Opportunities — Summit Seeker" },
-      {
-        property: "og:description",
-        content:
-          "Search and filter hand-curated scholarships, competitions, internships, summer programs, volunteering, and grants for high school students.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "All Opportunities — Summit Seeker" },
-      {
-        name: "twitter:description",
-        content:
-          "Search and filter hand-curated scholarships, competitions, internships, summer programs, volunteering, and grants for students.",
-      },
-    ],
+    meta: pageMeta({
+      title: "Opportunities",
+      description:
+        "Browse scholarships, competitions, summer programs, internships, volunteering and grants for high school students. Filter by grade, location and deadline.",
+    }),
   }),
   component: OpportunitiesPage,
 });
 
 type DiffFilter = "all" | "Easy" | "Moderate" | "Competitive";
-// Summit Seeker is a high-school directory — CEGEP/University were dropped as
+// This is a high-school directory — CEGEP/University were dropped as
 // filter options. The data still carries those values on some entries; they
 // stay reachable under "All".
 const GRADE_FILTERS = ["all", "Grades 9–10", "Grades 11–12"] as const;
@@ -139,7 +123,6 @@ function sortOpportunities(
 }
 
 function OpportunitiesPage() {
-  const [menuOpen, setMenuOpen] = useState(false);
   const navigate = Route.useNavigate();
   const { category, difficulty, grade, where, q: search, sort } = Route.useSearch();
 
@@ -217,81 +200,13 @@ function OpportunitiesPage() {
 
   return (
     <>
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-      />
-
-      <nav className="nav">
-        <div className="nav-inner">
-          <span className="logo-lockup">
-            <Link to="/" className="logo">
-              <LogoMark size={22} />
-              Summit<span>Seeker</span>
-            </Link>
-            <span className="logo-tag">by BC Initiatives</span>
-          </span>
-          <div className="nav-links">
-            <Link className="nav-link" to="/opportunities" aria-current="page">
-              Opportunities
-            </Link>
-            <Link className="nav-link" to="/profiles">
-              Profiles
-            </Link>
-            <Link className="nav-link" to="/partners">
-              Partners
-            </Link>
-            <Link className="nav-link" to="/about">
-              About
-            </Link>
-            <Link className="nav-cta" to="/opportunities">
-              Get started
-            </Link>
-          </div>
-          <button
-            className={`hamburger ${menuOpen ? "open" : ""}`}
-            onClick={() => setMenuOpen((o) => !o)}
-            aria-label="Toggle menu"
-            aria-expanded={menuOpen}
-          >
-            <span />
-            <span />
-            <span />
-          </button>
-          <div className={`mobile-menu ${menuOpen ? "open" : ""}`}>
-            <Link
-              className="nav-link"
-              to="/opportunities"
-              aria-current="page"
-              onClick={() => setMenuOpen(false)}
-            >
-              Opportunities
-            </Link>
-            <Link className="nav-link" to="/profiles" onClick={() => setMenuOpen(false)}>
-              Profiles
-            </Link>
-            <Link className="nav-link" to="/partners" onClick={() => setMenuOpen(false)}>
-              Partners
-            </Link>
-            <Link className="nav-link" to="/about" onClick={() => setMenuOpen(false)}>
-              About
-            </Link>
-            <Link className="nav-cta" to="/opportunities" onClick={() => setMenuOpen(false)}>
-              Get started
-            </Link>
-          </div>
-        </div>
-      </nav>
+      <SiteHeader />
 
       <main className="container">
         <section className="section partners-page" id="opportunities">
           <Reveal>
-            <span className="section-label section-label--accent">
-              <span className="num">03</span>Explore
-            </span>
-            <h2 className="section-h2">All opportunities</h2>
+            <span className="eyebrow">Explore</span>
+            <h1 className="section-h2">All opportunities</h1>
 
             <div className="search-row">
               <div className="search-box">

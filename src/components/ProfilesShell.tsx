@@ -1,64 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Sparkles } from "lucide-react";
-import { LogoMark } from "@/components/LogoMark";
 import { schoolById } from "@/lib/schools";
 import { themeLabels, type Profile, type ThemeId } from "@/lib/profiles";
 import { initials, tintFor } from "@/components/PartnerDirectory";
-
-/** Top app bar for the Profiles section — distinct from the marketing nav. */
-export function ProfilesTopBar({ view = "profiles" }: { view?: string }) {
-  return (
-    <header className="pf-topbar">
-      <div className="pf-topbar-inner">
-        <span className="logo-lockup">
-          <Link to="/" className="logo">
-            <LogoMark size={22} />
-            Summit<span>Seeker</span>
-          </Link>
-        </span>
-        <nav className="pf-toggle" aria-label="Profiles or Partners">
-          {/* activeClassName suppressed — both links share the /profiles pathname,
-              so the router would mark both active; `view` decides instead */}
-          <Link
-            className={`pf-toggle-btn ${view === "profiles" ? "active" : ""}`}
-            activeProps={{}}
-            to="/profiles"
-            search={(s) => ({ ...s, view: "profiles" })}
-            aria-current={view === "profiles" ? "page" : undefined}
-          >
-            Profiles
-          </Link>
-          <Link
-            className={`pf-toggle-btn ${view === "partners" ? "active" : ""}`}
-            activeProps={{}}
-            to="/profiles"
-            search={(s) => ({ ...s, view: "partners" })}
-            aria-current={view === "partners" ? "page" : undefined}
-          >
-            Partners
-          </Link>
-        </nav>
-        <div className="pf-actions">
-          <Link className="pf-ghost" to="/opportunities">
-            Opportunities
-          </Link>
-          {view !== "match" && (
-            <Link className="pf-matchbtn" to="/profiles/match">
-              <Sparkles size={14} strokeWidth={2.2} /> Find your match
-            </Link>
-          )}
-          <a
-            className="pf-cta"
-            href={`mailto:bcinitiativessociety@gmail.com?subject=${encodeURIComponent("Share my story on Summit Seeker")}`}
-          >
-            Share your story
-          </a>
-        </div>
-      </div>
-    </header>
-  );
-}
 
 /**
  * Circular school badge. Renders the school's short label, upgrading to its

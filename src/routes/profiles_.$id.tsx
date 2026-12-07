@@ -1,16 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { SITE } from "@/lib/site";
 import { ArrowLeft, Award, BadgeCheck, ExternalLink } from "lucide-react";
 import { getProfile, themeLabels } from "@/lib/profiles";
 import { schoolById } from "@/lib/schools";
 import { opportunitiesForActivity } from "@/lib/opportunityLinks";
-import {
-  ProfilesTopBar,
-  ProfileAvatar,
-  SchoolCrest,
-  CrestRow,
-  ThemeChips,
-} from "@/components/ProfilesShell";
+import { ProfileAvatar, SchoolCrest, CrestRow, ThemeChips } from "@/components/ProfilesShell";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 
 export const Route = createFileRoute("/profiles_/$id")({
   head: ({ params }) => {
@@ -24,11 +20,11 @@ export const Route = createFileRoute("/profiles_/$id")({
       : "";
     const attending = p?.attendingSchoolId ? schoolById[p.attendingSchoolId]?.name : "";
     const desc = p
-      ? `${p.major}${p.gradYear ? `, Class of ${p.gradYear}` : ""} — accepted to ${accepted}${attending ? `, attending ${attending}` : ""}.`
-      : "Student profile on Summit Seeker.";
+      ? `${p.major}${p.gradYear ? `, Class of ${p.gradYear}` : ""}. Accepted to ${accepted}${attending ? `, attending ${attending}` : ""}.`
+      : `A student profile on ${SITE.name}.`;
     const title = p
-      ? `${p.name} — Student Profile — Summit Seeker`
-      : "Student Profile — Summit Seeker";
+      ? `${p.name}, student profile | ${SITE.name}`
+      : `Student profile | ${SITE.name}`;
     return {
       meta: [
         { title },
@@ -52,7 +48,7 @@ function ProfileDetail() {
   if (!p) {
     return (
       <div className="pf-scope">
-        <ProfilesTopBar />
+        <SiteHeader />
         <main className="pf-page" style={{ textAlign: "center", paddingTop: "6rem" }}>
           <h1 style={{ fontFamily: "var(--font-display)", marginBottom: "1rem" }}>
             Profile not found.
@@ -71,14 +67,7 @@ function ProfileDetail() {
 
   return (
     <div className="pf-scope">
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-      />
-
-      <ProfilesTopBar />
+      <SiteHeader />
 
       <main className="pf-page">
         <Link to="/profiles" className="pf-back">
@@ -246,10 +235,7 @@ function ProfileDetail() {
           </aside>
         </div>
 
-        <a
-          className="pf-correction"
-          href={`mailto:bcinitiativessociety@gmail.com?subject=${mailSubject}`}
-        >
+        <a className="pf-correction" href={`mailto:${SITE.email}?subject=${mailSubject}`}>
           Request a correction or removal
         </a>
       </main>
