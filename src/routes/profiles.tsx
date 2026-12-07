@@ -6,6 +6,7 @@ import {
 } from "@tanstack/react-router";
 import { pageMeta } from "@/lib/site";
 import { SiteHeader } from "@/components/SiteHeader";
+import { buttonClass } from "@/components/Button";
 import { useMemo, useState } from "react";
 import {
   Atom,
@@ -29,7 +30,6 @@ import {
   Search,
   Sigma,
   SlidersHorizontal,
-  Sparkles,
   Stethoscope,
   Trophy,
   Users,
@@ -45,7 +45,6 @@ import {
   type ThemeId,
 } from "@/lib/profiles";
 import { schoolSections } from "@/lib/schools";
-import { PartnerDirectory } from "@/components/PartnerDirectory";
 import { SchoolCrest, ProfileCard } from "@/components/ProfilesShell";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Reveal } from "@/components/Reveal";
@@ -149,7 +148,7 @@ function ProfileCardSkeleton() {
 
 function ProfilesPending() {
   return (
-    <div className="pf-scope">
+    <div>
       <SiteHeader />
       <main className="pf-page">
         <div className="pf-list">
@@ -348,142 +347,123 @@ function ProfilesPage() {
   }, [schoolsParam, major, theme, q, sort]);
 
   return (
-    <div className="pf-scope">
+    <div>
       <SiteHeader />
 
       <main className="pf-page">
-        {view === "partners" ? (
-          <>
-            <div className="pf-head">
-              <h1 className="pf-h1">Partner organizations</h1>
-              <p className="pf-sub">
-                Student-led organizations we partner with to bring you more opportunities — across
-                BC, Canada, and around the world.
-              </p>
-            </div>
-            <PartnerDirectory />
-          </>
-        ) : (
-          <>
-            <div className="pf-head">
-              <h1 className="pf-h1">Student Profiles</h1>
-              <p className="pf-sub">
-                What admitted students actually did — real extracurriculars, awards, and
-                acceptances, and where they got in.
-              </p>
-              <Link className="pf-cta pf-matchcta" to="/profiles/match">
-                <Sparkles size={14} strokeWidth={2.2} /> Find your match
-              </Link>
-            </div>
+        <>
+          <div className="pf-head">
+            <h1 className="pf-h1">Student Profiles</h1>
+            <p className="pf-sub">
+              What admitted students actually did: their extracurriculars, awards and acceptances,
+              and where they got in.
+            </p>
+            <Link className={buttonClass("primary", "md")} to="/start">
+              Build my board
+            </Link>
+          </div>
 
-            <div className="pf-layout">
-              <aside className="pf-sidebar" aria-label="Profile filters">
-                <div className="pf-side-head">
-                  <span className="pf-side-title">Filters</span>
-                  {anyFilter && (
-                    <button type="button" className="pf-reset" onClick={reset}>
-                      Reset
-                    </button>
-                  )}
+          <div className="pf-layout">
+            <aside className="pf-sidebar" aria-label="Profile filters">
+              <div className="pf-side-head">
+                <span className="pf-side-title">Filters</span>
+                {anyFilter && (
+                  <button type="button" className="pf-reset" onClick={reset}>
+                    Reset
+                  </button>
+                )}
+              </div>
+              <FilterPanel
+                search={search}
+                onToggle={onToggle}
+                onClearSchools={() => set({ schools: "" })}
+              />
+            </aside>
+
+            <section aria-label="Profiles">
+              <div className="pf-toolbar">
+                <div className="pf-search">
+                  <Search size={15} strokeWidth={2} />
+                  <input
+                    type="search"
+                    placeholder="Search names, roles, awards…"
+                    value={q}
+                    onChange={(e) => set({ q: e.target.value })}
+                    aria-label="Search profiles"
+                  />
                 </div>
+                <Select value={sort} onValueChange={(v) => set({ sort: v })}>
+                  <SelectTrigger className="ss-sort-trigger" aria-label="Sort profiles">
+                    <SelectValue>{PROFILE_SORT_LABELS[sort] ?? "Featured"}</SelectValue>
+                  </SelectTrigger>
+                  <SelectContent className="ss-sort-menu" align="end">
+                    <SelectItem className="ss-sort-item" value="featured">
+                      Featured
+                    </SelectItem>
+                    <SelectItem className="ss-sort-item" value="name">
+                      Name A–Z
+                    </SelectItem>
+                    <SelectItem className="ss-sort-item" value="gradYear">
+                      Newest grads
+                    </SelectItem>
+                  </SelectContent>
+                </Select>
+                <button type="button" className="pf-filter-btn" onClick={() => setSheetOpen(true)}>
+                  <SlidersHorizontal size={15} strokeWidth={2} />
+                  Filters{activeFacets > 0 ? ` (${activeFacets})` : ""}
+                </button>
+              </div>
+
+              <p className="pf-count">
+                {shown.length} {shown.length === 1 ? "profile" : "profiles"}
+              </p>
+
+              {shown.length === 0 ? (
+                <div className="pf-empty">
+                  <h3>No profiles match your filters</h3>
+                  <p>Try removing a school, major or theme, or clear everything and start over.</p>
+                  <button type="button" className="pf-empty-btn" onClick={reset}>
+                    Reset filters
+                  </button>
+                </div>
+              ) : (
+                <div className="pf-list">
+                  {shown.map((p, i) => (
+                    <Reveal key={p.id} delay={Math.min(i, 4) * 70}>
+                      <ProfileCard p={p} />
+                    </Reveal>
+                  ))}
+                </div>
+              )}
+            </section>
+          </div>
+
+          <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
+            <SheetContent side="bottom" className="pf-sheet">
+              <SheetTitle className="pf-sheet-title">Filters</SheetTitle>
+              <SheetDescription className="pf-sheet-desc">
+                Narrow profiles by school, major, or theme.
+              </SheetDescription>
+              <div className="pf-sheet-panel">
                 <FilterPanel
                   search={search}
                   onToggle={onToggle}
                   onClearSchools={() => set({ schools: "" })}
                 />
-              </aside>
-
-              <section aria-label="Profiles">
-                <div className="pf-toolbar">
-                  <div className="pf-search">
-                    <Search size={15} strokeWidth={2} />
-                    <input
-                      type="search"
-                      placeholder="Search names, roles, awards…"
-                      value={q}
-                      onChange={(e) => set({ q: e.target.value })}
-                      aria-label="Search profiles"
-                    />
-                  </div>
-                  <Select value={sort} onValueChange={(v) => set({ sort: v })}>
-                    <SelectTrigger className="ss-sort-trigger" aria-label="Sort profiles">
-                      <SelectValue>{PROFILE_SORT_LABELS[sort] ?? "Featured"}</SelectValue>
-                    </SelectTrigger>
-                    <SelectContent className="ss-sort-menu" align="end">
-                      <SelectItem className="ss-sort-item" value="featured">
-                        Featured
-                      </SelectItem>
-                      <SelectItem className="ss-sort-item" value="name">
-                        Name A–Z
-                      </SelectItem>
-                      <SelectItem className="ss-sort-item" value="gradYear">
-                        Newest grads
-                      </SelectItem>
-                    </SelectContent>
-                  </Select>
-                  <button
-                    type="button"
-                    className="pf-filter-btn"
-                    onClick={() => setSheetOpen(true)}
-                  >
-                    <SlidersHorizontal size={15} strokeWidth={2} />
-                    Filters{activeFacets > 0 ? ` (${activeFacets})` : ""}
+              </div>
+              <div className="pf-sheet-actions">
+                {anyFilter && (
+                  <button type="button" className="pf-reset" onClick={reset}>
+                    Reset
                   </button>
-                </div>
-
-                <p className="pf-count">
-                  {shown.length} {shown.length === 1 ? "profile" : "profiles"}
-                </p>
-
-                {shown.length === 0 ? (
-                  <div className="pf-empty">
-                    <h3>No profiles match your filters</h3>
-                    <p>
-                      Try removing a school, major, or theme — or clear everything and start over.
-                    </p>
-                    <button type="button" className="pf-empty-btn" onClick={reset}>
-                      Reset filters
-                    </button>
-                  </div>
-                ) : (
-                  <div className="pf-list">
-                    {shown.map((p, i) => (
-                      <Reveal key={p.id} delay={Math.min(i, 4) * 70}>
-                        <ProfileCard p={p} matched={anyFilter && i === 0} />
-                      </Reveal>
-                    ))}
-                  </div>
                 )}
-              </section>
-            </div>
-
-            <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
-              <SheetContent side="bottom" className="pf-sheet">
-                <SheetTitle className="pf-sheet-title">Filters</SheetTitle>
-                <SheetDescription className="pf-sheet-desc">
-                  Narrow profiles by school, major, or theme.
-                </SheetDescription>
-                <div className="pf-sheet-panel">
-                  <FilterPanel
-                    search={search}
-                    onToggle={onToggle}
-                    onClearSchools={() => set({ schools: "" })}
-                  />
-                </div>
-                <div className="pf-sheet-actions">
-                  {anyFilter && (
-                    <button type="button" className="pf-reset" onClick={reset}>
-                      Reset
-                    </button>
-                  )}
-                  <SheetClose className="pf-sheet-show">
-                    Show {shown.length} {shown.length === 1 ? "profile" : "profiles"}
-                  </SheetClose>
-                </div>
-              </SheetContent>
-            </Sheet>
-          </>
-        )}
+                <SheetClose className="pf-sheet-show">
+                  Show {shown.length} {shown.length === 1 ? "profile" : "profiles"}
+                </SheetClose>
+              </div>
+            </SheetContent>
+          </Sheet>
+        </>
       </main>
 
       <SiteFooter />

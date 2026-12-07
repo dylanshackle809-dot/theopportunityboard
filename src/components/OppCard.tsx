@@ -1,12 +1,15 @@
 import { Link } from "@tanstack/react-router";
 import { Heart } from "lucide-react";
+import { toast } from "sonner";
 import { type Opportunity } from "@/lib/opportunities";
+import { regionLabel } from "@/lib/regions";
 import { categoryConfig, categoryNameById } from "@/lib/categoryDisplay";
 import { deadlineUrgency } from "@/lib/dates";
 import { useSavedOpportunities } from "@/hooks/useSavedOpportunities";
-import { toast } from "sonner";
 import { ShareButton } from "@/components/ShareButton";
+import { StatusPill } from "@/components/StatusPill";
 
+/** One opportunity in the directory. The whole card is a single link to its page. */
 export function OppCard({ o }: { o: Opportunity }) {
   const cfg = categoryConfig[o.category];
   const dl = deadlineUrgency(o);
@@ -23,19 +26,16 @@ export function OppCard({ o }: { o: Opportunity }) {
   };
 
   return (
-    <article className="opp-card">
-      <div className="opp-top">
-        <div className="opp-top-badges">
-          <span
-            className="opp-cat-chip"
-            style={cfg ? { background: cfg.soft, color: cfg.color } : undefined}
-          >
-            {categoryNameById[o.category] ?? o.category.replace("-", " ")}
-          </span>
-          {o.isNew && <span className="opp-new-pill">New</span>}
-          <span className={`deadline-badge deadline-${dl.urgency}`}>{dl.label}</span>
-        </div>
-        <div className="opp-top-actions">
+    <article className="ocard" style={{ borderTopColor: cfg?.color }}>
+      <div className="ocard-top">
+        <span
+          className="ocard-cat"
+          style={cfg ? { background: cfg.soft, color: cfg.color } : undefined}
+        >
+          {categoryNameById[o.category] ?? o.category}
+        </span>
+        <StatusPill opp={o} />
+        <div className="ocard-actions">
           <ShareButton path={`/opportunities/${o.id}`} title={o.name} text={o.description} />
           <button
             type="button"
@@ -49,48 +49,27 @@ export function OppCard({ o }: { o: Opportunity }) {
           </button>
         </div>
       </div>
-      <h3 className="opp-title">
-        <Link
-          to="/opportunities/$id"
-          params={{ id: String(o.id) }}
-          style={{ color: "inherit", textDecoration: "none" }}
-        >
+      <h3 className="ocard-title">
+        <Link to="/opportunities/$id" params={{ id: String(o.id) }} className="ocard-link">
           {o.name}
         </Link>
       </h3>
-      <p className="opp-desc">{o.description}</p>
-      <div className="opp-details">
-        <div className="opp-meta">
-          <div>
-            <div className="meta-label">Deadline</div>
-            <div className="meta-value">{dl.line}</div>
-          </div>
-          <div>
-            <div className="meta-label">Award</div>
-            <div className="meta-value">{o.amount}</div>
-          </div>
-          <div>
-            <div className="meta-label">Difficulty</div>
-            <div className="meta-value">{o.difficulty}</div>
-          </div>
-          <div>
-            <div className="meta-label">Commitment</div>
-            <div className="meta-value">{o.timeCommitment}</div>
-          </div>
-        </div>
-      </div>
-      <div className="opp-bottom">
-        <div className="tag-chips">
-          {o.gradeLevels.slice(0, 2).map((g) => (
-            <span className="tag-chip" key={g}>
-              {g}
-            </span>
-          ))}
-          {o.stem && <span className="tag-chip">STEM</span>}
-        </div>
-        <Link className="apply-link" to="/opportunities/$id" params={{ id: String(o.id) }}>
-          View details →
-        </Link>
+      <p className="ocard-desc">{o.description}</p>
+      <p className="ocard-meta">
+        <span className={dl.urgency === "soon" ? "ocard-due ocard-due--soon" : "ocard-due"}>
+          {dl.line}
+        </span>
+        <span aria-hidden="true"> · </span>
+        {o.amount}
+      </p>
+      <div className="ocard-tags">
+        <span className="ocard-tag">{regionLabel(o.region)}</span>
+        {o.gradeLevels.slice(0, 2).map((g) => (
+          <span className="ocard-tag" key={g}>
+            {g}
+          </span>
+        ))}
+        {o.stem && <span className="ocard-tag">STEM</span>}
       </div>
     </article>
   );

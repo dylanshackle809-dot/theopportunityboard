@@ -36,8 +36,8 @@ export function SiteFooter() {
           <div className="footer-links">
             <Link to="/opportunities">Opportunities</Link>
             <Link to="/profiles">Profiles</Link>
-            <Link to="/partners">Organizations</Link>
-            <Link to="/profiles/match">Build my board</Link>
+            <Link to="/organizations">Organizations</Link>
+            <Link to="/start">Build my board</Link>
           </div>
         </div>
         <div>
