@@ -59,7 +59,7 @@ function AboutPage() {
 
         <div className="prose-cta">
           <p>Not sure where to start? Answer a few questions and Pip will pick three for you.</p>
-          <Link to="/profiles/match" className={buttonClass("primary", "lg")}>
+          <Link to="/start" className={buttonClass("primary", "lg")}>
             Build my board
           </Link>
         </div>

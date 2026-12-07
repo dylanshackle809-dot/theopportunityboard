@@ -1,126 +1,102 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { categoryConfig as categoryPalette } from "@/lib/categoryDisplay";
-import { SITE } from "@/lib/site";
+import type { CSSProperties, ElementType } from "react";
 import {
+  ArrowLeft,
+  ArrowRight,
+  Banknote,
+  Briefcase,
+  CheckCircle2,
+  ExternalLink,
   GraduationCap,
   HandHeart,
-  Trophy,
-  Briefcase,
-  Sun,
-  Banknote,
-  ExternalLink,
-  Calendar,
-  DollarSign,
-  Clock,
-  BarChart2,
-  ArrowLeft,
-  Globe,
   Heart,
+  Sun,
+  Trophy,
 } from "lucide-react";
 import { toast } from "sonner";
-import { opportunities } from "@/lib/opportunities";
-import { formatDeadline, parseLocalDate } from "@/lib/dates";
+import { SITE } from "@/lib/site";
+import { opportunities, type Opportunity } from "@/lib/opportunities";
+import { profiles } from "@/lib/profiles";
+import { categoryConfig, categoryNameById } from "@/lib/categoryDisplay";
+import { deadlineUrgency, formatDeadline } from "@/lib/dates";
 import { useSavedOpportunities } from "@/hooks/useSavedOpportunities";
+import { buttonClass } from "@/components/Button";
+import { Mascot } from "@/components/Mascot";
+import { OppCard } from "@/components/OppCard";
+import { regionLabel } from "@/lib/regions";
+import { ProfileAvatar } from "@/components/ProfilesShell";
 import { ShareButton } from "@/components/ShareButton";
+import { StatusPill } from "@/components/StatusPill";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 
-const categoryConfig: Record<
-  string,
-  { bg: string; color: string; Icon: React.ElementType; label: string }
-> = {
-  scholarships: {
-    bg: categoryPalette["scholarships"].soft,
-    color: categoryPalette["scholarships"].color,
-    Icon: GraduationCap,
-    label: "Scholarship",
-  },
-  volunteering: {
-    bg: categoryPalette["volunteering"].soft,
-    color: categoryPalette["volunteering"].color,
-    Icon: HandHeart,
-    label: "Volunteering",
-  },
-  competitions: {
-    bg: categoryPalette["competitions"].soft,
-    color: categoryPalette["competitions"].color,
-    Icon: Trophy,
-    label: "Competition",
-  },
-  internships: {
-    bg: categoryPalette["internships"].soft,
-    color: categoryPalette["internships"].color,
-    Icon: Briefcase,
-    label: "Internship",
-  },
-  "summer-programs": {
-    bg: categoryPalette["summer-programs"].soft,
-    color: categoryPalette["summer-programs"].color,
-    Icon: Sun,
-    label: "Summer Program",
-  },
-  grants: {
-    bg: categoryPalette.grants.soft,
-    color: categoryPalette.grants.color,
-    Icon: Banknote,
-    label: "Grant",
-  },
+const categoryIcon: Record<string, ElementType> = {
+  scholarships: GraduationCap,
+  volunteering: HandHeart,
+  competitions: Trophy,
+  internships: Briefcase,
+  "summer-programs": Sun,
+  grants: Banknote,
 };
 
-/* Competitive is demanding, not dangerous — amber, never red (red reads as
-   closed/warning). Easy green, Moderate neutral ink. Detail page only. */
-const difficultyColor = (d: string) =>
-  d === "Easy"
-    ? "#2f6b4f"
-    : d === "Competitive"
-      ? "var(--brand-yellow-text)"
-      : "var(--text-primary)";
+/** Singular label for "More ___" links. */
+const singular: Record<string, string> = {
+  scholarships: "scholarships",
+  volunteering: "volunteering roles",
+  competitions: "competitions",
+  internships: "internships",
+  "summer-programs": "summer programs",
+  grants: "grants",
+};
 
 export const Route = createFileRoute("/opportunities_/$id")({
   head: ({ params }) => {
     const opp = opportunities.find((o) => o.id === Number(params.id));
+    const title = opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}`;
+    const description = opp
+      ? `${opp.description} Deadline: ${formatDeadline(opp.deadline)}. Award: ${opp.amount}.`
+      : `A student opportunity on ${SITE.name}.`;
     return {
       meta: [
-        { title: opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}` },
-        {
-          name: "description",
-          content: opp
-            ? `${opp.description} Deadline: ${opp.deadline}. Award: ${opp.amount}. Open to: ${opp.eligibility}`
-            : `A student opportunity on ${SITE.name}.`,
-        },
-        {
-          property: "og:title",
-          content: opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}`,
-        },
-        {
-          property: "og:description",
-          content: opp
-            ? `${opp.description} Award: ${opp.amount}. Deadline: ${opp.deadline}.`
-            : "Canadian student opportunity.",
-        },
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: description },
         { property: "og:type", content: "article" },
         { name: "twitter:card", content: "summary_large_image" },
-        {
-          name: "twitter:title",
-          content: opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}`,
-        },
-        {
-          name: "twitter:description",
-          content: opp
-            ? `${opp.amount} · ${opp.deadline} · ${opp.difficulty}`
-            : "Canadian student opportunity.",
-        },
-        {
-          name: "keywords",
-          content: opp
-            ? `${opp.name}, ${opp.category} Canada, Canadian student ${opp.category}, ${opp.gradeLevels.join(", ")}`
-            : "Canadian student opportunity",
-        },
+        { name: "twitter:title", content: title },
+        { name: "twitter:description", content: description },
       ],
     };
   },
   component: OpportunityDetail,
 });
+
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+/** Profiles whose activities name this opportunity. */
+function studentsWhoDid(o: Opportunity) {
+  const name = norm(o.name.replace(/\(.*?\)/g, ""));
+  if (name.length < 6) return [];
+  return profiles.filter((p) =>
+    p.extracurriculars.some((e) => norm(`${e.role} ${e.org} ${e.description}`).includes(name)),
+  );
+}
+
+function deadlineNote(o: Opportunity): string | null {
+  const dl = deadlineUrgency(o);
+  if (dl.days !== null) {
+    if (dl.days <= 60) return dl.line;
+    return `About ${Math.round(dl.days / 30)} months away`;
+  }
+  if (dl.line === "Check site") return "That date has passed. Check the site for the next round.";
+  return null;
+}
 
 function OpportunityDetail() {
   const { id } = Route.useParams();
@@ -129,21 +105,33 @@ function OpportunityDetail() {
 
   if (!opp) {
     return (
-      <main className="container" style={{ padding: "8rem 1rem 4rem", textAlign: "center" }}>
-        <h1 style={{ fontFamily: "var(--font-display)", marginBottom: "1rem" }}>
-          Opportunity not found.
-        </h1>
-        <Link to="/opportunities" className="apply-link">
-          ← Back to all opportunities
-        </Link>
-      </main>
+      <>
+        <SiteHeader />
+        <main className="status-screen">
+          <Mascot name="pip-think" width={150} />
+          <h1>We couldn't find that opportunity</h1>
+          <p>It may have been removed, or the link has a typo.</p>
+          <Link to="/opportunities" className={buttonClass("primary", "md")}>
+            Browse opportunities
+          </Link>
+        </main>
+        <SiteFooter />
+      </>
     );
   }
 
   const cfg = categoryConfig[opp.category];
-  const Icon = cfg?.Icon ?? GraduationCap;
-
+  const Icon = categoryIcon[opp.category] ?? GraduationCap;
   const saved = isSaved(opp.id);
+  const note = deadlineNote(opp);
+  const students = studentsWhoDid(opp);
+  const related = opportunities
+    .filter(
+      (o) =>
+        o.category === opp.category && o.id !== opp.id && deadlineUrgency(o).urgency !== "closed",
+    )
+    .slice(0, 3);
+
   const onToggleSave = () => {
     const nowSaved = toggle(opp.id);
     toast(nowSaved ? "Saved" : "Removed", {
@@ -153,570 +141,144 @@ function OpportunityDetail() {
     });
   };
 
-  // Countdown next to the header deadline — only for real parseable dates
-  // (sentinel 2099-12-31 = rolling/undated), same day math as the homepage.
-  const daysUntil =
-    opp.deadlineSort !== "2099-12-31" && opp.deadlineStatus !== "closed"
-      ? Math.ceil((parseLocalDate(opp.deadlineSort).getTime() - Date.now()) / (1000 * 60 * 60 * 24))
-      : null;
-  const deadlineNote =
-    daysUntil === null || daysUntil < 0
-      ? null
-      : daysUntil === 0
-        ? "closes today"
-        : daysUntil === 1
-          ? "closes tomorrow"
-          : daysUntil <= 60
-            ? `closes in ${daysUntil} days`
-            : `~${Math.round(daysUntil / 30)} months away`;
+  const theme = {
+    "--cat": cfg?.color ?? "var(--brand-blue)",
+    "--cat-soft": cfg?.soft ?? "var(--bg-secondary)",
+  } as CSSProperties;
 
   return (
     <>
       <SiteHeader />
-
-      <div
-        style={{
-          background: cfg?.bg ?? "var(--bg-secondary)",
-          borderBottom: "1px solid var(--border-color)",
-          padding: "3rem 1.5rem 3rem",
-        }}
-      >
-        <div style={{ maxWidth: 860, margin: "0 auto" }}>
-          <Link
-            to="/opportunities"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.4rem",
-              color: cfg?.color ?? "#555",
-              fontSize: "0.8rem",
-              fontWeight: 600,
-              textDecoration: "none",
-              marginBottom: "1.5rem",
-              opacity: 0.8,
-            }}
-          >
-            <ArrowLeft size={13} /> Back to all opportunities
-          </Link>
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: "0.5rem",
-              marginBottom: "1rem",
-              flexWrap: "wrap",
-            }}
-          >
-            <span
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "0.35rem",
-                background: cfg?.bg ?? "var(--bg-card)",
-                color: cfg?.color ?? "var(--text-secondary)",
-                border: `1px solid ${cfg?.color ?? "#666"}44`,
-                borderRadius: 999,
-                padding: "3px 12px",
-                fontSize: "0.7rem",
-                fontWeight: 700,
-                textTransform: "uppercase",
-                letterSpacing: "0.08em",
-              }}
-            >
-              <Icon size={11} strokeWidth={2} />
-              {cfg?.label ?? opp.category}
-            </span>
-            {opp.stem && (
-              <span
-                style={{
-                  background: "rgba(3, 105, 161, 0.09)",
-                  color: "#0369a1",
-                  borderRadius: 999,
-                  padding: "3px 12px",
-                  fontSize: "0.7rem",
-                  fontWeight: 700,
-                  textTransform: "uppercase",
-                  letterSpacing: "0.08em",
-                }}
-              >
-                STEM
+      <main className="detail" style={theme}>
+        <header className="detail-hero">
+          <div className="detail-wrap">
+            <Link to="/opportunities" className="detail-back">
+              <ArrowLeft size={15} aria-hidden="true" /> All opportunities
+            </Link>
+            <div className="detail-tags">
+              <span className="detail-cat">
+                <Icon size={13} strokeWidth={2.2} aria-hidden="true" />
+                {categoryNameById[opp.category] ?? opp.category}
               </span>
-            )}
-            {opp.international && (
-              <span
-                style={{
-                  background: "var(--accent-soft)",
-                  color: "#3451c6",
-                  borderRadius: 999,
-                  padding: "3px 12px",
-                  fontSize: "0.7rem",
-                  fontWeight: 700,
-                  textTransform: "uppercase",
-                  letterSpacing: "0.08em",
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: "0.3rem",
-                }}
-              >
-                <Globe size={10} strokeWidth={2} />
-                International
-              </span>
-            )}
-            {opp.isNew && (
-              <span
-                style={{
-                  background: "var(--accent-soft)",
-                  color: "#3451c6",
-                  borderRadius: 999,
-                  padding: "3px 12px",
-                  fontSize: "0.7rem",
-                  fontWeight: 700,
-                  textTransform: "uppercase",
-                  letterSpacing: "0.08em",
-                }}
-              >
-                New
-              </span>
-            )}
-          </div>
-          <h1
-            style={{
-              fontFamily: "var(--font-display)",
-              fontSize: "2.5rem",
-              fontWeight: 700,
-              color: "var(--text-primary)",
-              margin: "0 0 1rem",
-              lineHeight: 1.15,
-              letterSpacing: "-0.02em",
-              maxWidth: 700,
-            }}
-          >
-            {opp.name}
-          </h1>
-          <p
-            style={{
-              fontSize: "1.05rem",
-              color: "var(--text-secondary)",
-              lineHeight: 1.75,
-              margin: "0 0 2rem",
-              maxWidth: 620,
-            }}
-          >
-            {opp.description}
-          </p>
-          <div style={{ display: "flex", gap: "1.5rem", flexWrap: "wrap" }}>
-            {[
-              { label: "Award", value: opp.amount, note: null as string | null },
-              { label: "Deadline", value: formatDeadline(opp.deadline), note: deadlineNote },
-              { label: "Commitment", value: opp.timeCommitment, note: null },
-            ].map(({ label, value, note }) => (
-              <div key={label}>
-                <div
-                  style={{
-                    fontSize: "0.65rem",
-                    fontWeight: 700,
-                    textTransform: "uppercase",
-                    letterSpacing: "0.1em",
-                    color: cfg?.color ?? "var(--text-muted)",
-                    marginBottom: "0.2rem",
-                  }}
-                >
-                  {label}
-                </div>
-                <div style={{ fontSize: "0.95rem", fontWeight: 600, color: "var(--text-primary)" }}>
-                  {value}
-                </div>
-                {note && (
-                  <div
-                    style={{ fontSize: "0.75rem", color: "var(--text-muted)", marginTop: "0.2rem" }}
-                  >
-                    {note}
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      <main className="detail-body">
-        {/* Left column */}
-        <div>
-          {/* Who can apply */}
-          <div style={{ marginBottom: "2rem" }}>
-            <h2
-              style={{
-                fontSize: "0.7rem",
-                fontWeight: 700,
-                textTransform: "uppercase",
-                letterSpacing: "0.1em",
-                color: "var(--text-muted)",
-                margin: "0 0 0.75rem",
-              }}
-            >
-              Who can apply
-            </h2>
-            <p
-              style={{
-                fontSize: "0.95rem",
-                color: "var(--text-primary)",
-                lineHeight: 1.75,
-                margin: 0,
-                padding: "1.25rem",
-                background: "var(--bg-card)",
-                border: "1px solid var(--border-color)",
-                borderRadius: 4,
-                borderLeft: `3px solid ${cfg?.color ?? "var(--accent-blue)"}`,
-              }}
-            >
-              {opp.eligibility}
-            </p>
-          </div>
-
-          {/* Grade levels */}
-          <div style={{ marginBottom: "2rem" }}>
-            <h2
-              style={{
-                fontSize: "0.7rem",
-                fontWeight: 700,
-                textTransform: "uppercase",
-                letterSpacing: "0.1em",
-                color: "var(--text-muted)",
-                margin: "0 0 0.75rem",
-              }}
-            >
-              Grade levels
-            </h2>
-            <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
-              {opp.gradeLevels.map((g) => (
-                <span
-                  key={g}
-                  style={{
-                    border: "1px solid var(--border-color)",
-                    background: "var(--bg-card)",
-                    color: "var(--text-secondary)",
-                    borderRadius: 999,
-                    fontSize: "0.85rem",
-                    padding: "0.4rem 1rem",
-                    fontWeight: 500,
-                  }}
-                >
-                  {g}
+              <StatusPill opp={opp} />
+              {opp.stem && <span className="detail-tag">STEM</span>}
+              {opp.verified && (
+                <span className="detail-tag detail-tag--checked">
+                  <CheckCircle2 size={13} aria-hidden="true" /> Checked by hand
                 </span>
-              ))}
+              )}
             </div>
+            <h1>{opp.name}</h1>
+            <p className="detail-lede">{opp.description}</p>
           </div>
+        </header>
 
-          {/* Stats grid */}
-          <div style={{ marginBottom: "2rem" }}>
-            <h2
-              style={{
-                fontSize: "0.7rem",
-                fontWeight: 700,
-                textTransform: "uppercase",
-                letterSpacing: "0.1em",
-                color: "var(--text-muted)",
-                margin: "0 0 0.75rem",
-              }}
-            >
-              Details
-            </h2>
-            <div className="detail-inner-grid">
-              {[
-                {
-                  label: "Deadline",
-                  value: formatDeadline(opp.deadline),
-                  Icon: Calendar,
-                  color: "var(--text-primary)",
-                },
-                {
-                  label: "Award / Value",
-                  value: opp.amount,
-                  Icon: DollarSign,
-                  color: "var(--text-primary)",
-                },
-                {
-                  label: "Difficulty",
-                  value: opp.difficulty,
-                  Icon: BarChart2,
-                  color: difficultyColor(opp.difficulty),
-                },
-                {
-                  label: "Time Commitment",
-                  value: opp.timeCommitment,
-                  Icon: Clock,
-                  color: "var(--text-primary)",
-                },
-              ].map(({ label, value, Icon: I, color }) => (
-                <div
-                  key={label}
-                  style={{
-                    padding: "1rem 1.25rem",
-                    background: "var(--bg-card)",
-                    border: "1px solid var(--border-color)",
-                    borderRadius: 4,
-                  }}
-                >
-                  <div
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "0.4rem",
-                      marginBottom: "0.5rem",
-                    }}
-                  >
-                    <I size={13} strokeWidth={1.8} color={cfg?.color ?? "var(--text-muted)"} />
-                    <span
-                      style={{
-                        fontSize: "0.65rem",
-                        fontWeight: 700,
-                        textTransform: "uppercase",
-                        letterSpacing: "0.08em",
-                        color: "var(--text-muted)",
-                      }}
-                    >
-                      {label}
+        <div className="detail-wrap detail-grid">
+          <div className="detail-main">
+            <dl className="facts">
+              <div className="fact fact--deadline">
+                <dt>Deadline</dt>
+                <dd>{formatDeadline(opp.deadline)}</dd>
+                {note && <dd className="fact-note">{note}</dd>}
+              </div>
+              <div className="fact">
+                <dt>Award or cost</dt>
+                <dd>{opp.amount}</dd>
+                {opp.compensated && <dd className="fact-note">You get paid or win money</dd>}
+              </div>
+              <div className="fact">
+                <dt>Time</dt>
+                <dd>{opp.timeCommitment}</dd>
+              </div>
+              <div className="fact">
+                <dt>Difficulty</dt>
+                <dd>{opp.difficulty}</dd>
+              </div>
+              <div className="fact fact--wide">
+                <dt>Who can apply</dt>
+                <dd>{opp.eligibility}</dd>
+              </div>
+              <div className="fact">
+                <dt>Grades</dt>
+                <dd>{opp.gradeLevels.join(", ")}</dd>
+              </div>
+              <div className="fact">
+                <dt>Where</dt>
+                <dd>{regionLabel(opp.region)}</dd>
+              </div>
+            </dl>
+
+            {students.length > 0 && (
+              <section className="detail-section" aria-labelledby="did-this">
+                <h2 id="did-this">Students who did this</h2>
+                {students.map((p) => (
+                  <Link key={p.id} to="/profiles/$id" params={{ id: p.id }} className="person-row">
+                    <ProfileAvatar name={p.name} photo={p.photo} />
+                    <span className="person-row-text">
+                      <strong>{p.name}</strong>
+                      <span className="person-row-meta">
+                        {p.major}. See their activities and where they got in.
+                      </span>
                     </span>
-                  </div>
-                  <div style={{ fontSize: "0.95rem", fontWeight: 600, color }}>{value}</div>
-                </div>
-              ))}
-            </div>
+                    <ArrowRight size={18} aria-hidden="true" />
+                  </Link>
+                ))}
+              </section>
+            )}
           </div>
-        </div>
 
-        {/* Right column */}
-        <div className="detail-aside">
-          <div
-            style={{
-              background: "var(--bg-card)",
-              border: "1px solid var(--border-color)",
-              borderRadius: 12,
-              padding: "1.5rem",
-              display: "flex",
-              flexDirection: "column",
-              gap: "1rem",
-            }}
-          >
-            <h2
-              style={{ fontSize: "1rem", fontWeight: 700, color: "var(--text-primary)", margin: 0 }}
-            >
-              Ready to apply?
-            </h2>
-            <div style={{ fontSize: "0.85rem", color: "var(--text-secondary)", lineHeight: 1.6 }}>
-              This opportunity is hosted externally. Clicking below will take you to the official
-              application page.
-            </div>
+          <aside className="detail-apply">
+            <h2>Ready to apply?</h2>
+            <p>You'll apply on the official site. Double-check the deadline there.</p>
             <a
               href={opp.link}
               target="_blank"
-              rel="noreferrer"
-              style={{
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                gap: "0.5rem",
-                background: "var(--accent)",
-                color: "#FFFFFF",
-                borderRadius: 10,
-                fontWeight: 600,
-                fontSize: "0.95rem",
-                padding: "0.85rem 1.5rem",
-                textDecoration: "none",
-                boxShadow: "var(--shadow-sm)",
-                transition: "box-shadow 200ms, background 150ms",
-              }}
-              onMouseEnter={(e) => (e.currentTarget.style.boxShadow = "var(--shadow-md)")}
-              onMouseLeave={(e) => (e.currentTarget.style.boxShadow = "var(--shadow-sm)")}
+              rel="noopener noreferrer"
+              className={buttonClass("primary", "lg", "detail-apply-btn")}
             >
-              Apply now <ExternalLink size={14} strokeWidth={2} />
+              Apply on the official site <ExternalLink size={16} aria-hidden="true" />
             </a>
-            <button
-              type="button"
-              className={`save-btn-labeled ${saved ? "saved" : ""}`}
-              onClick={onToggleSave}
-              aria-pressed={saved}
-              aria-label={saved ? `Remove ${opp.name} from saved` : `Save ${opp.name}`}
-            >
-              <Heart size={14} strokeWidth={2} fill={saved ? "currentColor" : "none"} />
-              {saved ? "Saved" : "Save"}
-            </button>
+            <div className="detail-apply-row">
+              <button
+                type="button"
+                className={buttonClass("secondary", "md")}
+                onClick={onToggleSave}
+                aria-pressed={saved}
+              >
+                <Heart size={15} strokeWidth={2} fill={saved ? "currentColor" : "none"} />
+                {saved ? "Saved" : "Save"}
+              </button>
+              <ShareButton
+                path={`/opportunities/${opp.id}`}
+                title={opp.name}
+                text={opp.description}
+                variant="labeled"
+              />
+            </div>
             <Link
               to="/opportunities"
               search={{ category: opp.category }}
-              style={{
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                gap: "0.4rem",
-                background: "transparent",
-                border: "1px solid var(--border-strong)",
-                color: "var(--text-primary)",
-                borderRadius: 10,
-                fontWeight: 600,
-                fontSize: "0.85rem",
-                padding: "0.75rem 1.5rem",
-                textDecoration: "none",
-              }}
+              className={buttonClass("link", "md")}
             >
-              <ArrowLeft size={14} /> More {cfg?.label ?? "opportunity"}s
+              More {singular[opp.category] ?? "opportunities"}{" "}
+              <ArrowRight size={15} aria-hidden="true" />
             </Link>
-            <ShareButton
-              path={`/opportunities/${opp.id}`}
-              title={opp.name}
-              text={opp.description}
-              variant="labeled"
-            />
-          </div>
-
-          {/* Quick facts card */}
-          <div
-            style={{
-              background: cfg?.bg ?? "var(--bg-secondary)",
-              border: `1px solid ${cfg?.color ?? "var(--border-color)"}33`,
-              borderRadius: 12,
-              padding: "1.25rem",
-            }}
-          >
-            <h2
-              style={{
-                fontSize: "0.7rem",
-                fontWeight: 700,
-                textTransform: "uppercase",
-                letterSpacing: "0.1em",
-                color: cfg?.color ?? "var(--text-muted)",
-                margin: "0 0 0.75rem",
-              }}
-            >
-              Quick facts
-            </h2>
-            <div style={{ display: "flex", flexDirection: "column", gap: "0.6rem" }}>
-              <div
-                style={{ display: "flex", justifyContent: "space-between", fontSize: "0.82rem" }}
-              >
-                <span style={{ color: "var(--text-secondary)" }}>Compensated</span>
-                <span
-                  style={{
-                    fontWeight: 600,
-                    color: opp.compensated ? "#15803d" : "var(--text-secondary)",
-                  }}
-                >
-                  {opp.compensated ? "Yes" : "No"}
-                </span>
-              </div>
-              <div
-                style={{ display: "flex", justifyContent: "space-between", fontSize: "0.82rem" }}
-              >
-                <span style={{ color: "var(--text-secondary)" }}>International</span>
-                <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>
-                  {opp.international ? "Open internationally" : "Canada only"}
-                </span>
-              </div>
-              {opp.stem && (
-                <div
-                  style={{ display: "flex", justifyContent: "space-between", fontSize: "0.82rem" }}
-                >
-                  <span style={{ color: "var(--text-secondary)" }}>STEM focus</span>
-                  <span style={{ fontWeight: 600, color: "#0369a1" }}>Yes</span>
-                </div>
-              )}
-            </div>
-          </div>
+          </aside>
         </div>
-      </main>
 
-      {(() => {
-        const related = opportunities
-          .filter((o) => o.category === opp.category && o.id !== opp.id)
-          .slice(0, 3);
-        if (related.length === 0) return null;
-        return (
-          <div style={{ borderTop: "1px solid var(--border-color)", padding: "3rem 1.5rem" }}>
-            <div style={{ maxWidth: 860, margin: "0 auto" }}>
-              <h2
-                style={{
-                  fontSize: "0.75rem",
-                  fontWeight: 700,
-                  textTransform: "uppercase",
-                  letterSpacing: "0.1em",
-                  color: "var(--text-muted)",
-                  margin: "0 0 1.5rem",
-                }}
-              >
-                <span style={{ color: "var(--accent-bright)", marginRight: "0.5rem" }}>→</span>More{" "}
-                {cfg?.label ?? "opportunity"}s
-              </h2>
-              <div className="related-grid">
-                {related.map((r) => (
-                  <Link
-                    key={r.id}
-                    to="/opportunities/$id"
-                    params={{ id: String(r.id) }}
-                    style={{
-                      background: "var(--bg-card)",
-                      border: "1px solid var(--border-color)",
-                      borderRadius: 12,
-                      padding: "1.25rem",
-                      textDecoration: "none",
-                      display: "block",
-                      transition: "box-shadow 250ms, transform 250ms, border-color 250ms",
-                    }}
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.boxShadow = "var(--shadow-md)";
-                      e.currentTarget.style.borderColor = "var(--border-strong)";
-                      e.currentTarget.style.transform = "translateY(-3px)";
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.boxShadow = "none";
-                      e.currentTarget.style.borderColor = "var(--border-color)";
-                      e.currentTarget.style.transform = "none";
-                    }}
-                  >
-                    <div
-                      style={{
-                        fontSize: "0.7rem",
-                        fontWeight: 700,
-                        textTransform: "uppercase",
-                        letterSpacing: "0.05em",
-                        color: cfg?.color ?? "var(--text-muted)",
-                        marginBottom: "0.5rem",
-                      }}
-                    >
-                      {cfg?.label}
-                    </div>
-                    <div
-                      style={{
-                        fontSize: "0.95rem",
-                        fontWeight: 600,
-                        color: "var(--text-primary)",
-                        lineHeight: 1.3,
-                        marginBottom: "0.5rem",
-                      }}
-                    >
-                      {r.name}
-                    </div>
-                    <div
-                      style={{
-                        fontSize: "0.8rem",
-                        color: "var(--text-secondary)",
-                        marginBottom: "0.75rem",
-                      }}
-                    >
-                      {r.amount}
-                    </div>
-                    <div
-                      style={{ fontSize: "0.8rem", color: "var(--accent-bright)", fontWeight: 600 }}
-                    >
-                      View details →
-                    </div>
-                  </Link>
+        {related.length > 0 && (
+          <section className="detail-related" aria-labelledby="related-h">
+            <div className="detail-wrap">
+              <h2 id="related-h">More {singular[opp.category] ?? "like this"}</h2>
+              <div className="ocard-grid">
+                {related.map((o) => (
+                  <OppCard key={o.id} o={o} />
                 ))}
               </div>
             </div>
-          </div>
-        );
-      })()}
-
+          </section>
+        )}
+      </main>
       <SiteFooter />
     </>
   );

@@ -6,12 +6,12 @@ import { SITE } from "@/lib/site";
 const NAV = [
   { to: "/opportunities", label: "Opportunities" },
   { to: "/profiles", label: "Profiles" },
-  { to: "/partners", label: "Organizations" },
+  { to: "/organizations", label: "Organizations" },
   { to: "/about", label: "About" },
 ] as const;
 
 /** Where "Build my board" leads: the roadmap quiz. */
-const CTA_TO = "/profiles/match" as const;
+const CTA_TO = "/start" as const;
 
 /** The one site header, used on every page. */
 export function SiteHeader() {

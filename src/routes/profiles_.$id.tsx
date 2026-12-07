@@ -47,7 +47,7 @@ function ProfileDetail() {
 
   if (!p) {
     return (
-      <div className="pf-scope">
+      <div>
         <SiteHeader />
         <main className="pf-page" style={{ textAlign: "center", paddingTop: "6rem" }}>
           <h1 style={{ fontFamily: "var(--font-display)", marginBottom: "1rem" }}>
@@ -66,7 +66,7 @@ function ProfileDetail() {
   const mailSubject = encodeURIComponent(`Profile correction/removal: ${p.name} (${p.id})`);
 
   return (
-    <div className="pf-scope">
+    <div>
       <SiteHeader />
 
       <main className="pf-page">

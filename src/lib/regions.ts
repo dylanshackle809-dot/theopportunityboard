@@ -31,10 +31,10 @@ export const isWhereValue = (v: string): boolean =>
 
 export const whereLabel = (where: WhereValue): string =>
   where === "all"
-    ? "Anywhere / show all"
+    ? "Anywhere"
     : where === "outside"
-      ? "Outside Canada / International"
-      : (provinceByValue.get(where)?.label ?? "Anywhere / show all");
+      ? "outside Canada"
+      : (provinceByValue.get(where)?.label ?? "Anywhere");
 
 /**
  * Can a student in `where` apply to an opportunity with these region codes?
@@ -54,3 +54,17 @@ export function isApplicable(region: RegionCode[], where: WhereValue): boolean {
     (c) => c === province.code || c === "Canada" || c === "Remote" || c === "International",
   );
 }
+
+/** Short label for a listing's region codes, for cards and fact grids. */
+const REGION_LABEL: Partial<Record<RegionCode, string>> = {
+  Canada: "Canada-wide",
+  Remote: "Online",
+  International: "International",
+  USA: "USA",
+  Europe: "Europe",
+};
+
+export const regionLabel = (region: RegionCode[]) =>
+  region.length > 2
+    ? `${region.length} regions`
+    : region.map((c) => REGION_LABEL[c] ?? c).join(", ");

@@ -9,9 +9,11 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as StartRouteImport } from './routes/start'
 import { Route as ProfilesRouteImport } from './routes/profiles'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PartnersRouteImport } from './routes/partners'
+import { Route as OrganizationsRouteImport } from './routes/organizations'
 import { Route as OpportunitiesRouteImport } from './routes/opportunities'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
@@ -19,6 +21,11 @@ import { Route as ProfilesMatchRouteImport } from './routes/profiles_.match'
 import { Route as ProfilesIdRouteImport } from './routes/profiles_.$id'
 import { Route as OpportunitiesIdRouteImport } from './routes/opportunities_.$id'
 
+const StartRoute = StartRouteImport.update({
+  id: '/start',
+  path: '/start',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProfilesRoute = ProfilesRouteImport.update({
   id: '/profiles',
   path: '/profiles',
@@ -32,6 +39,11 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const PartnersRoute = PartnersRouteImport.update({
   id: '/partners',
   path: '/partners',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrganizationsRoute = OrganizationsRouteImport.update({
+  id: '/organizations',
+  path: '/organizations',
   getParentRoute: () => rootRouteImport,
 } as any)
 const OpportunitiesRoute = OpportunitiesRouteImport.update({
@@ -69,9 +81,11 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/opportunities': typeof OpportunitiesRoute
+  '/organizations': typeof OrganizationsRoute
   '/partners': typeof PartnersRoute
   '/privacy': typeof PrivacyRoute
   '/profiles': typeof ProfilesRoute
+  '/start': typeof StartRoute
   '/opportunities/$id': typeof OpportunitiesIdRoute
   '/profiles/$id': typeof ProfilesIdRoute
   '/profiles/match': typeof ProfilesMatchRoute
@@ -80,9 +94,11 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/opportunities': typeof OpportunitiesRoute
+  '/organizations': typeof OrganizationsRoute
   '/partners': typeof PartnersRoute
   '/privacy': typeof PrivacyRoute
   '/profiles': typeof ProfilesRoute
+  '/start': typeof StartRoute
   '/opportunities/$id': typeof OpportunitiesIdRoute
   '/profiles/$id': typeof ProfilesIdRoute
   '/profiles/match': typeof ProfilesMatchRoute
@@ -92,9 +108,11 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/opportunities': typeof OpportunitiesRoute
+  '/organizations': typeof OrganizationsRoute
   '/partners': typeof PartnersRoute
   '/privacy': typeof PrivacyRoute
   '/profiles': typeof ProfilesRoute
+  '/start': typeof StartRoute
   '/opportunities_/$id': typeof OpportunitiesIdRoute
   '/profiles_/$id': typeof ProfilesIdRoute
   '/profiles_/match': typeof ProfilesMatchRoute
@@ -105,9 +123,11 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/opportunities'
+    | '/organizations'
     | '/partners'
     | '/privacy'
     | '/profiles'
+    | '/start'
     | '/opportunities/$id'
     | '/profiles/$id'
     | '/profiles/match'
@@ -116,9 +136,11 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/opportunities'
+    | '/organizations'
     | '/partners'
     | '/privacy'
     | '/profiles'
+    | '/start'
     | '/opportunities/$id'
     | '/profiles/$id'
     | '/profiles/match'
@@ -127,9 +149,11 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/opportunities'
+    | '/organizations'
     | '/partners'
     | '/privacy'
     | '/profiles'
+    | '/start'
     | '/opportunities_/$id'
     | '/profiles_/$id'
     | '/profiles_/match'
@@ -139,9 +163,11 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   OpportunitiesRoute: typeof OpportunitiesRoute
+  OrganizationsRoute: typeof OrganizationsRoute
   PartnersRoute: typeof PartnersRoute
   PrivacyRoute: typeof PrivacyRoute
   ProfilesRoute: typeof ProfilesRoute
+  StartRoute: typeof StartRoute
   OpportunitiesIdRoute: typeof OpportunitiesIdRoute
   ProfilesIdRoute: typeof ProfilesIdRoute
   ProfilesMatchRoute: typeof ProfilesMatchRoute
@@ -149,6 +175,13 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/start': {
+      id: '/start'
+      path: '/start'
+      fullPath: '/start'
+      preLoaderRoute: typeof StartRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/profiles': {
       id: '/profiles'
       path: '/profiles'
@@ -168,6 +201,13 @@ declare module '@tanstack/react-router' {
       path: '/partners'
       fullPath: '/partners'
       preLoaderRoute: typeof PartnersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/organizations': {
+      id: '/organizations'
+      path: '/organizations'
+      fullPath: '/organizations'
+      preLoaderRoute: typeof OrganizationsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/opportunities': {
@@ -219,9 +259,11 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   OpportunitiesRoute: OpportunitiesRoute,
+  OrganizationsRoute: OrganizationsRoute,
   PartnersRoute: PartnersRoute,
   PrivacyRoute: PrivacyRoute,
   ProfilesRoute: ProfilesRoute,
+  StartRoute: StartRoute,
   OpportunitiesIdRoute: OpportunitiesIdRoute,
   ProfilesIdRoute: ProfilesIdRoute,
   ProfilesMatchRoute: ProfilesMatchRoute,

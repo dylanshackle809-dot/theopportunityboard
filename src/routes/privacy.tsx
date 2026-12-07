@@ -44,12 +44,13 @@ function PrivacyPage() {
               }}
             >
               <div>
-                <h3 style={{ marginBottom: "0.5rem" }}>Opportunities you save</h3>
+                <h3 style={{ marginBottom: "0.5rem" }}>Opportunities you save and your board</h3>
                 <p>
                   When you save an opportunity, it's stored <strong>in your own browser</strong>{" "}
                   using localStorage (under the key <code>tob_saved_opportunities</code>). This
-                  never leaves your device and is never sent to a server. Clearing your browser data
-                  removes your saved opportunities.
+                  never leaves your device and is never sent to a server. Your Build my board
+                  answers are kept the same way, under <code>tob_roadmap</code>. Clearing your
+                  browser data removes both.
                 </p>
               </div>
 

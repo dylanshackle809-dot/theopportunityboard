@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Sparkles } from "lucide-react";
 import { schoolById } from "@/lib/schools";
 import { themeLabels, type Profile, type ThemeId } from "@/lib/profiles";
 import { initials, tintFor } from "@/components/PartnerDirectory";
@@ -29,7 +28,10 @@ export function SchoolCrest({ id, large = false }: { id: string; large?: boolean
       {src ? (
         <img src={src} alt={school.name} />
       ) : (
-        <span aria-label={school.name}>{school.short}</span>
+        <>
+          <span aria-hidden="true">{school.short}</span>
+          <span className="sr-only">{school.name}</span>
+        </>
       )}
     </span>
   );
@@ -56,7 +58,7 @@ export function ProfileAvatar({ name, photo }: { name: string; photo?: string })
   return (
     <span className="pf-avatar" style={{ background: tint.bg, color: tint.color }}>
       {src ? (
-        <img className="pf-avatar-img" src={src} alt={name} />
+        <img className="pf-avatar-img" src={src} alt="" />
       ) : (
         <span aria-hidden="true">{initials(name)}</span>
       )}
@@ -113,21 +115,11 @@ const rolesLine = (p: Profile) =>
     .join(" | ");
 
 /** One row in the profiles directory — avatar, name/major/roles, theme chips, crests. */
-export function ProfileCard({ p, matched }: { p: Profile; matched?: boolean }) {
+export function ProfileCard({ p }: { p: Profile }) {
   return (
-    <Link
-      to="/profiles/$id"
-      params={{ id: p.id }}
-      className={`pf-card ${matched ? "pf-card--match" : ""}`}
-      aria-label={`${p.name}, ${p.major}`}
-    >
+    <Link to="/profiles/$id" params={{ id: p.id }} className="pf-card">
       <ProfileAvatar name={p.name} photo={p.photo} />
       <span className="pf-card-body">
-        {matched && (
-          <span className="pf-match-label">
-            <Sparkles size={11} strokeWidth={2.2} /> Matched for you
-          </span>
-        )}
         <span className="pf-name">{p.name}</span>
         <span className="pf-major" style={{ display: "block" }}>
           {p.major}
