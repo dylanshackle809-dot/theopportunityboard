@@ -1,4 +1,5 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { pageMeta } from "@/lib/site";
 import { useEffect, useRef, useState } from "react";
 import {
   Search,
@@ -25,44 +26,11 @@ import { CrestRow, ProfileAvatar, ProfileCard, SchoolCrest } from "@/components/
 import { OppCard } from "@/components/OppCard";
 import { PartnerCard } from "@/components/PartnerDirectory";
 import { Reveal } from "@/components/Reveal";
-import { LogoMark } from "@/components/LogoMark";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Summit Seeker — Every Student Opportunity, One Place" },
-      {
-        name: "description",
-        content:
-          "Discover curated Canadian and international scholarships, volunteering, competitions, internships, summer programs, and grants for high school students — plus real profiles of admitted students to learn from. Hand-checked and updated regularly.",
-      },
-      {
-        property: "og:title",
-        content: "Summit Seeker — Every Student Opportunity, One Place",
-      },
-      {
-        property: "og:description",
-        content:
-          "Hand-curated Canadian and international student opportunities for high school students, plus real admitted-student profiles. Scholarships, competitions, internships, summer programs, grants and more.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      {
-        name: "twitter:title",
-        content: "Summit Seeker — Every Student Opportunity, One Place",
-      },
-      {
-        name: "twitter:description",
-        content:
-          "Hand-curated Canadian and international student opportunities, plus real admitted-student profiles. Scholarships, competitions, internships, summer programs, grants and more.",
-      },
-      {
-        name: "keywords",
-        content:
-          "Canadian student opportunities, scholarships Canada, high school scholarships, CEGEP scholarships, student competitions Canada, summer programs Canada, student grants Canada, BC student opportunities",
-      },
-    ],
-  }),
+  head: () => ({ meta: pageMeta() }),
   component: Index,
 });
 
@@ -157,8 +125,8 @@ const mockPartners = [
 
 const faqs = [
   {
-    q: "What is SummitSeeker?",
-    a: "SummitSeeker is a free directory of scholarships, competitions, internships, summer programs, volunteering, and grants for high school students in Canada and beyond — plus real profiles of admitted students so you can see exactly what worked. It's a student-led project by BC Initiatives, with no accounts and no paywalls.",
+    q: "What is The Opportunity Board?",
+    a: "The Opportunity Board is a free directory of scholarships, competitions, internships, summer programs, volunteering, and grants for high school students in Canada and beyond — plus real profiles of admitted students so you can see exactly what worked. It's a student-led project by BC Initiatives, with no accounts and no paywalls.",
   },
   {
     q: "What kinds of opportunities are listed?",
@@ -212,7 +180,7 @@ function QuizDemo() {
             <span className="chrome-dot" />
             <span className="chrome-dot" />
           </div>
-          <div className="chrome-url">summitseeker.app/profiles/match</div>
+          <div className="chrome-url">theopportunityboard.org/profiles/match</div>
           <div style={{ width: 54 }} />
         </div>
         <div className="qd-stage" aria-hidden="true">
@@ -305,62 +273,7 @@ function MockChrome({ url }: { url: string }) {
   );
 }
 
-/** Homepage-local footer per the Phase 2 design; other pages keep SiteFooter. */
-function HomeFooter() {
-  return (
-    <footer className="hf">
-      <div className="hf-grid">
-        <div>
-          <span className="logo-lockup">
-            <span className="logo">
-              <LogoMark size={22} />
-              Summit<span>Seeker</span>
-            </span>
-            <span className="logo-tag">by BC Initiatives</span>
-          </span>
-          <p className="hf-tag">Find and build opportunities that matter.</p>
-        </div>
-        <div>
-          <div className="hf-head">Explore</div>
-          <div className="hf-links">
-            <Link to="/opportunities">Opportunities</Link>
-            <Link to="/profiles">Profiles</Link>
-            <Link to="/partners">Partners</Link>
-            <Link to="/about">About</Link>
-          </div>
-        </div>
-        <div>
-          <div className="hf-head">Follow us</div>
-          <div className="hf-social">
-            <a
-              href="https://www.instagram.com/bcinitiativessociety/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="BC Initiatives on Instagram"
-            >
-              <Instagram size={16} strokeWidth={1.8} />
-            </a>
-            <a
-              href="https://www.linkedin.com/company/bc-initiatives"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="BC Initiatives on LinkedIn"
-            >
-              <Linkedin size={16} strokeWidth={1.8} />
-            </a>
-          </div>
-        </div>
-      </div>
-      <div className="hf-bottom">
-        <span>© 2026 BC Initiatives</span>
-        <span className="hf-site">summitseeker.app</span>
-      </div>
-    </footer>
-  );
-}
-
 function Index() {
-  const [menuOpen, setMenuOpen] = useState(false);
   const navigate = useNavigate();
 
   const [heroQ, setHeroQ] = useState("");
@@ -372,68 +285,7 @@ function Index() {
 
   return (
     <>
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-      />
-
-      <nav className="nav">
-        <div className="nav-inner">
-          <span className="logo-lockup">
-            <a href="#top" className="logo">
-              <LogoMark size={22} />
-              Summit<span>Seeker</span>
-            </a>
-            <span className="logo-tag">by BC Initiatives</span>
-          </span>
-          <div className="nav-links">
-            <Link className="nav-link" to="/opportunities">
-              Opportunities
-            </Link>
-            <Link className="nav-link" to="/profiles">
-              Profiles
-            </Link>
-            <Link className="nav-link" to="/partners">
-              Partners
-            </Link>
-            <Link className="nav-link" to="/about">
-              About
-            </Link>
-            <Link className="nav-cta" to="/opportunities">
-              Get started
-            </Link>
-          </div>
-          <button
-            className={`hamburger ${menuOpen ? "open" : ""}`}
-            onClick={() => setMenuOpen((o) => !o)}
-            aria-label="Toggle menu"
-            aria-expanded={menuOpen}
-          >
-            <span />
-            <span />
-            <span />
-          </button>
-          <div className={`mobile-menu ${menuOpen ? "open" : ""}`}>
-            <Link className="nav-link" to="/opportunities" onClick={() => setMenuOpen(false)}>
-              Opportunities
-            </Link>
-            <Link className="nav-link" to="/profiles" onClick={() => setMenuOpen(false)}>
-              Profiles
-            </Link>
-            <Link className="nav-link" to="/partners" onClick={() => setMenuOpen(false)}>
-              Partners
-            </Link>
-            <Link className="nav-link" to="/about" onClick={() => setMenuOpen(false)}>
-              About
-            </Link>
-            <Link className="nav-cta" to="/opportunities" onClick={() => setMenuOpen(false)}>
-              Get started
-            </Link>
-          </div>
-        </div>
-      </nav>
+      <SiteHeader />
 
       <header className="hero" id="top">
         <ParallaxLayers />
@@ -474,7 +326,7 @@ function Index() {
         <section className="section">
           <Reveal>
             <div className="fw-header">
-              <span className="section-label section-label--accent">Inside SummitSeeker</span>
+              <span className="section-label section-label--accent">Inside the board</span>
               <h2 className="section-h2">Four ways to find your next opportunity</h2>
             </div>
           </Reveal>
@@ -496,7 +348,7 @@ function Index() {
                 </div>
                 <div className="fw-frame">
                   <div className="preview-card">
-                    <MockChrome url="summitseeker.app/opportunities" />
+                    <MockChrome url="theopportunityboard.org/opportunities" />
                     <div className="mock-body" aria-hidden="true" inert>
                       <div className="mock-search">
                         <Search size={13} strokeWidth={2} /> Search {opportunities.length}+
@@ -540,7 +392,7 @@ function Index() {
                 </div>
                 <div className="fw-frame">
                   <div className="preview-card">
-                    <MockChrome url="summitseeker.app/profiles" />
+                    <MockChrome url="theopportunityboard.org/profiles" />
                     <div className="mock-body pf-tokens" aria-hidden="true" inert>
                       <div className="mock-split">
                         <div className="mock-rail">
@@ -606,7 +458,7 @@ function Index() {
                 </div>
                 <div className="fw-frame">
                   <div className="preview-card">
-                    <MockChrome url="summitseeker.app/partners" />
+                    <MockChrome url="theopportunityboard.org/partners" />
                     <div className="mock-body" aria-hidden="true" inert>
                       <div className="mock-scale">
                         <div className="mock-partners">
@@ -766,7 +618,7 @@ function Index() {
         </Reveal>
       </section>
 
-      <HomeFooter />
+      <SiteFooter />
     </>
   );
 }

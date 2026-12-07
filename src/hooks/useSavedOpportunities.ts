@@ -9,7 +9,7 @@ import { useCallback, useMemo, useSyncExternalStore } from "react";
  * it survives refreshes and return visits.
  */
 
-const KEY = "bci_saved_opportunities";
+const KEY = "tob_saved_opportunities";
 const EMPTY: readonly number[] = Object.freeze([]);
 
 // The current snapshot. Its reference only changes when the set of saved ids

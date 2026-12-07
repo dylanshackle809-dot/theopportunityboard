@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { pageMeta } from "@/lib/site";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -40,31 +41,16 @@ import {
 } from "@/lib/match";
 import { themeLabels } from "@/lib/profiles";
 import { schoolSections, schoolById } from "@/lib/schools";
-import {
-  CrestRow,
-  ProfileAvatar,
-  ProfilesTopBar,
-  SchoolCrest,
-  ThemeChips,
-} from "@/components/ProfilesShell";
+import { CrestRow, ProfileAvatar, SchoolCrest, ThemeChips } from "@/components/ProfilesShell";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 
 export const Route = createFileRoute("/profiles_/match")({
   head: () => ({
-    meta: [
-      { title: "Find your match — Summit Seeker" },
-      {
-        name: "description",
-        content:
-          "Answer a few quick questions and we'll match you with the admitted student most like you — and a passion project to start on.",
-      },
-      { property: "og:title", content: "Find your match — Summit Seeker" },
-      {
-        property: "og:description",
-        content: "A quick quiz that matches you with the admitted student most like you.",
-      },
-      { property: "og:type", content: "website" },
-    ],
+    meta: pageMeta({
+      title: "Build my board",
+      description: "Answer a few quick questions and get opportunities picked for you.",
+    }),
   }),
   component: MatchQuiz,
 });
@@ -147,14 +133,7 @@ function MatchQuiz() {
 
   return (
     <div className="pf-scope">
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-      />
-
-      <ProfilesTopBar view="match" />
+      <SiteHeader />
 
       <main className="pf-q-page">
         {step < 4 && (

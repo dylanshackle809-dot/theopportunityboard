@@ -4,6 +4,8 @@ import {
   stripSearchParams,
   type SearchSchemaInput,
 } from "@tanstack/react-router";
+import { pageMeta } from "@/lib/site";
+import { SiteHeader } from "@/components/SiteHeader";
 import { useMemo, useState } from "react";
 import {
   Atom,
@@ -44,7 +46,7 @@ import {
 } from "@/lib/profiles";
 import { schoolSections } from "@/lib/schools";
 import { PartnerDirectory } from "@/components/PartnerDirectory";
-import { ProfilesTopBar, SchoolCrest, ProfileCard } from "@/components/ProfilesShell";
+import { SchoolCrest, ProfileCard } from "@/components/ProfilesShell";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Reveal } from "@/components/Reveal";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
@@ -97,33 +99,11 @@ export const Route = createFileRoute("/profiles")({
     ],
   },
   head: () => ({
-    meta: [
-      { title: "Student Profiles — Summit Seeker" },
-      {
-        name: "description",
-        content:
-          "What admitted students actually did — real extracurriculars, awards, and acceptances from Canadian high school and CEGEP students, and where they got in.",
-      },
-      { property: "og:title", content: "Student Profiles — Summit Seeker" },
-      {
-        property: "og:description",
-        content:
-          "Real extracurriculars, awards, and acceptances from Canadian students — and where they got in.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Student Profiles — Summit Seeker" },
-      {
-        name: "twitter:description",
-        content:
-          "Real extracurriculars, awards, and acceptances from Canadian students — and where they got in.",
-      },
-      {
-        name: "keywords",
-        content:
-          "student profiles Canada, university acceptances, extracurriculars for university, UBC admits, Waterloo admits",
-      },
-    ],
+    meta: pageMeta({
+      title: "Student profiles",
+      description:
+        "Real extracurriculars, awards and outcomes from admitted students. Filter by school, major and activity type.",
+    }),
   }),
   component: ProfilesPage,
   // Dormant today (data is static + SSR, there is no real loading moment) —
@@ -170,7 +150,7 @@ function ProfileCardSkeleton() {
 function ProfilesPending() {
   return (
     <div className="pf-scope">
-      <ProfilesTopBar />
+      <SiteHeader />
       <main className="pf-page">
         <div className="pf-list">
           <ProfileCardSkeleton />
@@ -369,14 +349,7 @@ function ProfilesPage() {
 
   return (
     <div className="pf-scope">
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-      />
-
-      <ProfilesTopBar view={view} />
+      <SiteHeader />
 
       <main className="pf-page">
         {view === "partners" ? (

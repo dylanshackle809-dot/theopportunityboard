@@ -1,15 +1,15 @@
 import { categories } from "@/lib/opportunities";
 
-/* Pastel category families — `soft` = 100-level chip background, `color` =
-   600/700-level text; shared by the explore-card chips and the bento
-   deadline dots so the two stay consistent. */
+/* One category palette for the whole site, built from the brand colours.
+   `color` is text/icon on `soft` (all pairs pass 4.5:1). The list cards, the
+   detail page and any future map pins all read from here. */
 export const categoryConfig: Record<string, { color: string; soft: string }> = {
-  scholarships: { color: "#4338ca", soft: "#e0e7ff" }, // indigo
-  volunteering: { color: "#15803d", soft: "#dcfce7" }, // green
-  competitions: { color: "#b45309", soft: "#fef3c7" }, // amber
-  internships: { color: "#6d28d9", soft: "#ede9fe" }, // violet
-  "summer-programs": { color: "#c2410c", soft: "#ffedd5" }, // orange
-  grants: { color: "#0f766e", soft: "#ccfbf1" }, // teal
+  scholarships: { color: "#1e4fa3", soft: "#e6ecf6" }, // brand blue
+  volunteering: { color: "#2f6b4f", soft: "#e4f0e9" }, // green
+  competitions: { color: "#8a6a00", soft: "#fbf0cc" }, // brand yellow (dark text)
+  internships: { color: "#111111", soft: "#ece6da" }, // ink
+  "summer-programs": { color: "#b52c21", soft: "#fbe5e2" }, // brand red
+  grants: { color: "#6b4fa0", soft: "#eee8f7" }, // violet
 };
 
 export const categoryNameById: Record<string, string> = Object.fromEntries(
