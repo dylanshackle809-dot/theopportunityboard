@@ -16,6 +16,15 @@ const CTA_TO = "/start" as const;
 /** The one site header, used on every page. */
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  // The bar tightens and gains a shadow once the page has moved.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
 
@@ -61,7 +70,7 @@ export function SiteHeader() {
   const close = () => setOpen(false);
 
   return (
-    <header className="site-header">
+    <header className={`site-header ${scrolled ? "is-scrolled" : ""}`}>
       <div className="site-header-inner">
         <Link to="/" className="brand" aria-label={`${SITE.name}, home`}>
           <img src="/mascot/pip-head.svg" width={34} height={34} alt="" aria-hidden="true" />

@@ -7,7 +7,7 @@ export const GLOBE = {
   sea: "#2f66ff",
   land: "#ffffff",
   border: "#c5d1ff",
-  provinceHover: "#fff4cc",
+  provinceHover: "#ffeb99",
   provinceActive: "#ffc61a",
   label: "#5b6172",
   provinceLabel: "#1a3fd1",
