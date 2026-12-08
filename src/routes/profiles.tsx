@@ -14,6 +14,7 @@ import {
   Briefcase,
   Building2,
   Check,
+  ChevronDown,
   Code,
   Compass,
   Cpu,
@@ -110,6 +111,9 @@ export const Route = createFileRoute("/profiles")({
   // Do not "fix" this with artificial delays.
   pendingComponent: ProfilesPending,
 });
+
+/** Profiles shown before "Show all". */
+const PREVIEW = 8;
 
 const PROFILE_SORT_LABELS: Record<string, string> = {
   featured: "Featured",
@@ -299,6 +303,11 @@ function ProfilesPage() {
   const [sheetOpen, setSheetOpen] = useState(false);
   // One profile row open at a time keeps the list short.
   const [openId, setOpenId] = useState<string | null>(null);
+  // The list starts at PREVIEW rows; "Show all" holds only for the filters
+  // it was pressed under, so changing a filter collapses it again.
+  const filterKey = [schoolsParam, major, theme, q, sort].join("|");
+  const [allFor, setAllFor] = useState<string | null>(null);
+  const showAll = allFor === filterKey;
 
   const set = (patch: Partial<ProfilesSearch>) =>
     navigate({ search: (s) => ({ ...s, ...patch }), replace: true, resetScroll: false });
@@ -430,17 +439,38 @@ function ProfilesPage() {
                   </button>
                 </div>
               ) : (
-                <div className="pf-list">
-                  {shown.map((p, i) => (
-                    <Reveal key={p.id} delay={Math.min(i, 4) * 70}>
-                      <ProfileCard
-                        p={p}
-                        open={openId === p.id}
-                        onToggle={() => setOpenId((cur) => (cur === p.id ? null : p.id))}
-                      />
-                    </Reveal>
-                  ))}
-                </div>
+                <>
+                  <div className="pf-list" id="pf-list">
+                    {(showAll ? shown : shown.slice(0, PREVIEW)).map((p, i) => (
+                      <Reveal key={p.id} delay={Math.min(i, 4) * 70}>
+                        <ProfileCard
+                          p={p}
+                          open={openId === p.id}
+                          onToggle={() => setOpenId((cur) => (cur === p.id ? null : p.id))}
+                        />
+                      </Reveal>
+                    ))}
+                  </div>
+                  {shown.length > PREVIEW && (
+                    <button
+                      type="button"
+                      className="pf-more-btn"
+                      aria-expanded={showAll}
+                      aria-controls="pf-list"
+                      onClick={() => {
+                        if (showAll) {
+                          setAllFor(null);
+                          document
+                            .getElementById("pf-list")
+                            ?.scrollIntoView({ behavior: "smooth", block: "start" });
+                        } else setAllFor(filterKey);
+                      }}
+                    >
+                      {showAll ? "Show fewer" : `Show all ${shown.length} profiles`}
+                      <ChevronDown size={17} aria-hidden="true" />
+                    </button>
+                  )}
+                </>
               )}
             </section>
           </div>

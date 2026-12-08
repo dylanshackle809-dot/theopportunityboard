@@ -5354,3 +5354,43 @@ a.pf-chip--blue:hover {
     transition: none;
   }
 }
+
+/* "Show all N profiles" under the collapsed list. */
+.pf-more-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 0.85rem 1rem;
+  border: 1.5px dashed var(--border-strong);
+  border-radius: var(--pf-radius);
+  background: #fff;
+  color: var(--text-primary);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    border-color 150ms,
+    background 150ms,
+    color 150ms;
+}
+.pf-more-btn:hover {
+  border-color: var(--brand-blue);
+  background: var(--brand-blue-soft);
+  color: var(--brand-blue);
+}
+.pf-more-btn:focus-visible {
+  outline: 3px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+.pf-more-btn svg {
+  transition: transform 250ms var(--ease-out);
+}
+.pf-more-btn[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.pf-list {
+  scroll-margin-top: 90px;
+}
