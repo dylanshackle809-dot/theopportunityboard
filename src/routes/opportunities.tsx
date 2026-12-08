@@ -11,7 +11,7 @@ import {
   ChevronRight,
   Heart,
   List,
-  Map as MapIcon,
+  Globe2,
   Search,
   SlidersHorizontal,
 } from "lucide-react";
@@ -24,7 +24,8 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { buttonClass } from "@/components/Button";
 import { Mascot } from "@/components/Mascot";
-import { ProvinceMap } from "@/components/ProvinceMap";
+import { Globe } from "@/components/globe/Globe";
+import type { GlobePin } from "@/components/globe/types";
 import {
   Sheet,
   SheetContent,
@@ -205,20 +206,43 @@ function OpportunitiesPage() {
     [beforeWhere, where, sort, urgencyById],
   );
 
-  const mapData = useMemo(() => {
-    const counts: Partial<Record<RegionCode, number>> = {};
-    let canada = 0;
-    let online = 0;
-    let outside = 0;
-    for (const o of beforeWhere) {
-      for (const p of PROVINCES)
-        if (o.region.includes(p.code)) counts[p.code] = (counts[p.code] ?? 0) + 1;
-      if (o.region.includes("Canada")) canada++;
-      if (o.region.includes("Remote")) online++;
-      if (isApplicable(o.region, "outside")) outside++;
-    }
-    return { counts, extras: { canada, online, outside } };
-  }, [beforeWhere]);
+  // Listings with a real venue, for the globe. All results, not just this page.
+  const pins = useMemo<GlobePin[]>(
+    () =>
+      filtered.flatMap((o) =>
+        o.place
+          ? [
+              {
+                id: o.id,
+                name: o.name,
+                category: o.category,
+                placeName: o.place.name,
+                lat: o.place.lat,
+                lng: o.place.lng,
+              },
+            ]
+          : [],
+      ),
+    [filtered],
+  );
+
+  // A pin was clicked: turn to its page in the list and point at the card.
+  const [hoveredId, setHoveredId] = useState<number | null>(null);
+  const [focusId, setFocusId] = useState<number | null>(null);
+  const onSelectPin = (id: number) => {
+    const i = filtered.findIndex((o) => o.id === id);
+    if (i < 0) return;
+    setPage(Math.floor(i / PAGE_SIZE) + 1);
+    setFocusId(id);
+  };
+  useEffect(() => {
+    if (focusId === null) return;
+    document
+      .getElementById(`opp-${focusId}`)
+      ?.scrollIntoView({ behavior: "smooth", block: "center" });
+    const t = setTimeout(() => setFocusId(null), 2200);
+    return () => clearTimeout(t);
+  }, [focusId, page]);
 
   const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const shown = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
@@ -380,7 +404,7 @@ function OpportunitiesPage() {
             className={view === "map" ? "is-on" : ""}
             onClick={() => setView("map")}
           >
-            <MapIcon size={16} aria-hidden="true" /> Map
+            <Globe2 size={16} aria-hidden="true" /> Globe
           </button>
         </div>
 
@@ -412,7 +436,7 @@ function OpportunitiesPage() {
               <>
                 <div className="ocard-grid">
                   {shown.map((o) => (
-                    <OppCard key={o.id} o={o} />
+                    <OppCard key={o.id} o={o} onHover={setHoveredId} flash={focusId === o.id} />
                   ))}
                 </div>
                 {pages > 1 && <Pager page={page} pages={pages} onPage={goTo} />}
@@ -420,16 +444,24 @@ function OpportunitiesPage() {
             )}
           </section>
 
-          <aside className="opps-map" aria-label="Filter by province">
-            <ProvinceMap
-              counts={mapData.counts}
-              extras={mapData.extras}
-              where={where}
-              onPick={(w) => {
-                set({ where: w });
-                if (view === "map") setView("list");
-              }}
-            />
+          <aside className="opps-map" aria-label="Globe of opportunities">
+            <div className="opps-globe">
+              <Globe
+                pins={pins}
+                where={where}
+                hoveredId={hoveredId}
+                onSelect={onSelectPin}
+                onPickProvince={(w) => set({ where: w })}
+              />
+              <p className="opps-globe-chip">
+                <strong>{filtered.length}</strong> in the list, <strong>{pins.length}</strong> on
+                the globe
+              </p>
+            </div>
+            <p className="opps-globe-note">
+              Pins mark listings that happen at a place. Online and Canada-wide ones are in the list
+              only. Click a province to filter.
+            </p>
           </aside>
         </div>
       </main>

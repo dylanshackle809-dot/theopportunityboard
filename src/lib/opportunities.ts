@@ -5,6 +5,8 @@
  * abroad but open to international (incl. Canadian) applicants; "USA"/"Europe" =
  * eligibility restricted to that country/region (Canadians can't apply).
  */
+import { placeForId, type Place } from "./places";
+
 export type RegionCode =
   | "BC"
   | "AB"
@@ -47,9 +49,11 @@ export interface Opportunity {
   compensated: boolean;
   isNew?: boolean;
   verified?: boolean;
+  /** Where it physically happens, when it has a venue. Filled from places.ts. */
+  place?: Place;
 }
 
-export const opportunities: Opportunity[] = [
+const listings: Opportunity[] = [
   {
     id: 1,
     name: "Loran Scholars Foundation",
@@ -7658,6 +7662,11 @@ export const opportunities: Opportunity[] = [
     isNew: true,
   },
 ];
+
+export const opportunities: Opportunity[] = listings.map((o) => {
+  const place = placeForId(o.id);
+  return place ? { ...o, place } : o;
+});
 
 export const categories = [
   { id: "scholarships", name: "Scholarships" },
