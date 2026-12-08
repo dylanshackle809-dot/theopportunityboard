@@ -5394,3 +5394,52 @@ a.pf-chip--blue:hover {
 .pf-list {
   scroll-margin-top: 90px;
 }
+
+/* Organization logos beside listing titles (OrgLogo). */
+.ocard-head,
+.pick-head,
+.detail-titlerow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.ocard-head .ocard-title,
+.pick-head .pick-title,
+.detail-titlerow h1 {
+  min-width: 0;
+}
+.org-logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0.3rem;
+  border-radius: 0.7rem;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+.org-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.org-logo--lg {
+  width: 4rem;
+  height: 4rem;
+  padding: 0.45rem;
+  border-radius: 0.95rem;
+}
+.org-logo--mono {
+  padding: 0;
+  background: var(--cat-soft, var(--bg-secondary));
+  border-color: transparent;
+  color: var(--cat, var(--ink));
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+.org-logo--lg.org-logo--mono {
+  font-size: 1.35rem;
+}

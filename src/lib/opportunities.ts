@@ -2,10 +2,12 @@
  * Where an opportunity is applicable, for the region/applicability filter.
  * Provinces/territories = restricted to that province; "Canada" = any Canadian;
  * "Remote" = online/global, open to anyone anywhere; "International" = based
- * abroad but open to international (incl. Canadian) applicants; "USA"/"Europe" =
- * eligibility restricted to that country/region (Canadians can't apply).
+ * abroad but open to international (incl. Canadian) applicants; "USA", "Europe",
+ * "Asia", "Oceania", "Africa" and "LatinAmerica" = eligibility restricted to
+ * that country/region.
  */
 import { placeForId, type Place } from "./places";
+import { worldListings } from "./worldListings";
 
 export type RegionCode =
   | "BC"
@@ -25,7 +27,11 @@ export type RegionCode =
   | "Remote"
   | "International"
   | "USA"
-  | "Europe";
+  | "Europe"
+  | "Asia"
+  | "Oceania"
+  | "Africa"
+  | "LatinAmerica";
 
 export interface Opportunity {
   id: number;
@@ -7663,9 +7669,13 @@ const listings: Opportunity[] = [
   },
 ];
 
-export const opportunities: Opportunity[] = listings.map((o) => {
-  const place = placeForId(o.id);
-  return place ? { ...o, place } : o;
-});
+export const opportunities: Opportunity[] = [
+  ...listings.map((o) => {
+    const place = placeForId(o.id);
+    return place ? { ...o, place } : o;
+  }),
+  // Listings found in the worldwide research pass carry their own place.
+  ...worldListings,
+];
 
 export { categories } from "./categories";
