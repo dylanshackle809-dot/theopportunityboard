@@ -11,6 +11,8 @@ const base: RoadmapAnswers = {
   style: "build",
   grade: "11-12",
   where: "bc",
+  place: null,
+  coords: null,
   format: "either",
   time: "weeks",
   cost: "paid-ok",
