@@ -62,7 +62,6 @@ import {
   isComplete,
   styleOptions,
   timeOptions,
-  whereOptions,
   type Choice,
   type OpportunityPick,
   type RoadmapAnswers,
@@ -70,6 +69,7 @@ import {
 } from "@/lib/roadmap";
 import { categoryNameById } from "@/lib/categoryDisplay";
 import { buttonClass } from "@/components/Button";
+import { LocationPicker } from "@/components/LocationPicker";
 import { Pip, type PipPose } from "@/components/Pip";
 import { StatusPill } from "@/components/StatusPill";
 import { ProfileAvatar } from "@/components/ProfilesShell";
@@ -137,6 +137,8 @@ interface Question {
   options: Choice[];
   multi?: number; // max picks when it's a multi-select
   compact?: boolean;
+  /** A city search instead of a list of options. */
+  location?: boolean;
 }
 
 const QUESTIONS: Question[] = [
@@ -168,10 +170,10 @@ const QUESTIONS: Question[] = [
   },
   {
     key: "where",
-    title: "Where do you live?",
-    sub: "So we only show things you can apply to.",
-    options: whereOptions,
-    compact: true,
+    title: "Where are you based?",
+    sub: "We will favor nearby in-person programs and keep strong virtual options in the mix.",
+    options: [],
+    location: true,
   },
   {
     key: "format",
@@ -433,8 +435,32 @@ function QuestionStep({
             </p>
           )}
 
+          {q.location && (
+            <div key={`loc-${index}`} className={`quiz-slide quiz-slide--${dir}`}>
+              <LocationPicker
+                chosen={answers.place}
+                skipped={answers.where === "all" && !answers.place}
+                onPick={(pl) =>
+                  setAnswers((a) => ({
+                    ...a,
+                    where: pl.where,
+                    place: pl.short,
+                    coords: [Math.round(pl.lat * 100) / 100, Math.round(pl.lng * 100) / 100],
+                  }))
+                }
+                onSkip={() =>
+                  setAnswers((a) => ({ ...a, where: "all", place: null, coords: null }))
+                }
+                onClear={() =>
+                  setAnswers((a) => ({ ...a, where: null, place: null, coords: null }))
+                }
+              />
+            </div>
+          )}
+
           <div
             key={index}
+            hidden={q.location}
             className={`quiz-options quiz-slide quiz-slide--${dir} ${q.compact ? "quiz-options--compact" : ""}`}
           >
             {q.options.map((o) => {

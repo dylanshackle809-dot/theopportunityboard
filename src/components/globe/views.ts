@@ -5,6 +5,12 @@
 export const VIEWS: Record<string, { center: [number, number]; zoomIn: number }> = {
   all: { center: [-97, 48], zoomIn: 0.12 },
   outside: { center: [-35, 40], zoomIn: 0 },
+  usa: { center: [-97, 39], zoomIn: 1.3 },
+  europe: { center: [12, 50], zoomIn: 2.1 },
+  asia: { center: [95, 34], zoomIn: 0.9 },
+  oceania: { center: [145, -28], zoomIn: 1.5 },
+  africa: { center: [20, 3], zoomIn: 1.1 },
+  latam: { center: [-65, -14], zoomIn: 0.9 },
   bc: { center: [-124.5, 53.2], zoomIn: 1.9 },
   ab: { center: [-114.5, 54.5], zoomIn: 2.1 },
   sk: { center: [-106, 54.2], zoomIn: 2.1 },
