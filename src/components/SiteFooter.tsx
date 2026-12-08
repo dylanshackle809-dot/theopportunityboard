@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Instagram, Mail } from "lucide-react";
-import { categories } from "@/lib/opportunities";
+import { categories } from "@/lib/categories";
 import { SITE, mailto } from "@/lib/site";
 
 /** The one site footer, used on every page. */

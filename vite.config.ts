@@ -12,6 +12,14 @@ export default defineConfig(({ command }) => ({
     tanstackStart({
       // Use src/server.ts (our SSR error wrapper) as the server entry.
       server: { entry: "server" },
+      // Split loaders out as well as components. The detail pages read the
+      // listings and profile data in their loaders (for the page title), and
+      // the default keeps loaders in the entry bundle every page downloads.
+      router: {
+        codeSplittingOptions: {
+          defaultBehavior: [["loader"], ["component"], ["errorComponent"], ["notFoundComponent"]],
+        },
+      },
       importProtection: {
         behavior: "error",
         client: { files: ["**/server/**"], specifiers: ["server-only"] },
@@ -25,14 +33,7 @@ export default defineConfig(({ command }) => ({
   css: { transformer: "lightningcss" },
   resolve: {
     alias: { "@": `${process.cwd()}/src` },
-    dedupe: [
-      "react",
-      "react-dom",
-      "react/jsx-runtime",
-      "react/jsx-dev-runtime",
-      "@tanstack/react-query",
-      "@tanstack/query-core",
-    ],
+    dedupe: ["react", "react-dom", "react/jsx-runtime", "react/jsx-dev-runtime"],
   },
   server: {
     host: "::",

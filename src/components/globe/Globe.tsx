@@ -51,16 +51,36 @@ export function Globe(props: GlobeProps) {
       setState("unsupported");
       return;
     }
+    // The map chunk is ~580 KB gzipped. Start it only once the page itself has
+    // loaded and the browser is idle, so it never competes with the page's own
+    // scripts, fonts and images for the first paint.
+    let cancelIdle = () => {};
+    const loadWhenIdle = () => {
+      // Safari has no requestIdleCallback; a short timeout stands in.
+      if (typeof window.requestIdleCallback === "function") {
+        const id = window.requestIdleCallback(() => setState("load"), { timeout: 1500 });
+        cancelIdle = () => window.cancelIdleCallback(id);
+      } else {
+        const id = setTimeout(() => setState("load"), 200);
+        cancelIdle = () => clearTimeout(id);
+      }
+    };
+    const onPageLoad = () => loadWhenIdle();
     const io = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
-        setState("load");
         io.disconnect();
+        if (document.readyState === "complete") loadWhenIdle();
+        else window.addEventListener("load", onPageLoad, { once: true });
       },
       { rootMargin: "200px" },
     );
     io.observe(el);
-    return () => io.disconnect();
+    return () => {
+      io.disconnect();
+      window.removeEventListener("load", onPageLoad);
+      cancelIdle();
+    };
   }, []);
 
   const unsupported = (

@@ -1,9 +1,4 @@
-import {
-  createFileRoute,
-  Link,
-  stripSearchParams,
-  type SearchSchemaInput,
-} from "@tanstack/react-router";
+import { createFileRoute, stripSearchParams, type SearchSchemaInput } from "@tanstack/react-router";
 import { pageMeta } from "@/lib/site";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import {
@@ -15,7 +10,7 @@ import {
   Search,
   SlidersHorizontal,
 } from "lucide-react";
-import { opportunities, categories, type Opportunity, type RegionCode } from "@/lib/opportunities";
+import { opportunities, categories, type Opportunity } from "@/lib/opportunities";
 import { PROVINCES, isApplicable, isWhereValue, whereLabel } from "@/lib/regions";
 import { deadlineUrgency, type DeadlineUrgency } from "@/lib/dates";
 import { useSavedOpportunities } from "@/hooks/useSavedOpportunities";
@@ -127,19 +122,27 @@ function sortOpportunities(
     case "closing": {
       const rank = (o: Opportunity) =>
         urgencyRank[urgencyOf?.get(o.id) ?? deadlineUrgency(o).urgency];
-      return r.sort(
-        (a, b) =>
-          rank(a) - rank(b) ||
-          new Date(a.deadlineSort).getTime() - new Date(b.deadlineSort).getTime(),
-      );
+      return r.sort((a, b) => rank(a) - rank(b) || byDeadline(a, b));
     }
     case "deadline":
     default:
-      return r.sort(
-        (a, b) => new Date(a.deadlineSort).getTime() - new Date(b.deadlineSort).getTime(),
-      );
+      return r.sort(byDeadline);
   }
 }
+
+// deadlineSort is always YYYY-MM-DD, so comparing the strings orders by date
+// without building two Date objects per comparison.
+const byDeadline = (a: Opportunity, b: Opportunity) =>
+  a.deadlineSort < b.deadlineSort ? -1 : a.deadlineSort > b.deadlineSort ? 1 : 0;
+
+// The text the search box matches against, lowercased once instead of on
+// every keystroke for every listing.
+const searchText = new Map(
+  opportunities.map((o) => [
+    o.id,
+    (o.name + " " + o.description + " " + o.eligibility + " " + o.category).toLowerCase(),
+  ]),
+);
 
 const PAGE_SIZE = 24;
 
@@ -187,13 +190,7 @@ function OpportunitiesPage() {
       .filter((o) => (category === "all" ? true : o.category === category))
       .filter((o) => (difficulty === "all" ? true : o.difficulty === difficulty))
       .filter((o) => (grade === "all" ? true : o.gradeLevels.includes(grade)))
-      .filter((o) =>
-        !q
-          ? true
-          : (o.name + " " + o.description + " " + o.eligibility + " " + o.category)
-              .toLowerCase()
-              .includes(q),
-      );
+      .filter((o) => (!q ? true : searchText.get(o.id)!.includes(q)));
   }, [search, category, difficulty, grade, savedOnly, savedSet, openOnly, urgencyById]);
 
   const filtered = useMemo(
@@ -513,7 +510,7 @@ function Pager({
   pages: number;
   onPage: (p: number) => void;
 }) {
-  // First, last, and two either side of the current page.
+  // First, last, and one either side of the current page.
   const nums = [...new Set([1, page - 1, page, page + 1, pages])]
     .filter((n) => n >= 1 && n <= pages)
     .sort((a, b) => a - b);
