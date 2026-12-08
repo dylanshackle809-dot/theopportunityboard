@@ -9,7 +9,9 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
 export const Route = createFileRoute("/profiles_/$id")({
-  head: ({ params }) => {
+  // The loader is split into its own chunk (see vite.config.ts), so the
+  // profile data stays out of the entry bundle that every page loads.
+  loader: ({ params }) => {
     // getProfile is consent-gated — non-consenting ids get the generic fallback.
     const p = getProfile(params.id);
     const accepted = p
@@ -19,12 +21,16 @@ export const Route = createFileRoute("/profiles_/$id")({
           .join(", ")
       : "";
     const attending = p?.attendingSchoolId ? schoolById[p.attendingSchoolId]?.name : "";
-    const desc = p
-      ? `${p.major}${p.gradYear ? `, Class of ${p.gradYear}` : ""}. Accepted to ${accepted}${attending ? `, attending ${attending}` : ""}.`
-      : `A student profile on ${SITE.name}.`;
-    const title = p
-      ? `${p.name}, student profile | ${SITE.name}`
-      : `Student profile | ${SITE.name}`;
+    return {
+      title: p ? `${p.name}, student profile | ${SITE.name}` : `Student profile | ${SITE.name}`,
+      description: p
+        ? `${p.major}${p.gradYear ? `, Class of ${p.gradYear}` : ""}. Accepted to ${accepted}${attending ? `, attending ${attending}` : ""}.`
+        : `A student profile on ${SITE.name}.`,
+    };
+  },
+  head: ({ loaderData }) => {
+    const title = loaderData?.title ?? `Student profile | ${SITE.name}`;
+    const desc = loaderData?.description ?? `A student profile on ${SITE.name}.`;
     return {
       meta: [
         { title },

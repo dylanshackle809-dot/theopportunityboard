@@ -24,8 +24,14 @@ const TICKS = 15;
 export function QuizDemo() {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { amount: 0.4 });
-  const reduce = useReducedMotion();
+  const prefersReduced = useReducedMotion();
   const [t, setT] = useState(0);
+  // The server can't know the motion setting, so the first client render must
+  // match it (frame 0). Switch to the still last frame only after hydration,
+  // or React throws the server HTML away and re-renders the whole page.
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
+  const reduce = hydrated && prefersReduced;
 
   useEffect(() => {
     if (!inView || reduce) return;
