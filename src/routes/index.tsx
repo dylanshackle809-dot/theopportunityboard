@@ -11,6 +11,7 @@ import { buttonClass } from "@/components/Button";
 import { Pip } from "@/components/Pip";
 import { Reveal } from "@/components/Reveal";
 import { Globe } from "@/components/globe/Globe";
+import { toPin } from "@/components/globe/toPin";
 import type { GlobePin } from "@/components/globe/types";
 import { CountUp } from "@/components/home/CountUp";
 import { QuizDemo } from "@/components/home/QuizDemo";
@@ -23,20 +24,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const PINS: GlobePin[] = opportunities.flatMap((o) =>
-  o.place
-    ? [
-        {
-          id: o.id,
-          name: o.name,
-          category: o.category,
-          placeName: o.place.name,
-          lat: o.place.lat,
-          lng: o.place.lng,
-        },
-      ]
-    : [],
-);
+const PINS: GlobePin[] = opportunities.flatMap((o) => toPin(o));
 
 const stats = [
   { n: opportunities.length, label: "opportunities, checked by hand" },
