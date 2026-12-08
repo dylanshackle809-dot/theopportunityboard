@@ -50,12 +50,20 @@ const singular: Record<string, string> = {
 };
 
 export const Route = createFileRoute("/opportunities_/$id")({
-  head: ({ params }) => {
+  // The loader is split into its own chunk (see vite.config.ts), so the
+  // listings data stays out of the entry bundle that every page loads.
+  loader: ({ params }) => {
     const opp = opportunities.find((o) => o.id === Number(params.id));
-    const title = opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}`;
-    const description = opp
-      ? `${opp.description} Deadline: ${formatDeadline(opp.deadline)}. Award: ${opp.amount}.`
-      : `A student opportunity on ${SITE.name}.`;
+    return {
+      title: opp ? `${opp.name} | ${SITE.name}` : `Opportunity | ${SITE.name}`,
+      description: opp
+        ? `${opp.description} Deadline: ${formatDeadline(opp.deadline)}. Award: ${opp.amount}.`
+        : `A student opportunity on ${SITE.name}.`,
+    };
+  },
+  head: ({ loaderData }) => {
+    const title = loaderData?.title ?? `Opportunity | ${SITE.name}`;
+    const description = loaderData?.description ?? `A student opportunity on ${SITE.name}.`;
     return {
       meta: [
         { title },

@@ -7668,11 +7668,4 @@ export const opportunities: Opportunity[] = listings.map((o) => {
   return place ? { ...o, place } : o;
 });
 
-export const categories = [
-  { id: "scholarships", name: "Scholarships" },
-  { id: "volunteering", name: "Volunteering" },
-  { id: "competitions", name: "Competitions" },
-  { id: "internships", name: "Internships & Co-op" },
-  { id: "summer-programs", name: "Summer Programs" },
-  { id: "grants", name: "Grants & Funding" },
-];
+export { categories } from "./categories";

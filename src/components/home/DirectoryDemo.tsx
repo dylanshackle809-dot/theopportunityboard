@@ -39,8 +39,9 @@ const STATES: {
       ["stanford", "var(--brand-red)"],
       ["mit", "var(--brand-purple)"],
     ],
-    title: "356 opportunities",
-    place: "108 on the globe",
+    // Filled with the live counts (see DirectoryDemo's props).
+    title: "",
+    place: "",
   },
   {
     chip: "Summer programs",
@@ -68,7 +69,7 @@ const STATES: {
  * A short loop showing the directory: a filter flips, pins drop on the globe,
  * the matching card slides in. Runs only while on screen.
  */
-export function DirectoryDemo() {
+export function DirectoryDemo({ total, pinned }: { total: number; pinned: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { amount: 0.4 });
   const reduce = useReducedMotion();
@@ -80,7 +81,10 @@ export function DirectoryDemo() {
     return () => clearInterval(id);
   }, [inView, reduce]);
 
-  const s = STATES[i];
+  const s =
+    i === 0
+      ? { ...STATES[0], title: `${total} opportunities`, place: `${pinned} on the globe` }
+      : STATES[i];
   return (
     <div ref={ref} className="demo demo--dir" aria-hidden="true">
       <div className="demo-chips">

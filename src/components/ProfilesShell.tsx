@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { schoolById } from "@/lib/schools";
 import { themeLabels, type Profile, type ThemeId } from "@/lib/profiles";
-import { initials } from "@/components/PartnerDirectory";
+import { initials } from "@/lib/utils";
 
 /**
  * Circular school badge. Renders the school's short label, upgrading to its
@@ -18,9 +18,14 @@ export function SchoolCrest({ id, large = false }: { id: string; large?: boolean
     setSrc(null);
     const logo = schoolById[id]?.logo;
     if (!logo) return;
+    // Ignore a probe that finishes after the id changed or the crest unmounted.
+    let live = true;
     const img = new Image();
-    img.onload = () => setSrc(logo);
+    img.onload = () => live && setSrc(logo);
     img.src = logo;
+    return () => {
+      live = false;
+    };
   }, [id]);
 
   if (!school) return null;
@@ -68,9 +73,13 @@ export function ProfileAvatar({
   useEffect(() => {
     setSrc(null);
     if (!photo) return;
+    let live = true;
     const img = new Image();
-    img.onload = () => setSrc(photo);
+    img.onload = () => live && setSrc(photo);
     img.src = photo;
+    return () => {
+      live = false;
+    };
   }, [photo]);
 
   if (src) {
