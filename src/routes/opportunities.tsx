@@ -271,8 +271,8 @@ function OpportunitiesPage() {
           <span className="eyebrow">Explore</span>
           <h1>All opportunities</h1>
           <p>
-            {opportunities.length} scholarships, competitions, programs and more. Pick a province to
-            see only what you can apply to.
+            {opportunities.length} scholarships, competitions, programs and more. Spin the globe or
+            pick a province to see what you can apply to.
           </p>
         </header>
 
@@ -434,7 +434,10 @@ function OpportunitiesPage() {
               </div>
             ) : (
               <>
-                <div className="ocard-grid">
+                <div
+                  className="ocard-grid"
+                  key={`${category}|${difficulty}|${grade}|${where}|${sort}|${page}|${savedOnly}|${openOnly}`}
+                >
                   {shown.map((o) => (
                     <OppCard key={o.id} o={o} onHover={setHoveredId} flash={focusId === o.id} />
                   ))}

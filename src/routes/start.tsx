@@ -12,15 +12,39 @@ import {
   ArrowLeft,
   ArrowRight,
   Atom,
+  Backpack,
+  BadgeCheck,
+  Banknote,
+  BookOpen,
   Briefcase,
+  CalendarDays,
+  CalendarRange,
   Check,
+  ClipboardCheck,
   Code,
+  Flag,
+  FlaskConical,
+  GraduationCap,
+  Hammer,
+  HandHeart,
+  HeartHandshake,
   HeartPulse,
+  Infinity as InfinityIcon,
   Landmark,
+  Laptop,
   Leaf,
+  MapPin,
+  Megaphone,
   Palette,
   PenLine,
+  Search,
+  Shuffle,
+  Sun,
+  Timer,
+  Trophy,
+  UserRound,
   Users,
+  Wallet,
   type LucideIcon,
 } from "lucide-react";
 import { pageMeta } from "@/lib/site";
@@ -47,7 +71,7 @@ import {
 } from "@/lib/roadmap";
 import { categoryNameById } from "@/lib/categoryDisplay";
 import { buttonClass } from "@/components/Button";
-import { Mascot } from "@/components/Mascot";
+import { Pip, type PipPose } from "@/components/Pip";
 import { StatusPill } from "@/components/StatusPill";
 import { ProfileAvatar } from "@/components/ProfilesShell";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -64,7 +88,8 @@ export const Route = createFileRoute("/start")({
   component: StartPage,
 });
 
-const interestIcons: Record<InterestId, LucideIcon> = {
+/** An icon for every answer, by option id. Provinces have none. */
+const ICONS: Record<string, LucideIcon> = {
   science: Atom,
   tech: Code,
   health: HeartPulse,
@@ -74,7 +99,34 @@ const interestIcons: Record<InterestId, LucideIcon> = {
   environment: Leaf,
   community: Users,
   policy: Landmark,
+  money: Banknote,
+  experience: Briefcase,
+  challenge: Trophy,
+  summer: Sun,
+  hours: HandHeart,
+  build: Hammer,
+  compete: Trophy,
+  research: FlaskConical,
+  lead: Megaphone,
+  help: HeartHandshake,
+  create: PenLine,
+  "9-10": Backpack,
+  "11-12": BookOpen,
+  after: GraduationCap,
+  online: Laptop,
+  "in-person": MapPin,
+  either: Shuffle,
+  weekend: CalendarDays,
+  weeks: CalendarRange,
+  any: InfinityIcon,
+  free: BadgeCheck,
+  "paid-ok": Wallet,
 };
+// "hours" is both a goal (volunteer hours) and a time answer; the time one gets a timer.
+const TIME_ICONS: Record<string, LucideIcon> = { hours: Timer };
+
+/** Pip reacts as the questions go by. */
+const POSES: PipPose[] = ["wave", "think", "point", "idle", "point", "think", "idle", "cheer"];
 
 type Key = keyof RoadmapAnswers;
 
@@ -141,8 +193,6 @@ const QUESTIONS: Question[] = [
   },
 ];
 
-const BUILD_STEPS = ["Your answers", "Profiles", "Organizations", "Opportunities", "Your board"];
-
 type Phase = "intro" | "building" | "results" | number;
 
 interface Saved {
@@ -168,6 +218,7 @@ function StartPage() {
   const [phase, setPhase] = useState<Phase>("intro");
   const [answers, setAnswers] = useState<RoadmapAnswers>(emptyRoadmap);
   const [saved, setSaved] = useState<Saved | null>(null);
+  const [dir, setDir] = useState<"fwd" | "back">("fwd");
 
   useEffect(() => setSaved(readSaved()), []);
 
@@ -217,13 +268,20 @@ function StartPage() {
         )}
         {typeof phase === "number" && (
           <QuestionStep
-            key={phase}
             index={phase}
+            dir={dir}
             answers={answers}
             setAnswers={setAnswers}
             headingRef={headingRef}
-            onBack={() => setPhase(phase === 0 ? "intro" : phase - 1)}
-            onNext={() => (phase === QUESTIONS.length - 1 ? finish() : setPhase(phase + 1))}
+            onBack={() => {
+              setDir("back");
+              setPhase(phase === 0 ? "intro" : phase - 1);
+            }}
+            onNext={() => {
+              setDir("fwd");
+              if (phase === QUESTIONS.length - 1) finish();
+              else setPhase(phase + 1);
+            }}
           />
         )}
         {phase === "building" && (
@@ -255,8 +313,7 @@ function Intro({
 }) {
   return (
     <section className="quiz-intro">
-      <Mascot name="pip-wave" width={168} priority className="mascot--float" />
-      <span className="eyebrow">Build my board</span>
+      <Pip pose="wave" width={168} track />
       <h1
         ref={(el) => {
           headingRef.current = el;
@@ -288,6 +345,7 @@ function Intro({
 
 function QuestionStep({
   index,
+  dir,
   answers,
   setAnswers,
   headingRef,
@@ -295,6 +353,7 @@ function QuestionStep({
   onNext,
 }: {
   index: number;
+  dir: "fwd" | "back";
   answers: RoadmapAnswers;
   setAnswers: Dispatch<SetStateAction<RoadmapAnswers>>;
   headingRef: HeadingRef;
@@ -308,6 +367,7 @@ function QuestionStep({
   const answered = Array.isArray(value) ? value.length > 0 : value !== null;
   const full = q.multi !== undefined && Array.isArray(value) && value.length >= q.multi;
   const last = index === QUESTIONS.length - 1;
+  const count = Array.isArray(value) ? value.length : 0;
 
   const choose = (id: string) =>
     setAnswers((a) => {
@@ -318,27 +378,9 @@ function QuestionStep({
       return { ...a, [q.key]: [...list, id] };
     });
 
+  const Pose = POSES[index] ?? "idle";
   return (
     <section className="quiz-step">
-      <div className="quiz-top">
-        <button type="button" className="quiz-back" onClick={onBack}>
-          <ArrowLeft size={16} aria-hidden="true" /> Back
-        </button>
-        <p className="quiz-count">
-          Question {index + 1} of {QUESTIONS.length}
-        </p>
-      </div>
-      <div
-        className="quiz-bar"
-        role="progressbar"
-        aria-label="Quiz progress"
-        aria-valuemin={0}
-        aria-valuemax={QUESTIONS.length}
-        aria-valuenow={index + 1}
-      >
-        <span style={{ width: `${((index + 1) / QUESTIONS.length) * 100}%` }} />
-      </div>
-
       <form
         className="quiz-card"
         onSubmit={(e) => {
@@ -346,26 +388,58 @@ function QuestionStep({
           if (answered) onNext();
         }}
       >
-        <fieldset>
-          <legend
-            ref={(el) => {
-              headingRef.current = el;
-            }}
-            tabIndex={-1}
-            className="quiz-h"
-          >
-            {q.title}
-          </legend>
-          <p className="quiz-sub">
-            {q.sub}
-            {q.multi !== undefined && Array.isArray(value) && value.length > 0 && (
-              <span className="quiz-picked"> {value.length} picked.</span>
-            )}
+        <div className="quiz-progress">
+          <p className="quiz-count">
+            Question {index + 1} of {QUESTIONS.length}
           </p>
-          <div className={`quiz-options ${q.compact ? "quiz-options--compact" : ""}`}>
+          <div
+            className="quiz-bar"
+            role="progressbar"
+            aria-label="Quiz progress"
+            aria-valuemin={0}
+            aria-valuemax={QUESTIONS.length}
+            aria-valuenow={index + 1}
+          >
+            <span style={{ width: `${((index + 1) / QUESTIONS.length) * 100}%` }} />
+          </div>
+        </div>
+
+        {/* Keyed so each question slides in; Pip sits outside so his pose changes smoothly. */}
+        <fieldset>
+          <div className="quiz-head">
+            <Pip pose={Pose} width={84} />
+            <div key={index} className={`quiz-head-text quiz-slide quiz-slide--${dir}`}>
+              <legend
+                ref={(el) => {
+                  headingRef.current = el;
+                }}
+                tabIndex={-1}
+                className="quiz-h"
+              >
+                {q.title}
+              </legend>
+              <p className="quiz-sub">{q.sub}</p>
+            </div>
+          </div>
+
+          {q.multi !== undefined && (
+            <p className="quiz-dots" aria-live="polite">
+              {Array.from({ length: q.multi }, (_, i) => (
+                <i key={i} className={i < count ? "is-on" : ""} />
+              ))}
+              <span>
+                {count} of {q.multi} picked
+              </span>
+            </p>
+          )}
+
+          <div
+            key={index}
+            className={`quiz-options quiz-slide quiz-slide--${dir} ${q.compact ? "quiz-options--compact" : ""}`}
+          >
             {q.options.map((o) => {
               const on = picked(o.id);
-              const Icon = q.key === "interests" ? interestIcons[o.id as InterestId] : null;
+              const Icon = (q.key === "time" && TIME_ICONS[o.id]) || ICONS[o.id];
               return (
                 <label
                   key={o.id}
@@ -381,7 +455,7 @@ function QuestionStep({
                   />
                   {Icon && (
                     <span className="quiz-opt-icon" aria-hidden="true">
-                      <Icon size={18} strokeWidth={2} />
+                      <Icon size={19} strokeWidth={2} />
                     </span>
                   )}
                   <span className="quiz-opt-text">
@@ -396,7 +470,11 @@ function QuestionStep({
             })}
           </div>
         </fieldset>
+
         <div className="quiz-actions">
+          <button type="button" className={buttonClass("secondary", "lg")} onClick={onBack}>
+            <ArrowLeft size={17} aria-hidden="true" /> Back
+          </button>
           <button type="submit" className={buttonClass("primary", "lg")} disabled={!answered}>
             {last ? "Build my board" : "Next"} <ArrowRight size={18} aria-hidden="true" />
           </button>
@@ -408,49 +486,49 @@ function QuestionStep({
 
 /* ------------------------------------------------------------------ */
 
+const BUILD_STEPS: { label: string; doing: string; Icon: LucideIcon }[] = [
+  { label: "Your answers", doing: "Reading your answers", Icon: ClipboardCheck },
+  { label: "Profiles", doing: "Finding students like you", Icon: UserRound },
+  { label: "Organizations", doing: "Checking student organizations", Icon: Users },
+  { label: "Opportunities", doing: "Searching every opportunity", Icon: Search },
+  { label: "Your board", doing: "Pinning your board", Icon: Flag },
+];
+
 function Building({ headingRef, onDone }: { headingRef: HeadingRef; onDone: () => void }) {
   const [step, setStep] = useState(0);
   useEffect(() => {
-    const ms = prefersReducedMotion() ? 120 : 420;
+    const ms = prefersReducedMotion() ? 120 : 520;
     if (step >= BUILD_STEPS.length - 1) {
-      const t = setTimeout(onDone, ms + 200);
+      const t = setTimeout(onDone, ms + 250);
       return () => clearTimeout(t);
     }
     const t = setTimeout(() => setStep((s) => s + 1), ms);
     return () => clearTimeout(t);
   }, [step, onDone]);
 
-  const pct = (step / (BUILD_STEPS.length - 1)) * 100;
   return (
     <section className="quiz-building">
+      <Pip pose="think" width={120} />
       <h1
         ref={(el) => {
           headingRef.current = el;
         }}
         tabIndex={-1}
         className="quiz-h"
+        aria-live="polite"
       >
-        Building your board
+        {BUILD_STEPS[step].doing}
       </h1>
-      <div className="build-track">
-        <div className="build-rail">
-          <span className="build-rail-fill" style={{ width: `${pct}%` }} />
-          <span className="build-pip" style={{ left: `${pct}%` }}>
-            <Mascot name="pip-idle" width={56} priority />
-          </span>
-        </div>
-        <ol className="build-steps">
-          {BUILD_STEPS.map((label, i) => (
-            <li key={label} className={i <= step ? "is-done" : ""}>
-              <span className="build-dot" aria-hidden="true" />
-              {label}
-            </li>
-          ))}
-        </ol>
-      </div>
-      <p className="sr-only" aria-live="polite">
-        {BUILD_STEPS[step]}
-      </p>
+      <ol className="build-steps">
+        {BUILD_STEPS.map(({ label, Icon }, i) => (
+          <li key={label} className={i < step ? "is-done" : i === step ? "is-now" : ""}>
+            <span className="build-icon" aria-hidden="true">
+              <Icon size={22} strokeWidth={2} />
+            </span>
+            {label}
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
@@ -475,9 +553,8 @@ function Results({
   return (
     <section className="quiz-results">
       <div className="results-head">
-        <Mascot name="pip-cheer" width={120} />
+        <Pip pose="cheer" width={120} />
         <div>
-          <span className="eyebrow">Your board</span>
           <h1
             ref={(el) => {
               headingRef.current = el;
@@ -512,7 +589,7 @@ function Results({
         <Link to="/profiles/$id" params={{ id: board.profile.id }} className="person-row">
           <ProfileAvatar name={board.profile.name} photo={board.profile.photo} />
           <span className="person-row-text">
-            <span className="eyebrow">Someone with your interests</span>
+            <span className="person-row-kicker">Someone with your interests</span>
             <strong>{board.profile.name}</strong>
             <span className="person-row-meta">
               {board.profile.major}. See what they did and where they got in.
