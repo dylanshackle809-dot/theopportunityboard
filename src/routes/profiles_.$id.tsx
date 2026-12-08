@@ -75,7 +75,7 @@ function ProfileDetail() {
         </Link>
 
         <header className="pf-hero">
-          <ProfileAvatar name={p.name} photo={p.photo} />
+          <ProfileAvatar name={p.name} photo={p.photo} theme={p.themes[0]} />
           <div>
             <h1 className="pf-hero-name">
               {p.name}

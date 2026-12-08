@@ -1,18 +1,43 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
 import { MapPin } from "lucide-react";
+import { PLACES, type PlaceKey } from "@/lib/places";
 
-/** Three filter states, each with its own pins (as % positions on the ball) and a card. */
-const STATES = [
+/*
+ * The ball is public/home/globe.svg: an orthographic view centred on
+ * 97°W 45°N, radius 99 in a 200 box. project() uses the same view, so pins
+ * land on their real cities.
+ */
+const LNG0 = (-97 * Math.PI) / 180;
+const LAT0 = (45 * Math.PI) / 180;
+const R = 49.5; // radius as a % of the box
+
+function project(key: PlaceKey) {
+  const { lat, lng } = PLACES[key];
+  const p = (lat * Math.PI) / 180;
+  const l = (lng * Math.PI) / 180 - LNG0;
+  const x = Math.cos(p) * Math.sin(l);
+  const y = Math.cos(LAT0) * Math.sin(p) - Math.sin(LAT0) * Math.cos(p) * Math.cos(l);
+  return { left: `${50 + R * x}%`, top: `${50 - R * y}%` };
+}
+
+/** Three filter states, each with real venues and the card that matches. */
+const STATES: {
+  chip: string;
+  pins: [PlaceKey, string][];
+  title: string;
+  place: string;
+}[] = [
   {
     chip: "All",
     pins: [
-      [30, 38, "var(--brand-blue)"],
-      [44, 30, "var(--brand-red)"],
-      [58, 44, "var(--brand-purple)"],
-      [66, 36, "var(--brand-green)"],
-      [38, 56, "var(--brand-red)"],
-      [72, 54, "var(--brand-blue)"],
+      ["ubc", "var(--brand-blue)"],
+      ["calgary", "var(--brand-purple)"],
+      ["uoft", "var(--brand-red)"],
+      ["mcgill", "var(--brand-green)"],
+      ["dalhousie", "var(--brand-blue)"],
+      ["stanford", "var(--brand-red)"],
+      ["mit", "var(--brand-purple)"],
     ],
     title: "356 opportunities",
     place: "108 on the globe",
@@ -20,9 +45,9 @@ const STATES = [
   {
     chip: "Summer programs",
     pins: [
-      [30, 38, "var(--brand-red)"],
-      [62, 42, "var(--brand-red)"],
-      [70, 52, "var(--brand-red)"],
+      ["ubc", "var(--brand-red)"],
+      ["queens", "var(--brand-red)"],
+      ["mit", "var(--brand-red)"],
     ],
     title: "UBC Future Global Leaders",
     place: "UBC, Vancouver",
@@ -30,13 +55,14 @@ const STATES = [
   {
     chip: "Volunteering",
     pins: [
-      [34, 44, "var(--brand-green)"],
-      [64, 40, "var(--brand-green)"],
+      ["sickKids", "var(--brand-green)"],
+      ["uvic", "var(--brand-green)"],
+      ["halifax", "var(--brand-green)"],
     ],
     title: "SickKids Summer Volunteer Program",
     place: "SickKids, Toronto",
   },
-] as const;
+];
 
 /**
  * A short loop showing the directory: a filter flips, pins drop on the globe,
@@ -65,17 +91,11 @@ export function DirectoryDemo() {
         ))}
       </div>
       <div className="demo-globe">
-        <span className="demo-globe-land" />
-        {s.pins.map(([x, y, color], n) => (
+        {s.pins.map(([key, color], n) => (
           <span
-            key={`${i}-${n}`}
+            key={`${i}-${key}`}
             className="demo-pin"
-            style={{
-              left: `${x}%`,
-              top: `${y}%`,
-              background: color,
-              animationDelay: `${n * 90}ms`,
-            }}
+            style={{ ...project(key), background: color, animationDelay: `${n * 90}ms` }}
           />
         ))}
       </div>

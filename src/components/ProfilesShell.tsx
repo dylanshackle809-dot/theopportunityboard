@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
+import { ArrowRight, ChevronDown } from "lucide-react";
 import { schoolById } from "@/lib/schools";
 import { themeLabels, type Profile, type ThemeId } from "@/lib/profiles";
-import { initials, tintFor } from "@/components/PartnerDirectory";
+import { initials } from "@/components/PartnerDirectory";
 
 /**
  * Circular school badge. Renders the school's short label, upgrading to its
@@ -37,14 +38,31 @@ export function SchoolCrest({ id, large = false }: { id: string; large?: boolean
   );
 }
 
+/** Solid avatar colours per theme, all with white text at 4.5:1 or better. */
+const THEME_COLOR: Record<ThemeId, string> = {
+  stem: "#2457ff",
+  leadership: "#6a3bf0",
+  service: "#0a7f58",
+  arts: "#be185d",
+  athletics: "#dc2f26",
+  entrepreneurship: "#0e7490",
+};
+
 /**
- * Circular student avatar. Shows the profile's submitted photo, but only once
- * the file is probed client-side (mirrors SchoolCrest) — a profile without a
- * photo, or whose file is missing/broken, keeps the initials tile. Never a
- * broken-image icon.
+ * Circular student avatar. Shows the submitted photo once the file is probed
+ * client-side. Without one, white initials on the colour of the student's
+ * first theme, with a small pushpin so it reads as a pinned card on purpose.
+ * Never a broken-image icon, never a stand-in face.
  */
-export function ProfileAvatar({ name, photo }: { name: string; photo?: string }) {
-  const tint = tintFor(name);
+export function ProfileAvatar({
+  name,
+  photo,
+  theme,
+}: {
+  name: string;
+  photo?: string;
+  theme?: ThemeId;
+}) {
   const [src, setSrc] = useState<string | null>(null);
 
   useEffect(() => {
@@ -55,18 +73,24 @@ export function ProfileAvatar({ name, photo }: { name: string; photo?: string })
     img.src = photo;
   }, [photo]);
 
-  return (
-    <span className="pf-avatar" style={{ background: tint.bg, color: tint.color }}>
-      {src ? (
+  if (src) {
+    return (
+      <span className="pf-avatar pf-avatar--photo">
         <img className="pf-avatar-img" src={src} alt="" />
-      ) : (
-        <span aria-hidden="true">{initials(name)}</span>
-      )}
+      </span>
+    );
+  }
+  return (
+    <span
+      className="pf-avatar pf-avatar--initials"
+      style={{ background: THEME_COLOR[theme ?? "stem"] }}
+    >
+      <span aria-hidden="true">{initials(name)}</span>
     </span>
   );
 }
 
-/** Overlapping row of school crests with a "+N" overflow bubble. */
+/** A row of school logos with a "+N" overflow bubble. */
 export function CrestRow({
   ids,
   max = 4,
@@ -95,7 +119,7 @@ export function CrestRow({
   );
 }
 
-/** Small light-green theme pills. */
+/** Small theme pills. */
 export function ThemeChips({ themes }: { themes: ThemeId[] }) {
   return (
     <span className="pf-chips">
@@ -108,31 +132,71 @@ export function ThemeChips({ themes }: { themes: ThemeId[] }) {
   );
 }
 
-const rolesLine = (p: Profile) =>
-  p.extracurriculars
-    .slice(0, 2)
-    .map((e) => `${e.role} @ ${e.org}`)
-    .join(" | ");
-
-/** One row in the profiles directory — avatar, name/major/roles, theme chips, crests. */
-export function ProfileCard({ p }: { p: Profile }) {
+/**
+ * One row in the profiles directory. Collapsed it is a short line (avatar,
+ * name, major, school logos); opened in place it shows roles, themes, every
+ * school by name and a link to the full profile.
+ */
+export function ProfileCard({
+  p,
+  open,
+  onToggle,
+}: {
+  p: Profile;
+  open: boolean;
+  onToggle: () => void;
+}) {
+  const panelId = `pf-more-${p.id}`;
   return (
-    <Link to="/profiles/$id" params={{ id: p.id }} className="pf-card">
-      <ProfileAvatar name={p.name} photo={p.photo} />
-      <span className="pf-card-body">
-        <span className="pf-name">{p.name}</span>
-        <span className="pf-major" style={{ display: "block" }}>
-          {p.major}
-          {p.gradYear ? ` · Class of ${p.gradYear}` : ""}
-        </span>
-        {p.extracurriculars.length > 0 && (
-          <span className="pf-roles" style={{ display: "block" }}>
-            {rolesLine(p)}
+    <article className={`pf-card ${open ? "is-open" : ""}`}>
+      <button
+        type="button"
+        className="pf-card-head"
+        aria-expanded={open}
+        aria-controls={panelId}
+        onClick={onToggle}
+      >
+        <ProfileAvatar name={p.name} photo={p.photo} theme={p.themes[0]} />
+        <span className="pf-card-body">
+          <span className="pf-name">{p.name}</span>
+          <span className="pf-major">
+            {p.major}
+            {p.gradYear ? ` · Class of ${p.gradYear}` : ""}
           </span>
-        )}
-        <ThemeChips themes={p.themes} />
-      </span>
-      <CrestRow ids={p.acceptedSchoolIds} />
-    </Link>
+        </span>
+        <CrestRow ids={p.acceptedSchoolIds} />
+        <ChevronDown className="pf-card-chev" size={18} aria-hidden="true" />
+      </button>
+      <div className="pf-card-more" id={panelId} inert={!open}>
+        <div className="pf-card-more-inner">
+          {p.extracurriculars.length > 0 && (
+            <ul className="pf-card-roles">
+              {p.extracurriculars.slice(0, 3).map((e) => (
+                <li key={`${e.role}-${e.org}`}>
+                  <strong>{e.role}</strong> @ {e.org}
+                </li>
+              ))}
+            </ul>
+          )}
+          <ThemeChips themes={p.themes} />
+          {p.acceptedSchoolIds.length > 0 && (
+            <div className="pf-card-schools">
+              <span className="pf-card-schools-label">Admitted to</span>
+              <ul>
+                {p.acceptedSchoolIds.map((id) => (
+                  <li key={id}>
+                    <SchoolCrest id={id} />
+                    {schoolById[id]?.name}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <Link to="/profiles/$id" params={{ id: p.id }} className="pf-card-link">
+            See full profile <ArrowRight size={15} aria-hidden="true" />
+          </Link>
+        </div>
+      </div>
+    </article>
   );
 }

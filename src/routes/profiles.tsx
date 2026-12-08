@@ -228,14 +228,15 @@ function FilterPanel({
                     <label
                       key={s.id}
                       className={`pf-school-tile ${on ? "pf-school-tile--on" : ""}`}
+                      title={s.name}
                     >
                       <input
                         type="checkbox"
                         checked={on}
+                        aria-label={s.name}
                         onChange={() => onToggle("schools", s.id)}
                       />
                       <SchoolCrest id={s.id} large />
-                      <span className="pf-school-tile-name">{s.name}</span>
                       <span className="pf-school-tile-check" aria-hidden="true">
                         <Check size={11} strokeWidth={3} />
                       </span>
@@ -296,6 +297,8 @@ function ProfilesPage() {
   const search = Route.useSearch();
   const { schools: schoolsParam, major, theme, q, sort, view } = search;
   const [sheetOpen, setSheetOpen] = useState(false);
+  // One profile row open at a time keeps the list short.
+  const [openId, setOpenId] = useState<string | null>(null);
 
   const set = (patch: Partial<ProfilesSearch>) =>
     navigate({ search: (s) => ({ ...s, ...patch }), replace: true, resetScroll: false });
@@ -430,7 +433,11 @@ function ProfilesPage() {
                 <div className="pf-list">
                   {shown.map((p, i) => (
                     <Reveal key={p.id} delay={Math.min(i, 4) * 70}>
-                      <ProfileCard p={p} />
+                      <ProfileCard
+                        p={p}
+                        open={openId === p.id}
+                        onToggle={() => setOpenId((cur) => (cur === p.id ? null : p.id))}
+                      />
                     </Reveal>
                   ))}
                 </div>
