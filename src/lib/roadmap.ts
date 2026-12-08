@@ -320,7 +320,7 @@ const isOnline = (o: Opportunity) => o.region.includes("Remote");
 function isLocal(o: Opportunity, where: string | null): boolean {
   if (!where) return false;
   if (where === "outside")
-    return o.region.some((c) => c === "International" || c === "USA" || c === "Europe");
+    return o.region.some((c) => c !== "Remote" && c !== "Canada" && !provinceCode(c.toLowerCase()));
   const code = provinceCode(where);
   return code !== null && o.region.includes(code);
 }

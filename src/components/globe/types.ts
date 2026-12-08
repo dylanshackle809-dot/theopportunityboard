@@ -5,6 +5,10 @@ export interface GlobePin {
   placeName: string;
   lat: number;
   lng: number;
+  /** Saved logo path, e.g. "/logos/ubc.ca.webp"; absent when there is none. */
+  logo?: string;
+  /** Letters shown on the pin when there is no logo. */
+  mark: string;
 }
 
 export interface GlobeProps {

@@ -54,7 +54,19 @@ function pinElement(leaves: GlobePin[]): HTMLButtonElement {
   el.style.setProperty("--pin", color);
   const inner = document.createElement("span");
   inner.className = "gpin-inner";
-  inner.textContent = many ? String(leaves.length) : "";
+  if (many) {
+    inner.textContent = String(leaves.length);
+  } else if (leaves[0].logo) {
+    const img = document.createElement("img");
+    img.src = leaves[0].logo;
+    img.alt = "";
+    img.width = img.height = 96;
+    img.decoding = "async";
+    inner.append(img);
+  } else {
+    inner.classList.add("gpin-inner--mono");
+    inner.textContent = leaves[0].mark;
+  }
   el.append(inner);
   return el;
 }

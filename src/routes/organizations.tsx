@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { mailto, pageMeta } from "@/lib/site";
-import { partners, type Partner } from "@/lib/partners";
+import { partners } from "@/lib/partners";
 import { buttonClass } from "@/components/Button";
 import { Mascot } from "@/components/Mascot";
 import { PartnerCard } from "@/components/PartnerDirectory";
@@ -40,14 +40,10 @@ const GROUPS: { id: string; title: string; sub: string; types: string[] }[] = [
   },
 ];
 
-// Organizations near most of our readers (BC and the rest of Canada) come first.
-const byLocal = (a: Partner, b: Partner) =>
-  (a.region === "BC/Canada" ? 0 : 1) - (b.region === "BC/Canada" ? 0 : 1);
-
 function OrganizationsPage() {
   const grouped = GROUPS.map((g) => ({
     ...g,
-    list: partners.filter((p) => g.types.includes(p.opportunityType)).sort(byLocal),
+    list: partners.filter((p) => g.types.includes(p.opportunityType)),
   }));
   const known = new Set(GROUPS.flatMap((g) => g.types));
   const other = partners.filter((p) => !known.has(p.opportunityType));

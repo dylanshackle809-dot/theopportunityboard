@@ -9,6 +9,7 @@ import { deadlineUrgency } from "@/lib/dates";
 import { useSavedOpportunities } from "@/hooks/useSavedOpportunities";
 import { ShareButton } from "@/components/ShareButton";
 import { StatusPill } from "@/components/StatusPill";
+import { OrgLogo } from "@/components/OrgLogo";
 
 /** One opportunity in the directory. The whole card is a single link to its page. */
 export function OppCard({
@@ -63,11 +64,14 @@ export function OppCard({
           </button>
         </div>
       </div>
-      <h3 className="ocard-title">
-        <Link to="/opportunities/$id" params={{ id: String(o.id) }} className="ocard-link">
-          {o.name}
-        </Link>
-      </h3>
+      <div className="ocard-head">
+        <OrgLogo o={o} />
+        <h3 className="ocard-title">
+          <Link to="/opportunities/$id" params={{ id: String(o.id) }} className="ocard-link">
+            {o.name}
+          </Link>
+        </h3>
+      </div>
       <p className="ocard-desc">{o.description}</p>
       <p className="ocard-meta">
         <span className={dl.urgency === "soon" ? "ocard-due ocard-due--soon" : "ocard-due"}>

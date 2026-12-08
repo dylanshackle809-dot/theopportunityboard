@@ -20,6 +20,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { buttonClass } from "@/components/Button";
 import { Mascot } from "@/components/Mascot";
 import { Globe } from "@/components/globe/Globe";
+import { toPin } from "@/components/globe/toPin";
 import type { GlobePin } from "@/components/globe/types";
 import {
   Sheet,
@@ -204,24 +205,7 @@ function OpportunitiesPage() {
   );
 
   // Listings with a real venue, for the globe. All results, not just this page.
-  const pins = useMemo<GlobePin[]>(
-    () =>
-      filtered.flatMap((o) =>
-        o.place
-          ? [
-              {
-                id: o.id,
-                name: o.name,
-                category: o.category,
-                placeName: o.place.name,
-                lat: o.place.lat,
-                lng: o.place.lng,
-              },
-            ]
-          : [],
-      ),
-    [filtered],
-  );
+  const pins = useMemo<GlobePin[]>(() => filtered.flatMap((o) => toPin(o)), [filtered]);
 
   // A pin was clicked: turn to its page in the list and point at the card.
   const [hoveredId, setHoveredId] = useState<number | null>(null);
@@ -269,7 +253,7 @@ function OpportunitiesPage() {
           <h1>All opportunities</h1>
           <p>
             {opportunities.length} scholarships, competitions, programs and more. Spin the globe or
-            pick a province to see what you can apply to.
+            pick a region to see what you can apply to.
           </p>
         </header>
 
@@ -459,8 +443,8 @@ function OpportunitiesPage() {
               </p>
             </div>
             <p className="opps-globe-note">
-              Pins mark listings that happen at a place. Online and Canada-wide ones are in the list
-              only. Click a province to filter.
+              Pins mark listings that happen at a place. Online and country-wide ones are in the
+              list only. Click a province to filter.
             </p>
           </aside>
         </div>

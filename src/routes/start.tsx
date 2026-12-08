@@ -75,6 +75,7 @@ import { StatusPill } from "@/components/StatusPill";
 import { ProfileAvatar } from "@/components/ProfilesShell";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { OrgLogo } from "@/components/OrgLogo";
 
 export const Route = createFileRoute("/start")({
   head: () => ({
@@ -643,7 +644,10 @@ function PickCard({ pick, label }: { pick: OpportunityPick; label: string }) {
         <span className="pick-kind">{label}</span>
         <StatusPill opp={o} />
       </div>
-      <h2 className="pick-title">{o.name}</h2>
+      <div className="pick-head">
+        <OrgLogo o={o} />
+        <h2 className="pick-title">{o.name}</h2>
+      </div>
       <p className="pick-meta">
         {categoryNameById[o.category] ?? o.category} · {o.amount}
       </p>
