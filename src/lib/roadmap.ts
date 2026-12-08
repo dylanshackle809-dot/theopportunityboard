@@ -13,7 +13,8 @@ import { opportunities, type Opportunity, type RegionCode } from "./opportunitie
 import { partners, type Partner } from "./partners";
 import { profiles, type Profile } from "./profiles";
 import { deadlineUrgency } from "./dates";
-import { PROVINCES, isApplicable } from "./regions";
+import { AREAS, PROVINCES, isApplicable, whereLabel } from "./regions";
+import { distanceKm } from "./geo";
 import { scoreProfile, type BuildId, type QuizAnswers } from "./match";
 
 /* ------------------------------------------------------------------ */
@@ -227,12 +228,6 @@ const gradeLevelsFor: Record<GradeId, string[]> = {
   after: ["CEGEP", "University"],
 };
 
-/** Province value from regions.ts, or "outside" for outside Canada. */
-export const whereOptions: Choice[] = [
-  ...PROVINCES.map((p) => ({ id: p.value, label: p.label })),
-  { id: "outside", label: "Outside Canada" },
-];
-
 export type FormatId = "online" | "in-person" | "either";
 
 export const formatOptions: Choice<FormatId>[] = [
@@ -262,7 +257,11 @@ export interface RoadmapAnswers {
   goals: GoalId[]; // up to 2
   style: StyleId | null;
   grade: GradeId | null;
-  where: string | null; // province value or "outside"
+  where: string | null; // see WhereValue in regions.ts; "all" when they skipped
+  /** The city they picked, e.g. "Boston, Massachusetts"; null if none. */
+  place: string | null;
+  /** That city's [lat, lng], used to find programs nearby. */
+  coords: [number, number] | null;
   format: FormatId | null;
   time: TimeId | null;
   cost: CostId | null;
@@ -274,6 +273,8 @@ export const emptyRoadmap: RoadmapAnswers = {
   style: null,
   grade: null,
   where: null,
+  place: null,
+  coords: null,
   format: null,
   time: null,
   cost: null,
@@ -317,11 +318,22 @@ const provinceCode = (where: string | null): RegionCode | null =>
 
 const isOnline = (o: Opportunity) => o.region.includes("Remote");
 
-function isLocal(o: Opportunity, where: string | null): boolean {
-  if (!where) return false;
-  if (where === "outside")
+/** How far from their city still counts as "near you". */
+const NEAR_KM = 150;
+
+const areaCode = (where: string | null): RegionCode | null =>
+  AREAS.find((a) => a.value === where)?.code ?? null;
+
+function isLocal(o: Opportunity, a: RoadmapAnswers): boolean {
+  if (!a.where) return false;
+  // Pinned to a real place: judge by distance from their city.
+  if (a.coords && o.place)
+    return distanceKm(a.coords[0], a.coords[1], o.place.lat, o.place.lng) <= NEAR_KM;
+  // A country-wide listing with no venue isn't "near" a city.
+  if (a.coords && areaCode(a.where)) return false;
+  if (a.where === "outside")
     return o.region.some((c) => c !== "Remote" && c !== "Canada" && !provinceCode(c.toLowerCase()));
-  const code = provinceCode(where);
+  const code = provinceCode(a.where) ?? areaCode(a.where);
   return code !== null && o.region.includes(code);
 }
 
@@ -499,7 +511,7 @@ export function buildRoadmap(a: RoadmapAnswers, now = new Date()): Roadmap {
     local = next ? { ...next, kind: "online" } : null;
   } else {
     const localPool = rank(
-      eligible.filter((o) => isLocal(o, a.where) && !isOnline(o)),
+      eligible.filter((o) => isLocal(o, a) && !isOnline(o)),
       a,
     );
     // Nothing just for their province? Fall back to Canada-wide, in person.
@@ -511,7 +523,7 @@ export function buildRoadmap(a: RoadmapAnswers, now = new Date()): Roadmap {
     if (best) {
       const reasons = localPool[0]
         ? [
-            `Near you in ${whereOptions.find((w) => w.id === a.where)?.label ?? "your area"}`,
+            `Near you in ${a.place ?? (a.where && a.where !== "outside" && a.where !== "all" ? whereLabel(a.where) : "your area")}`,
             ...best.reasons,
           ]
         : best.reasons;
