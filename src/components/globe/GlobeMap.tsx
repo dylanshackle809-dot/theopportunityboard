@@ -1,32 +1,25 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link } from "@tanstack/react-router";
-import { Map as MlMap, Marker, Popup, setWorkerUrl } from "maplibre-gl";
-import "maplibre-gl/dist/maplibre-gl.css";
-import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
+import mapboxgl, { Map as MbMap, Marker, Popup } from "mapbox-gl";
+import "mapbox-gl/dist/mapbox-gl.css";
 import Supercluster from "supercluster";
-import { feature, mesh } from "topojson-client";
-import type { GeometryCollection, Topology } from "topojson-specification";
-import type { Feature, FeatureCollection, MultiLineString, Point } from "geojson";
+import type { Feature, FeatureCollection, Point } from "geojson";
 import { ArrowRight, Expand, LocateFixed, Minus, Plus, RotateCcw, Shrink, X } from "lucide-react";
-import worldTopo from "world-atlas/countries-110m.json";
 import provincesJson from "./data/canada-provinces.json";
 import { categoryConfig, categoryNameById } from "@/lib/categoryDisplay";
 import { PROVINCES } from "@/lib/regions";
-import { buildStyle } from "./style";
+import { addProvinceLayers, FOG, STANDARD_CONFIG, STYLE_URL } from "./style";
 import { fitZoom, VIEWS } from "./views";
 import type { GlobePin, GlobeProps } from "./types";
 
-// The worker must be set before the first map. At module scope so bundlers keep it.
-setWorkerUrl(workerUrl);
+// A public token (pk.): it ships to every browser by design. Lock it to the
+// site's addresses in the Mapbox account so nobody else can spend it.
+mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN ?? "";
 
-const world = worldTopo as unknown as Topology<{ countries: GeometryCollection }>;
-const LAND = feature(world, world.objects.countries) as FeatureCollection;
-// Shared borders only: coastlines come free from the fill, and this avoids seam lines.
-const BORDERS = mesh(world, world.objects.countries, (a, b) => a !== b) as MultiLineString;
 const PROVINCE_SHAPES = provincesJson as unknown as FeatureCollection;
 
-const MAX_ZOOM = 7.5;
+const MAX_ZOOM = 16;
 const provinceValue = new Map(PROVINCES.map((p) => [p.code as string, p.value]));
 const provinceCode = new Map(PROVINCES.map((p) => [p.value, p.code as string]));
 
@@ -76,7 +69,7 @@ export default function GlobeMap({
 }: GlobeProps) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const boxRef = useRef<HTMLDivElement>(null);
-  const mapRef = useRef<MlMap | null>(null);
+  const mapRef = useRef<MbMap | null>(null);
   const markersRef = useRef(new Map<string, Marker>());
   const elByPinRef = useRef(new Map<number, HTMLElement>());
   const touchedRef = useRef(false);
@@ -97,20 +90,21 @@ export default function GlobeMap({
     if (!el) return;
     const hero = variant === "hero";
     const start = viewFor(el, where, hero ? 0.05 : 0);
-    let map: MlMap;
+    let map: MbMap;
     try {
-      map = new MlMap({
+      map = new MbMap({
         container: el,
-        style: buildStyle(LAND, BORDERS, PROVINCE_SHAPES),
+        style: STYLE_URL,
+        config: { basemap: STANDARD_CONFIG },
+        projection: "globe",
         center: start.center,
         zoom: start.zoom,
-        minZoom: -1,
+        minZoom: 0,
         maxZoom: MAX_ZOOM,
         attributionControl: false,
         dragRotate: false,
         pitchWithRotate: false,
         touchPitch: false,
-        renderWorldCopies: false,
         scrollZoom: !hero,
         // On touch screens one finger scrolls the page and two move the globe.
         cooperativeGestures: !hero && window.matchMedia("(pointer: coarse)").matches,
@@ -121,6 +115,12 @@ export default function GlobeMap({
     }
     mapRef.current = map;
     map.touchZoomRotate.disableRotation();
+    // Mapbox requires its credit on the map; compact keeps it to a small (i) button.
+    map.addControl(new mapboxgl.AttributionControl({ compact: true }), "bottom-right");
+    map.on("style.load", () => {
+      map.setFog(FOG);
+      addProvinceLayers(map, PROVINCE_SHAPES);
+    });
     map.on("load", () => setReady(true));
     map.on("zoom", () => setZoomStep(Math.floor(map.getZoom() + 0.15)));
     const touch = () => {
@@ -163,7 +163,7 @@ export default function GlobeMap({
 
   /* ── Pins: cluster, then add, keep or remove markers ── */
   const index = useMemo(() => {
-    const sc = new Supercluster<{ pin: GlobePin }>({ radius: 44, maxZoom: 7 });
+    const sc = new Supercluster<{ pin: GlobePin }>({ radius: 44, maxZoom: 12 });
     sc.load(
       pins.map(
         (pin): PinPoint => ({
@@ -204,14 +204,14 @@ export default function GlobeMap({
           touchedRef.current = true;
           const samePlace = leaves.every((l) => l.lat === leaves[0].lat && l.lng === leaves[0].lng);
           const expand = clusterId !== null ? index.getClusterExpansionZoom(clusterId) : 99;
-          if (leaves.length > 1 && !samePlace && expand <= 7) {
+          if (leaves.length > 1 && !samePlace && expand <= 12) {
             map.easeTo({ center: [lng, lat], zoom: expand + 0.4, duration: 600 });
             return;
           }
           setPopup({ pins: leaves, lng, lat });
           if (leaves.length === 1) cb.current.onSelect?.(leaves[0].id);
         });
-        marker = new Marker({ element: el, anchor: "bottom", opacityWhenCovered: "0" })
+        marker = new Marker({ element: el, anchor: "bottom", occludedOpacity: 0 })
           .setLngLat([lng, lat])
           .addTo(map);
         markers.set(key, marker);
