@@ -11,7 +11,8 @@ import {
   SlidersHorizontal,
 } from "lucide-react";
 import { opportunities, categories, type Opportunity } from "@/lib/opportunities";
-import { PROVINCES, isApplicable, isWhereValue, whereLabel } from "@/lib/regions";
+import { isApplicable, isWhereValue, whereLabel } from "@/lib/regions";
+import { LocationPicker } from "@/components/LocationPicker";
 import { deadlineUrgency, type DeadlineUrgency } from "@/lib/dates";
 import { useSavedOpportunities } from "@/hooks/useSavedOpportunities";
 import { OppCard } from "@/components/OppCard";
@@ -285,21 +286,14 @@ function OpportunitiesPage() {
                 </SheetDescription>
               </SheetHeader>
 
-              <FilterGroup label="Where do you live?">
-                <select
-                  className="opps-select"
-                  value={where}
-                  onChange={(e) => set({ where: e.target.value })}
-                  aria-label="Where do you live?"
-                >
-                  <option value="all">Anywhere</option>
-                  {PROVINCES.map((p) => (
-                    <option key={p.value} value={p.value}>
-                      {p.label}
-                    </option>
-                  ))}
-                  <option value="outside">Outside Canada</option>
-                </select>
+              <FilterGroup label="Where are you based?">
+                <LocationPicker
+                  compact
+                  chosen={where === "all" ? null : whereLabel(where)}
+                  skipLabel="Show everywhere"
+                  onPick={(pl) => set({ where: pl.where })}
+                  onSkip={() => set({ where: "all" })}
+                />
               </FilterGroup>
 
               <FilterGroup label="Grade">
