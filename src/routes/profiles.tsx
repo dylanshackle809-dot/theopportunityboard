@@ -9,23 +9,15 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { buttonClass } from "@/components/Button";
 import { useMemo, useState } from "react";
 import {
-  Atom,
-  Brain,
   Briefcase,
-  Building2,
   Check,
   ChevronDown,
   Code,
   Compass,
-  Cpu,
-  Dna,
   FlaskConical,
   GraduationCap,
   HeartHandshake,
-  Landmark,
-  Leaf,
   Palette,
-  PenTool,
   Rocket,
   Scale,
   Search,
@@ -299,7 +291,7 @@ function FilterPanel({
 function ProfilesPage() {
   const navigate = Route.useNavigate();
   const search = Route.useSearch();
-  const { schools: schoolsParam, major, theme, q, sort, view } = search;
+  const { schools: schoolsParam, major, theme, q, sort } = search;
   const [sheetOpen, setSheetOpen] = useState(false);
   // One profile row open at a time keeps the list short.
   const [openId, setOpenId] = useState<string | null>(null);

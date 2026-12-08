@@ -1,4 +1,4 @@
-import { categories } from "@/lib/opportunities";
+import { categories } from "@/lib/categories";
 
 /* One category palette for the whole site, bright, one hue each.
    `color` is text/icon on `soft` (all pairs pass 4.5:1). The list cards, the

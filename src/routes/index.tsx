@@ -71,7 +71,10 @@ const faqs = [
 /** The next dated deadlines, for the moving strip. */
 function useUpcoming() {
   return useMemo(() => {
-    const today = new Date().toISOString().slice(0, 10);
+    // Local date, not UTC: toISOString() is already "tomorrow" on a
+    // North American evening, which dropped deadlines due tomorrow.
+    const now = new Date();
+    const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
     return opportunities
       .filter(
         (o) => o.deadlineStatus !== "closed" && o.deadlineSort > today && o.deadlineSort < "2099",
@@ -219,7 +222,7 @@ function Index() {
                   Browse opportunities <ArrowRight size={16} aria-hidden="true" />
                 </Link>
               </div>
-              <DirectoryDemo />
+              <DirectoryDemo total={opportunities.length} pinned={PINS.length} />
             </Reveal>
 
             <Reveal className="lp-way lp-way--profiles">

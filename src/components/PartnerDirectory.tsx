@@ -1,9 +1,5 @@
-import { useMemo, useState } from "react";
 import { Instagram, Linkedin, Facebook, Globe, MapPin } from "lucide-react";
-import { partners, type Partner } from "@/lib/partners";
-import { Reveal } from "@/components/Reveal";
-
-type RegionFilter = "all" | "BC/Canada" | "International";
+import type { Partner } from "@/lib/partners";
 
 /* lucide-react has no TikTok glyph — small inline brand mark. */
 function TikTokIcon({ size = 15 }: { size?: number }) {
@@ -19,27 +15,6 @@ function TikTokIcon({ size = 15 }: { size?: number }) {
       <path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12v-3.2a5.8 5.8 0 0 0-.77-.05A5.79 5.79 0 1 0 15.65 15.4V9.01a7.35 7.35 0 0 0 4.35 1.41V7.3a4.28 4.28 0 0 1-3.4-1.48Z" />
     </svg>
   );
-}
-
-const ARTICLES = new Set(["the", "a", "an", "of", "and", "&"]);
-export function initials(name: string): string {
-  const words = name.split(/\s+/).filter((w) => w && !ARTICLES.has(w.toLowerCase()));
-  const pick = (words.length ? words : name.split(/\s+/)).slice(0, 2);
-  return pick.map((w) => w[0]?.toUpperCase() ?? "").join("") || name.slice(0, 2).toUpperCase();
-}
-
-const AVATAR_TINTS = [
-  { bg: "rgba(29, 78, 216, 0.10)", color: "#1d4ed8" },
-  { bg: "rgba(21, 128, 61, 0.10)", color: "#15803d" },
-  { bg: "rgba(180, 83, 9, 0.10)", color: "#b45309" },
-  { bg: "rgba(59, 91, 219, 0.10)", color: "#3451c6" },
-  { bg: "rgba(190, 24, 93, 0.09)", color: "#be185d" },
-  { bg: "rgba(2, 105, 161, 0.09)", color: "#0369a1" },
-];
-export function tintFor(name: string) {
-  let h = 0;
-  for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) >>> 0;
-  return AVATAR_TINTS[h % AVATAR_TINTS.length];
 }
 
 /* Build social links; empty handles are skipped by the caller. */
@@ -125,57 +100,5 @@ export function PartnerCard({ p }: { p: Partner }) {
         )}
       </div>
     </article>
-  );
-}
-
-/** Region filter + responsive grid of partner cards. Page-agnostic (no header). */
-export function PartnerDirectory() {
-  const [region, setRegion] = useState<RegionFilter>("all");
-
-  // Always feature BC/Canada first; then apply the region filter.
-  const ordered = useMemo(
-    () =>
-      [...partners].sort(
-        (a, b) => (a.region === "BC/Canada" ? 0 : 1) - (b.region === "BC/Canada" ? 0 : 1),
-      ),
-    [],
-  );
-  const counts = useMemo(
-    () => ({
-      all: partners.length,
-      "BC/Canada": partners.filter((p) => p.region === "BC/Canada").length,
-      International: partners.filter((p) => p.region === "International").length,
-    }),
-    [],
-  );
-  const shown = region === "all" ? ordered : ordered.filter((p) => p.region === region);
-
-  const filters: RegionFilter[] = ["all", "BC/Canada", "International"];
-
-  return (
-    <>
-      <div className="chip-group" role="group" aria-label="Filter partners by region">
-        {filters.map((f) => (
-          <button
-            key={f}
-            type="button"
-            className={`chip ${region === f ? "active" : ""}`}
-            onClick={() => setRegion(f)}
-            aria-pressed={region === f}
-          >
-            {f === "all" ? "All" : f}
-            <span className="chip-count">{counts[f]}</span>
-          </button>
-        ))}
-      </div>
-
-      <div className="hp-grid">
-        {shown.map((p, i) => (
-          <Reveal key={p.name} delay={(i % 3) * 100}>
-            <PartnerCard p={p} />
-          </Reveal>
-        ))}
-      </div>
-    </>
   );
 }

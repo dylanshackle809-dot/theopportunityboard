@@ -64,7 +64,6 @@ import {
   timeOptions,
   whereOptions,
   type Choice,
-  type InterestId,
   type OpportunityPick,
   type RoadmapAnswers,
   type ScoredPartner,
