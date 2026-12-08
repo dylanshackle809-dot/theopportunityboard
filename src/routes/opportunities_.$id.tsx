@@ -213,7 +213,7 @@ function OpportunityDetail() {
                 <h2 id="did-this">Students who did this</h2>
                 {students.map((p) => (
                   <Link key={p.id} to="/profiles/$id" params={{ id: p.id }} className="person-row">
-                    <ProfileAvatar name={p.name} photo={p.photo} />
+                    <ProfileAvatar name={p.name} photo={p.photo} theme={p.themes[0]} />
                     <span className="person-row-text">
                       <strong>{p.name}</strong>
                       <span className="person-row-meta">

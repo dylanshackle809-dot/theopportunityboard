@@ -587,7 +587,11 @@ function Results({
 
       {board.profile && (
         <Link to="/profiles/$id" params={{ id: board.profile.id }} className="person-row">
-          <ProfileAvatar name={board.profile.name} photo={board.profile.photo} />
+          <ProfileAvatar
+            name={board.profile.name}
+            photo={board.profile.photo}
+            theme={board.profile.themes[0]}
+          />
           <span className="person-row-text">
             <span className="person-row-kicker">Someone with your interests</span>
             <strong>{board.profile.name}</strong>
