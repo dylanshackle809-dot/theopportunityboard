@@ -32,7 +32,7 @@ function viewFor(el: HTMLElement, where: string, extra = 0) {
   const v = VIEWS[where] ?? VIEWS.all;
   return {
     center: v.center,
-    zoom: fitZoom(el.clientWidth, el.clientHeight, v.center[1]) + v.zoomIn + extra,
+    zoom: fitZoom(el.clientWidth, el.clientHeight, v.center[1], 0.9) + v.zoomIn + extra,
   };
 }
 
@@ -116,7 +116,7 @@ export default function GlobeMap({
     mapRef.current = map;
     map.touchZoomRotate.disableRotation();
     // Mapbox requires its credit on the map; compact keeps it to a small (i) button.
-    map.addControl(new mapboxgl.AttributionControl({ compact: true }), "bottom-right");
+    map.addControl(new mapboxgl.AttributionControl({ compact: true }), "bottom-left");
     map.on("style.load", () => {
       map.setFog(FOG);
       addProvinceLayers(map, PROVINCE_SHAPES);
