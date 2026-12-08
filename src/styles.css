@@ -3798,7 +3798,8 @@ a.pf-chip--blue:hover {
 }
 .opps-globe {
   position: relative;
-  height: calc(100vh - 160px);
+  /* Near-square and never taller than the window, so the whole globe stays in view. */
+  height: min(calc(100vh - 170px), 660px);
   min-height: 460px;
   overflow: hidden;
   border: 1px solid var(--border-color);
@@ -5073,4 +5074,24 @@ a.pf-chip--blue:hover {
 }
 .ocard-cat {
   white-space: nowrap;
+}
+
+/*
+ * Pressed and hovered controls shrink or lift. Without this, a click near the
+ * edge starts on the control and ends just outside it, and the browser drops
+ * it. An invisible margin keeps the pointer inside while the control moves.
+ */
+.btn,
+.quiz-opt,
+.save-btn,
+.share-btn {
+  position: relative;
+}
+.btn::after,
+.quiz-opt::after,
+.save-btn::after,
+.share-btn::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
 }
