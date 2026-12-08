@@ -1,5 +1,6 @@
+import type { CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
-import { Heart } from "lucide-react";
+import { Heart, MapPin } from "lucide-react";
 import { toast } from "sonner";
 import { type Opportunity } from "@/lib/opportunities";
 import { regionLabel } from "@/lib/regions";
@@ -10,7 +11,17 @@ import { ShareButton } from "@/components/ShareButton";
 import { StatusPill } from "@/components/StatusPill";
 
 /** One opportunity in the directory. The whole card is a single link to its page. */
-export function OppCard({ o }: { o: Opportunity }) {
+export function OppCard({
+  o,
+  onHover,
+  flash = false,
+}: {
+  o: Opportunity;
+  /** Tells the page which card is under the pointer, so the globe can light its pin. */
+  onHover?: (id: number | null) => void;
+  /** Briefly ring the card after its pin was clicked. */
+  flash?: boolean;
+}) {
   const cfg = categoryConfig[o.category];
   const dl = deadlineUrgency(o);
   const { isSaved, toggle } = useSavedOpportunities();
@@ -26,14 +37,17 @@ export function OppCard({ o }: { o: Opportunity }) {
   };
 
   return (
-    <article className="ocard" style={{ borderTopColor: cfg?.color }}>
+    <article
+      id={`opp-${o.id}`}
+      className={`ocard ${flash ? "is-flash" : ""}`}
+      style={{ "--cat": cfg?.color, "--cat-soft": cfg?.soft } as CSSProperties}
+      onPointerEnter={onHover && o.place ? () => onHover(o.id) : undefined}
+      onPointerLeave={onHover && o.place ? () => onHover(null) : undefined}
+      onFocus={onHover && o.place ? () => onHover(o.id) : undefined}
+      onBlur={onHover && o.place ? () => onHover(null) : undefined}
+    >
       <div className="ocard-top">
-        <span
-          className="ocard-cat"
-          style={cfg ? { background: cfg.soft, color: cfg.color } : undefined}
-        >
-          {categoryNameById[o.category] ?? o.category}
-        </span>
+        <span className="ocard-cat">{categoryNameById[o.category] ?? o.category}</span>
         <StatusPill opp={o} />
         <div className="ocard-actions">
           <ShareButton path={`/opportunities/${o.id}`} title={o.name} text={o.description} />
@@ -63,7 +77,14 @@ export function OppCard({ o }: { o: Opportunity }) {
         {o.amount}
       </p>
       <div className="ocard-tags">
-        <span className="ocard-tag">{regionLabel(o.region)}</span>
+        {o.place ? (
+          <span className="ocard-tag ocard-tag--place">
+            <MapPin size={12} aria-hidden="true" />
+            {o.place.name}
+          </span>
+        ) : (
+          <span className="ocard-tag">{regionLabel(o.region)}</span>
+        )}
         {o.gradeLevels.slice(0, 2).map((g) => (
           <span className="ocard-tag" key={g}>
             {g}
