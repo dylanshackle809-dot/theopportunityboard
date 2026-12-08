@@ -5066,3 +5066,11 @@ a.pf-chip--blue:hover {
     transform: translateY(16px) scale(0.98);
   }
 }
+
+/* Card labels never break mid-phrase; the row wraps instead. */
+.ocard-top {
+  flex-wrap: wrap;
+}
+.ocard-cat {
+  white-space: nowrap;
+}
