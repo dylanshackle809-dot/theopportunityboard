@@ -377,9 +377,9 @@ export interface SchoolSection {
 }
 
 export const schoolSections: SchoolSection[] = [
-  { label: "Canadian Universities", schools: schools.filter((s) => s.country === "CA") },
   { label: "Ivy League", schools: schools.filter((s) => s.usTier === "ivy") },
   { label: "Top Private Schools", schools: schools.filter((s) => s.usTier === "top-private") },
   { label: "UC Schools", schools: schools.filter((s) => s.usTier === "uc") },
   { label: "Top Public Schools", schools: schools.filter((s) => s.usTier === "top-public") },
+  { label: "Canadian Universities", schools: schools.filter((s) => s.country === "CA") },
 ];

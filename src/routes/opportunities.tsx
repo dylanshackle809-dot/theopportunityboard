@@ -269,7 +269,7 @@ function OpportunitiesPage() {
           <h1>All opportunities</h1>
           <p>
             {opportunities.length} scholarships, competitions, programs and more. Spin the globe or
-            pick a province to see what you can apply to.
+            pick a region to see what you can apply to.
           </p>
         </header>
 
@@ -459,8 +459,8 @@ function OpportunitiesPage() {
               </p>
             </div>
             <p className="opps-globe-note">
-              Pins mark listings that happen at a place. Online and Canada-wide ones are in the list
-              only. Click a province to filter.
+              Pins mark listings that happen at a place. Online and country-wide ones are in the
+              list only. Click a province to filter.
             </p>
           </aside>
         </div>

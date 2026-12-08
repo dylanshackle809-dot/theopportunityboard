@@ -48,7 +48,7 @@ const stats = [
 const faqs = [
   {
     q: "What is The Opportunity Board?",
-    a: "A free directory of opportunities for high school students in Canada and beyond, plus real profiles of admitted students so you can see what worked for them. It's run by students. There are no accounts and no paywalls.",
+    a: "A free directory of opportunities for high school students around the world, plus real profiles of admitted students so you can see what worked for them. It's run by students. There are no accounts and no paywalls.",
   },
   {
     q: "How do you check listings?",
@@ -56,11 +56,11 @@ const faqs = [
   },
   {
     q: "How does Build my board pick things for me?",
-    a: "It hides anything you can't apply to (wrong grade, wrong province, closed, or paid when you asked for free), then ranks the rest by how well they match your interests, goals and time. Your answers stay in your browser.",
+    a: "It hides anything you can't apply to (wrong grade, wrong region, closed, or paid when you asked for free), then ranks the rest by how well they match your interests, goals and time. Your answers stay in your browser.",
   },
   {
     q: "Why do only some listings have a pin on the globe?",
-    a: "A pin means the opportunity happens at a real place, like a campus program or a hospital volunteer role. Canada-wide scholarships and online contests have no single place, so they are in the list without a pin.",
+    a: "A pin means the opportunity happens at a real place, like a campus program or a hospital volunteer role. Country-wide scholarships and online contests have no single place, so they are in the list without a pin.",
   },
   {
     q: "Is it really free?",
@@ -215,7 +215,7 @@ function Index() {
               <div className="lp-way-text">
                 <h3>Spin the globe, filter the list</h3>
                 <p>
-                  Every listing in one place. Filter by grade, province and deadline, and see which
+                  Every listing in one place. Filter by grade, region and deadline, and see which
                   ones happen near you.
                 </p>
                 <Link to="/opportunities" className={buttonClass("secondary", "md")}>
