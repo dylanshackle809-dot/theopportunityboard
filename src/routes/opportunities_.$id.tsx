@@ -23,6 +23,7 @@ import { useSavedOpportunities } from "@/hooks/useSavedOpportunities";
 import { buttonClass } from "@/components/Button";
 import { Mascot } from "@/components/Mascot";
 import { OppCard } from "@/components/OppCard";
+import { OrgLogo } from "@/components/OrgLogo";
 import { regionLabel } from "@/lib/regions";
 import { ProfileAvatar } from "@/components/ProfilesShell";
 import { ShareButton } from "@/components/ShareButton";
@@ -176,7 +177,10 @@ function OpportunityDetail() {
                 </span>
               )}
             </div>
-            <h1>{opp.name}</h1>
+            <div className="detail-titlerow">
+              <OrgLogo o={opp} size="lg" />
+              <h1>{opp.name}</h1>
+            </div>
             <p className="detail-lede">{opp.description}</p>
           </div>
         </header>

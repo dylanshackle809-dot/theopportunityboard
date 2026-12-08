@@ -3599,35 +3599,47 @@ a.pf-chip--blue:hover {
 }
 .gpin-inner {
   position: relative;
-  display: block;
-  width: 20px;
-  height: 20px;
-  margin-bottom: 9px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 8px;
+  padding: 5px;
   border-radius: 50%;
-  background:
-    radial-gradient(circle at 34% 30%, rgba(255, 255, 255, 0.75) 0 16%, transparent 17%), var(--pin);
-  border: 2.5px solid #fff;
-  box-shadow: 0 4px 8px rgba(15, 18, 34, 0.3);
-  transform-origin: 50% calc(100% + 9px);
+  background: #fff;
+  border: 2px solid #fff;
+  box-shadow: 0 3px 8px rgba(15, 18, 34, 0.32);
+  transform-origin: 50% calc(100% + 8px);
   transition: transform 200ms var(--ease-spring);
 }
+/* The point of the pin, in the listing's category colour. */
 .gpin-inner::after {
   content: "";
   position: absolute;
   left: 50%;
-  top: 100%;
-  width: 3px;
-  height: 10px;
+  top: calc(100% - 1px);
   translate: -50% 0;
-  border-radius: 0 0 2px 2px;
-  background: linear-gradient(#9aa0b4, #5b6172);
+  border: 7px solid transparent;
+  border-top: 9px solid var(--pin);
+  border-bottom: 0;
+}
+.gpin-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.gpin-inner--mono {
+  background: var(--pin);
+  color: #fff;
+  font: 800 0.85rem var(--font-body);
+  letter-spacing: 0.02em;
 }
 .gpin--cluster .gpin-inner {
-  display: grid;
-  place-items: center;
   width: 34px;
   height: 34px;
   margin-bottom: 0;
+  padding: 0;
   background: var(--pin);
   color: #fff;
   font: 700 0.82rem var(--font-body);
@@ -5393,4 +5405,53 @@ a.pf-chip--blue:hover {
 }
 .pf-list {
   scroll-margin-top: 90px;
+}
+
+/* Organization logos beside listing titles (OrgLogo). */
+.ocard-head,
+.pick-head,
+.detail-titlerow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.ocard-head .ocard-title,
+.pick-head .pick-title,
+.detail-titlerow h1 {
+  min-width: 0;
+}
+.org-logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0.3rem;
+  border-radius: 0.7rem;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+.org-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.org-logo--lg {
+  width: 4rem;
+  height: 4rem;
+  padding: 0.45rem;
+  border-radius: 0.95rem;
+}
+.org-logo--mono {
+  padding: 0;
+  background: var(--cat-soft, var(--bg-secondary));
+  border-color: transparent;
+  color: var(--cat, var(--ink));
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+.org-logo--lg.org-logo--mono {
+  font-size: 1.35rem;
 }
