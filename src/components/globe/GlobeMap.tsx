@@ -96,7 +96,7 @@ export default function GlobeMap({
     const el = boxRef.current;
     if (!el) return;
     const hero = variant === "hero";
-    const start = viewFor(el, where, hero ? 0.1 : 0);
+    const start = viewFor(el, where, hero ? 0.05 : 0);
     let map: MlMap;
     try {
       map = new MlMap({
