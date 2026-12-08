@@ -40,14 +40,22 @@ export const whereLabel = (where: WhereValue): string =>
  * Can a student in `where` apply to an opportunity with these region codes?
  * Province pick → their province + Canada-wide + Remote + International
  * (other-province-only, USA-only and Europe-only entries are hidden).
- * "outside" → Remote/International/USA/Europe (Canada-side entries hidden).
+ * "outside" → everything not limited to Canada (Canada-side entries hidden).
  */
+const OUTSIDE_CANADA = new Set<RegionCode>([
+  "Remote",
+  "International",
+  "USA",
+  "Europe",
+  "Asia",
+  "Oceania",
+  "Africa",
+  "LatinAmerica",
+]);
+
 export function isApplicable(region: RegionCode[], where: WhereValue): boolean {
   if (where === "all") return true;
-  if (where === "outside")
-    return region.some(
-      (c) => c === "Remote" || c === "International" || c === "USA" || c === "Europe",
-    );
+  if (where === "outside") return region.some((c) => OUTSIDE_CANADA.has(c));
   const province = provinceByValue.get(where);
   if (!province) return true;
   return region.some(
@@ -62,6 +70,10 @@ const REGION_LABEL: Partial<Record<RegionCode, string>> = {
   International: "International",
   USA: "USA",
   Europe: "Europe",
+  Asia: "Asia",
+  Oceania: "Australia & NZ",
+  Africa: "Africa",
+  LatinAmerica: "Latin America",
 };
 
 export const regionLabel = (region: RegionCode[]) =>
