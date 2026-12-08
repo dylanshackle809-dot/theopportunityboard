@@ -35,9 +35,10 @@ import {
   majorGroupFor,
   themeLabels,
   type MajorGroupId,
+  type Profile,
   type ThemeId,
 } from "@/lib/profiles";
-import { schoolSections } from "@/lib/schools";
+import { schoolById, schoolSections } from "@/lib/schools";
 import { SchoolCrest, ProfileCard } from "@/components/ProfilesShell";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Reveal } from "@/components/Reveal";
@@ -103,6 +104,9 @@ export const Route = createFileRoute("/profiles")({
   // Do not "fix" this with artificial delays.
   pendingComponent: ProfilesPending,
 });
+
+const hasUsAcceptance = (p: Profile) =>
+  p.acceptedSchoolIds.some((id) => schoolById[id]?.country === "US");
 
 /** Profiles shown before "Show all". */
 const PREVIEW = 8;
@@ -343,9 +347,12 @@ function ProfilesPage() {
         return [...list].sort((a, b) => a.name.localeCompare(b.name));
       case "gradYear":
         return [...list].sort((a, b) => (b.gradYear ?? 0) - (a.gradYear ?? 0));
-      default: // featured — verified first, then name
+      default: // featured — verified first, then US acceptances, then name
         return [...list].sort(
-          (a, b) => (b.verified ? 1 : 0) - (a.verified ? 1 : 0) || a.name.localeCompare(b.name),
+          (a, b) =>
+            (b.verified ? 1 : 0) - (a.verified ? 1 : 0) ||
+            (hasUsAcceptance(b) ? 1 : 0) - (hasUsAcceptance(a) ? 1 : 0) ||
+            a.name.localeCompare(b.name),
         );
     }
   }, [schoolsParam, major, theme, q, sort]);
