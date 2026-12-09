@@ -11,7 +11,7 @@ from PIL import Image, ImageChops
 raw, out, size = sys.argv[1], "public/logos", 96
 
 # Site-builder default icons, not the organization's own logo.
-SKIP = {"canuckplace.org", "sandraschmirler.org", "ssp.org", "parks.canada.ca", "whitney.org"}
+SKIP = {"canuckplace.org", "sandraschmirler.org", "ssp.org", "parks.canada.ca", "whitney.org", "portal.ciee.org.br", "worldphoto.org"}
 for path in glob.glob(os.path.join(raw, "*.img")):
     domain = os.path.basename(path)[:-4]
     if domain in SKIP:
