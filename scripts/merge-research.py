@@ -6,7 +6,10 @@ Ids start after the last hand-written listing (366) and follow the order below.
 import json, glob, re, datetime
 
 FILES = ["us-scholarships", "us-summer", "us-competitions", "us-local", "online",
-         "global-service", "uk-ireland", "europe", "asia", "south"]
+         "global-service", "uk-ireland", "europe", "asia", "south",
+         # Second pass. East Asia is last so ids already issued never move.
+         "r2-europe-west", "r2-europe-other", "r2-uk-ireland", "r2-asia-middle-east", "r2-latam",
+         "r2-africa-oceania", "r2-us-retry", "r2-us-more", "r2-global", "r2-east-asia"]
 FIRST_ID = 367
 
 # Duplicates of existing listings or of each other, and entries that failed review.
@@ -15,11 +18,28 @@ DROP = {
     "Young Poets Contest (Young Poets World)",         # small, unverified organiser
     "Aviation Challenge Mach III (U.S. Space & Rocket Center)",  # same camp as Advanced Space Academy
     "U.S. Advanced Cyber Academy (Space Camp)",
+    # Second pass: duplicates, guessed dates, and contests students can only enter through a national team.
+    "YoungArts National Competition",
+    "Brookhaven National Laboratory High School Research Program (HSRP)",
+    "Astro Pi Mission Zero",
+    "CMU-Q Summer College Preview Program (SCPP)",
+    "Khalifa University Ektashif STEM Camp",
+    "International Mathematical Olympiad (IMO) 2027",
+    "International Linguistics Olympiad (IOL) 2027",
+    "International Olympiad in Informatics (IOI) 2027",
+    "International Biology Olympiad (IBO) 2027",
+    "International Young Physicists' Tournament (IYPT) 2027",
+    "International Olympiad in Artificial Intelligence (IOAI) 2027",
+    "Caribbean STEM Olympiads (CSO)",
+    "Campamento Latinoamericano de Ciencia (CampLat)",
 }
 # (file, name) pairs dropped where the other file holds the better copy.
 DROP_IN = {("online", "Foyle Young Poets of the Year Award"),
            ("us-competitions", "Stanford Institutes of Medicine Summer Research Program")}
 FIX = {
+    "Technion Ignite: International High School Summer Program": {
+        "amount": "Paid program (see the Technion site for 2027 fees)",
+    },
     "MITES Summer (MIT)": {"deadline": "Est. 2027 — Feb (not yet announced)"},
     "Boston University High School Honors": {"deadline": "Est. 2027 — Mar (not yet announced)"},
     "Regeneron Science Talent Search": {
