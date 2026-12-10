@@ -27,7 +27,7 @@ export const partners: Partner[] = [
     region: "BC/Canada",
     theme: "Writing & Journalism",
     description:
-      "A Vancouver-based student publication that breaks down complex issues in politics, economics, and policy through its signature dual-lens format — pairing global, historical context with local impact and solutions. It gives young writers a place to publish rigorous, accessible analysis on the topics they care about.",
+      "A Vancouver-based student publication that breaks down complex issues in politics, economics, and policy through its signature dual-lens format, pairing global, historical context with local impact and solutions. It gives young writers a place to publish rigorous, accessible analysis on the topics they care about.",
     opportunity: "Student Writer positions",
     opportunityType: "Writing",
     instagram: "@twolensjournal",
@@ -40,7 +40,7 @@ export const partners: Partner[] = [
     region: "BC/Canada",
     theme: "Social Advocacy",
     description:
-      "A student-led, community-focused initiative shining a light on overlooked social issues — from period poverty and youth food insecurity to senior isolation, housing insecurity, and support for domestic-violence survivors. Through awareness campaigns and community events, they amplify unheard voices.",
+      "A student-led, community-focused initiative shining a light on overlooked social issues, from period poverty and youth food insecurity to senior isolation, housing insecurity, and support for domestic-violence survivors. Through awareness campaigns and community events, they amplify unheard voices.",
     opportunity: "Event volunteering, including the Women Empowerment Fair",
     opportunityType: "Volunteering",
     instagram: "@loose_leaf_project",
@@ -53,7 +53,7 @@ export const partners: Partner[] = [
     region: "BC/Canada",
     theme: "Medicine & Healthcare",
     description:
-      "Helps students explore and prepare for careers in medicine through internships, research, and hands-on learning across healthcare fields — giving aspiring medical professionals valuable experience for college applications.",
+      "Helps students explore and prepare for careers in medicine through internships, research, and hands-on learning across healthcare fields, giving aspiring medical professionals valuable experience for college applications.",
     opportunity: "Medical Careers Exploration Internship and Marketing Internship",
     opportunityType: "Internship",
     instagram: "@nextgen_med.21",
@@ -185,7 +185,7 @@ export const partners: Partner[] = [
     region: "International",
     theme: "Youth Leadership",
     description:
-      "A youth-led nonprofit inspiring and equipping young people to become tomorrow's leaders. Through research, content creation, and community outreach — much of it focused on global healthcare issues — members make a real impact while building leadership skills.",
+      "A youth-led nonprofit inspiring and equipping young people to become tomorrow's leaders. Through research, content creation, and community outreach, much of it focused on global healthcare issues, members make a real impact while building leadership skills.",
     opportunity: "Volunteer roles across research, content, and outreach",
     opportunityType: "Volunteering",
     instagram: "@globalfutureleaders_",
@@ -225,7 +225,7 @@ export const partners: Partner[] = [
     region: "International",
     theme: "Business & Marketing",
     description:
-      "An emerging student-led marketing and business platform that simplifies commerce — from marketing strategy and brand breakdowns to economics — through research-based articles. A learning hub for students curious about the business world.",
+      "An emerging student-led marketing and business platform that simplifies commerce, from marketing strategy and brand breakdowns to economics, through research-based articles. A learning hub for students curious about the business world.",
     opportunity: "Learning opportunities in business, marketing, and economics",
     opportunityType: "Program",
     instagram: "@caffeinatedcommerce",
@@ -251,7 +251,7 @@ export const partners: Partner[] = [
     region: "International",
     theme: "Arts & Healthcare",
     description:
-      "Makes healthcare less intimidating and more understandable for children through art, anatomy education, and interactive outreach — improving pediatric health literacy and creating child-friendly resources for medical settings.",
+      "Makes healthcare less intimidating and more understandable for children through art, anatomy education, and interactive outreach, improving pediatric health literacy and creating child-friendly resources for medical settings.",
     opportunity: "Volunteer roles creating anatomy workshops and magazine artwork",
     opportunityType: "Volunteering",
     instagram: "@artrx.project",
@@ -264,7 +264,7 @@ export const partners: Partner[] = [
     region: "International",
     theme: "Events & Community",
     description:
-      "A student-led organization that builds community through large-scale events — from essay awards to olympiads — bringing together diverse participants across their city and beyond, and seeking to build bridges with students worldwide.",
+      "A student-led organization that builds community through large-scale events, from essay awards to olympiads, bringing together diverse participants across their city and beyond, and seeking to build bridges with students worldwide.",
     opportunity: "Leadership, volunteering, and event participation (essay awards, olympiads)",
     opportunityType: "Leadership",
     instagram: "",

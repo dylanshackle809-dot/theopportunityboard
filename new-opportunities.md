@@ -1,6 +1,6 @@
 # New opportunities (285)
 
-Collected December 9, 2026 from each program's official page. "Est." deadlines are estimates from the last cycle; check the link before relying on them.
+Collected December 10, 2026 from each program's official page. "Est." deadlines are estimates from the last cycle; check the link before relying on them.
 
 ## United States (92)
 
@@ -31,7 +31,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### American Legion National High School Oratorical Contest
 
 - **Type:** competitions · **Value:** College scholarships
-- **Deadline:** Est. 2027 — varies by local Legion post
+- **Deadline:** Est. 2027, varies by local Legion post
 - **Who can apply:** US citizens or lawful permanent residents under age 20, enrolled in high school (grades 9-12).
 - **Where:** United States
 - **Link:** https://www.legion.org/oratorical
@@ -47,7 +47,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Art Institute of Chicago Teen Council
 
 - **Type:** internships · **Value:** Paid
-- **Deadline:** Est. 2027 — Jun 30
+- **Deadline:** Est. Jun 30, 2027
 - **Who can apply:** Teens enrolled in Chicagoland high schools; the 2026–27 council ran Sep 12, 2026 to Jun 12, 2027.
 - **Where:** Art Institute of Chicago, Chicago
 - **Link:** https://www.artic.edu/learn-with-us/teens/opportunities-for-teens
@@ -55,7 +55,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### ASM Materials Camp (University of Washington)
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — Mar 15
+- **Deadline:** Est. Mar 15, 2027
 - **Who can apply:** Sophomores attending high school in the greater Seattle area; no engineering experience needed and U.S. citizenship is not required; a 3.0 GPA is preferred.
 - **Where:** University of Washington, Seattle, WA
 - **Link:** https://mse.washington.edu/community/materialscamp-hs
@@ -63,7 +63,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Boston SuccessLink Youth Employment Program
 
 - **Type:** internships · **Value:** Paid
-- **Deadline:** Est. 2027 — Spring (not yet announced)
+- **Deadline:** Est. Spring 2027 (not yet announced)
 - **Who can apply:** Boston youth, typically aged 14–24 (page lists employer partner info; check futureBOS). 2026 applications are closed; 2027–28 details pending.
 - **Where:** Boston City Hall, Boston
 - **Link:** https://www.boston.gov/health-and-human-services/successlink-youth-employment
@@ -79,7 +79,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Brower Youth Awards
 
 - **Type:** competitions · **Value:** $3,000 cash prize plus film and trip
-- **Deadline:** Est. 2027 — Mar 31
+- **Deadline:** Est. Mar 31, 2027
 - **Who can apply:** Youth aged 13 to 22 (as of the deadline) living in North America, including Mexico, Canada and U.S. territories; selected on environmental leadership. The 2026 deadline was March 31, 2026.
 - **Where:** United States, Canada, Latin America · open to international students
 - **Link:** https://www.broweryouthawards.org/programs/brower-youth-awards/apply/
@@ -87,7 +87,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Career Connected Learning PHL (C2L-PHL)
 
 - **Type:** internships · **Value:** Paid (stipend)
-- **Deadline:** Est. 2027 — Spring (not yet announced)
+- **Deadline:** Est. Spring 2027 (not yet announced)
 - **Who can apply:** Philadelphia residents aged 12–24; one application per cycle, priority to in-school youth. Summer 2026 registration has closed.
 - **Where:** Philadelphia City Hall, Philadelphia
 - **Link:** https://www.phila.gov/programs/summer-jobs-for-teens/
@@ -103,7 +103,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Chicago Youth Works (formerly One Summer Chicago)
 
 - **Type:** internships · **Value:** Paid
-- **Deadline:** Est. 2027 — Spring/Summer (not yet announced)
+- **Deadline:** Est. 2027, Spring/Summer (not yet announced)
 - **Who can apply:** Chicago residents aged 14–24 across the program options; see the site for each track.
 - **Where:** Chicago City Hall, Chicago
 - **Link:** https://www.chicagoyouthworks.org/
@@ -119,7 +119,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Children's National Summer High School Volunteer Program
 
 - **Type:** volunteering · **Value:** Volunteer
-- **Deadline:** Est. 2027 — Spring (2027 dates to be determined)
+- **Deadline:** Est. Spring 2027 (2027 dates to be determined)
 - **Who can apply:** Current high school students aged 15 or older by program start who are returning to high school in the fall (not 8th graders or seniors).
 - **Where:** Children's National Hospital, Washington DC
 - **Link:** https://childrensnational.org/make-a-difference/volunteer/summer-volunteer-program
@@ -135,7 +135,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Congress-Bundestag Youth Exchange (CBYX) for High School Students
 
 - **Type:** summer programs · **Value:** Fully funded scholarship
-- **Deadline:** Est. 2027 — Nov 10
+- **Deadline:** Est. Nov 10, 2027
 - **Who can apply:** U.S. citizens aged 15 to 18.5 on August 1 of the departure year, currently in high school with a GPA of 2.5 or higher; the 2027-28 call closed in November 2026 and the 2028-29 date has not been posted.
 - **Where:** United States
 - **Link:** https://www.usagermanyscholarship.org/apply
@@ -143,7 +143,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Congressional Art Competition
 
 - **Type:** competitions · **Value:** Free to enter; Capitol display
-- **Deadline:** Est. 2027 — varies by district office (spring)
+- **Deadline:** Est. 2027, varies by district office (spring)
 - **Who can apply:** High school students; entries go through your own Representative's office, which sets its own deadline.
 - **Where:** United States
 - **Link:** https://www.house.gov/educators-and-students/congressional-art-competition
@@ -151,7 +151,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Coolidge Scholarship
 
 - **Type:** scholarships · **Value:** Full four-year scholarship
-- **Deadline:** Est. 2027 — Dec 1
+- **Deadline:** Est. Dec 1, 2027
 - **Who can apply:** High school juniors (intending to enroll in the fall after next) who are US citizens or permanent residents
 - **Where:** United States
 - **Link:** https://coolidgescholars.org/eligibility/
@@ -191,7 +191,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Elks National Foundation Most Valuable Student Scholarship
 
 - **Type:** scholarships · **Value:** $4,000 to $40,000 over four years
-- **Deadline:** Est. 2027 — Nov 12
+- **Deadline:** Est. Nov 12, 2027
 - **Who can apply:** US citizen high school seniors; no Elks relation needed; full-time study at a US college
 - **Where:** United States
 - **Link:** https://www.elks.org/scholars/scholarships/mvs.cfm
@@ -199,7 +199,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### F=ma Exam and USA Physics Olympiad (USAPhO)
 
 - **Type:** competitions · **Value:** Per-school fee of $75 plus $15.50 per student (2026 rates)
-- **Deadline:** Est. 2027 — Jan 21
+- **Deadline:** Est. Jan 21, 2027
 - **Who can apply:** Students located in the U.S. who are citizens, green card holders or attending a U.S. school for F=ma; USAPhO requires U.S. citizenship or a green card. A teacher registers the school. The 2026 deadline was Jan 21, 2026.
 - **Where:** United States
 - **Link:** https://aapt.org/physicsteam/2026/Registration.cfm
@@ -207,7 +207,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Field Museum High School Science and Digital Learning Internship
 
 - **Type:** internships · **Value:** Paid ($17.25/hour)
-- **Deadline:** Est. 2027 — Spring (not yet announced)
+- **Deadline:** Est. Spring 2027 (not yet announced)
 - **Who can apply:** High school students from the Chicagoland area. The 2026 round is closed; check back early 2027.
 - **Where:** Field Museum, Chicago
 - **Link:** https://www.fieldmuseum.org/activity/high-school-science-and-digital-learning-internship
@@ -215,7 +215,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Field Museum Teen Volunteers
 
 - **Type:** volunteering · **Value:** Volunteer
-- **Deadline:** Est. 2027 — Feb 28
+- **Deadline:** Est. Feb 28, 2027
 - **Who can apply:** Current high school students. Applications ran Jan to Feb 28 in 2026; 2027 round expected early 2027.
 - **Where:** Field Museum, Chicago
 - **Link:** https://www.fieldmuseum.org/activity/teen-volunteers
@@ -223,7 +223,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Franklin Institute STEM Scholars
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — Fall (not yet announced)
+- **Deadline:** Est. Fall 2027 (not yet announced)
 - **Who can apply:** Philadelphia-area high school freshmen interested in STEM; needs application, essay, interview and a teacher or administrator recommendation. Commitment of 4 years. 2026–27 cohort applications are closed.
 - **Where:** The Franklin Institute, Philadelphia
 - **Link:** https://www.fi.edu/en/stem-scholars
@@ -231,7 +231,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Garden Apprentice Program at Brooklyn Botanic Garden
 
 - **Type:** internships · **Value:** Stipend ($600–$800)
-- **Deadline:** Est. 2027 — Dec 4
+- **Deadline:** Est. Dec 4, 2027
 - **Who can apply:** Students in grades 9–11 (Tier 1 for 9th graders). 2027 applications closed Dec 4, 2026; 2028 applications open fall 2027.
 - **Where:** Brooklyn Botanic Garden, Brooklyn
 - **Link:** https://www.bbg.org/learn/gap
@@ -263,7 +263,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### High School Research Academy (UT Austin)
 
 - **Type:** summer programs · **Value:** $4,500 tuition; no housing or transport provided
-- **Deadline:** Est. 2027 — Mar 15
+- **Deadline:** Est. Mar 15, 2027
 - **Who can apply:** Students at least 15 by June 1, 2027; the FAQ says out-of-state and international applicants cannot currently be accepted; selection uses an essay only, with no transcripts or recommendations.
 - **Where:** University of Texas at Austin, Austin, TX
 - **Link:** https://fri.cns.utexas.edu/hsra-faq
@@ -271,7 +271,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### High School Research Program (Brookhaven National Laboratory)
 
 - **Type:** internships · **Value:** No stipend listed; commuter program with no housing
-- **Deadline:** Est. 2027 — Mar 20
+- **Deadline:** Est. Mar 20, 2027
 - **Who can apply:** Students who have completed 11th grade and are at least 16 by the start, who are U.S. citizens or lawful permanent residents with health insurance; the 2026 application closed Mar 20, 2026.
 - **Where:** Brookhaven National Laboratory, Upton, NY
 - **Link:** https://www.bnl.gov/education/programs/program.php?q=219
@@ -279,7 +279,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Hispanic Heritage Foundation Youth Awards
 
 - **Type:** scholarships · **Value:** One-time grant (amount varies)
-- **Deadline:** Est. 2027 — Nov 1
+- **Deadline:** Est. Nov 1, 2027
 - **Who can apply:** High school seniors with a minimum 3.0 unweighted GPA who will enroll at an accredited college the following year and can attend a virtual regional ceremony
 - **Where:** United States
 - **Link:** https://hispanicheritage.org/youth-awards/
@@ -287,7 +287,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Hispanic Scholarship Fund Scholar Program
 
 - **Type:** scholarships · **Value:** $500 to $5,000
-- **Deadline:** Est. 2027 — Feb 15
+- **Deadline:** Est. Feb 15, 2027
 - **Who can apply:** US citizens, permanent residents or DACA recipients; minimum 3.0 GPA for high school students; planning to enroll full-time at a US four-year university
 - **Where:** United States
 - **Link:** https://www.hsf.net/scholarship
@@ -303,7 +303,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Houston Zoo Zoo Crew Explorers
 
 - **Type:** summer programs · **Value:** $325 (summer)
-- **Deadline:** Est. 2027 — applications open Jan
+- **Deadline:** Est. 2027, applications open Jan
 - **Who can apply:** Teens who are 13 by May 31, 2027 and do not turn 18 before their session ends. Interview in March–April; applicants notified by end of April.
 - **Where:** Houston Zoo, Houston
 - **Link:** https://www.houstonzoo.org/make-memories/teens/first-year-zoo-crew-explorers
@@ -311,7 +311,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Jack Kent Cooke Foundation College Scholarship Program
 
 - **Type:** scholarships · **Value:** Up to $55,000 per year
-- **Deadline:** Est. 2027 — Nov 11
+- **Deadline:** Est. Nov 11, 2027
 - **Who can apply:** High school seniors with a cumulative unweighted GPA of 3.75 or higher, family adjusted gross income up to $95,000, who complete four years of U.S. high school and take an SAT, ACT, AP or IB exam; the 2026-27 application closed Nov 11, 2026.
 - **Where:** United States
 - **Link:** https://www.jkcf.org/our-scholarships/college-scholarship-program/how-to-apply/
@@ -327,7 +327,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### LACMA Teens
 
 - **Type:** internships · **Value:** Stipend (amount not stated)
-- **Deadline:** Est. 2027 — Aug 21
+- **Deadline:** Est. Aug 21, 2027
 - **Who can apply:** Los Angeles County residents aged 16 to 18 who will be high school juniors or seniors, interested in art, museums or community engagement. The 2026 deadline was Aug 21, 2026.
 - **Where:** Los Angeles County Museum of Art, Los Angeles, CA
 - **Link:** https://www.lacma.org/learn/schools/lacma_teens
@@ -343,7 +343,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Lurie Children's Summer Intensive Volunteer Program
 
 - **Type:** volunteering · **Value:** Volunteer
-- **Deadline:** Est. 2027 — Apr 9
+- **Deadline:** Est. Apr 9, 2027
 - **Who can apply:** Applicants must be 16 by July 1; aimed at ages 16–20. Selection is random if oversubscribed. Applications ran Feb 25 to Apr 9 in 2026; check back March 2027.
 - **Where:** Lurie Children's Hospital, Chicago
 - **Link:** https://www.luriechildrens.org/en/ways-to-help/volunteer/become-a-hospital-volunteer/hospital-volunteer-programs/summer-only-opportunities/
@@ -351,7 +351,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Marine Teens Internship at the Natural History Museum of Los Angeles
 
 - **Type:** internships · **Value:** Paid
-- **Deadline:** Est. 2027 — Feb/Mar (application opens Feb)
+- **Deadline:** Est. Feb/Mar 2027 (application opens Feb)
 - **Who can apply:** Juniors and seniors who live in or attend high school in Boyle Heights; work permit and proof of U.S. work authorization required.
 - **Where:** Natural History Museum of Los Angeles
 - **Link:** https://nhm.org/marine-teens-internship
@@ -359,7 +359,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Mayor Marion S. Barry Summer Youth Employment Program (DC)
 
 - **Type:** internships · **Value:** Paid
-- **Deadline:** Est. 2027 — Mar
+- **Deadline:** Est. Mar 2027
 - **Who can apply:** District of Columbia residents aged 14–24; Social Security number required. The 2026 application is closed.
 - **Where:** John A. Wilson Building, Washington DC
 - **Link:** https://summerjobs.dc.gov/page/mbsyep
@@ -383,7 +383,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### MIT PRIMES-USA
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — Nov 2
+- **Deadline:** Est. Nov 2, 2027
 - **Who can apply:** Current sophomores and juniors (including homeschooled) living in the U.S. outside Greater Boston; selected on a questionnaire, recommendations, personal statement, entrance problem set and interview. The 2026 deadline was Nov 2, 2026.
 - **Where:** United States
 - **Link:** https://math.mit.edu/research/highschool/primes/usa/
@@ -399,7 +399,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### MITES Summer (MIT)
 
 - **Type:** summer programs · **Value:** Free (travel not covered)
-- **Deadline:** Est. 2027 — Feb (not yet announced)
+- **Deadline:** Est. Feb 2027 (not yet announced)
 - **Who can apply:** High school juniors (rising seniors) who are U.S. citizens or permanent residents. Aimed at students from underserved and under-resourced backgrounds.
 - **Where:** MIT, Cambridge, MA
 - **Link:** https://mites.mit.edu/discover-mites/mites-summer/
@@ -407,7 +407,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Museum of Science Boston Youth Internships
 
 - **Type:** internships · **Value:** Varies by posting
-- **Deadline:** Est. 2027 — Spring (summer postings Feb/Mar)
+- **Deadline:** Est. Spring 2027 (summer postings Feb/Mar)
 - **Who can apply:** Enrolled high school students aged 14–19 or equivalent. Deadlines are listed in each internship posting.
 - **Where:** Museum of Science, Boston
 - **Link:** https://www.mos.org/internships
@@ -447,7 +447,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### National History Day Contest
 
 - **Type:** competitions · **Value:** Free to enter; national awards
-- **Deadline:** Est. 2027 — varies by local affiliate
+- **Deadline:** Est. 2027, varies by local affiliate
 - **Who can apply:** Students in grades 9-12 compete in the Senior division (grades 6-8 in Junior); entry is through a local or state affiliate contest.
 - **Where:** University of Maryland, College Park, MD
 - **Link:** https://www.nhd.org/en/get-started/
@@ -463,7 +463,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### National Security Language Initiative for Youth (NSLI-Y)
 
 - **Type:** summer programs · **Value:** Merit-based scholarship (program costs not itemised on the page)
-- **Deadline:** Est. 2027 — Nov 12
+- **Deadline:** Est. Nov 12, 2027
 - **Who can apply:** U.S. citizens in grades 9-12, aged 15-18 at program start, GPA 2.5 or higher, beginner to advanced-low in the target language; the 2027-28 application closed Nov 12, 2026 and the next call is expected in autumn 2027.
 - **Where:** United States
 - **Link:** https://www.nsliforyouth.org
@@ -471,7 +471,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### New England Aquarium Summer Teen Internship
 
 - **Type:** internships · **Value:** Paid
-- **Deadline:** Est. 2027 — Mar/Apr (application opens March)
+- **Deadline:** Est. Mar/Apr 2027 (application opens March)
 - **Who can apply:** Teens aged 14 and older; most positions are for Boston and Cambridge residents. 2026 application is closed.
 - **Where:** New England Aquarium, Boston
 - **Link:** https://www.neaq.org/teen-internships
@@ -495,7 +495,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### NSDA National Speech & Debate Tournament
 
 - **Type:** competitions · **Value:** Trophies and national titles
-- **Deadline:** Est. 2027 — spring district tournaments
+- **Deadline:** Est. 2027, spring district tournaments
 - **Who can apply:** Middle and high school students on NSDA member teams who qualify through their district.
 - **Where:** United States
 - **Link:** https://www.speechanddebate.org/nationals/
@@ -503,7 +503,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### NYC Summer Youth Employment Program (SYEP)
 
 - **Type:** internships · **Value:** Paid
-- **Deadline:** Est. 2027 — Mar 13
+- **Deadline:** Est. Mar 13, 2027
 - **Who can apply:** NYC residents aged 14–24 legally allowed to work in the U.S. The 2026 deadline was Mar 13, 2026; some options have extra school requirements.
 - **Where:** NYC Dept. of Youth & Community Development, New York
 - **Link:** https://www.nyc.gov/site/dycd/services/jobs-internships/about-syep.page
@@ -527,7 +527,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Project TRUE at the Bronx Zoo
 
 - **Type:** internships · **Value:** Paid ($750 summer stipend or SYEP wage)
-- **Deadline:** Est. 2027 — Late Feb
+- **Deadline:** Est. Late Feb 2027
 - **Who can apply:** High school sophomores or juniors in good standing who live in the Bronx. Applications open each January; 2026 round is closed.
 - **Where:** Bronx Zoo, New York
 - **Link:** https://bronxzoo.com/teens/project-true
@@ -535,7 +535,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### QuestBridge National College Match
 
 - **Type:** scholarships · **Value:** Full 4-year scholarship (valued over $360,000)
-- **Deadline:** Est. 2027 — Oct 1
+- **Deadline:** Est. Oct 1, 2027
 - **Who can apply:** High school seniors who earn primarily A's in the most challenging courses and come from a household earning under $65,000 a year (family of four) with minimal assets
 - **Where:** United States
 - **Link:** https://www.questbridge.org/high-school-students/national-college-match
@@ -543,7 +543,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Regeneron Science Talent Search
 
 - **Type:** competitions · **Value:** Up to $250,000 ($3.1M total awards)
-- **Deadline:** Est. 2027 — Nov 5
+- **Deadline:** Est. Nov 5, 2027
 - **Who can apply:** High school seniors in the US or its territories, or US citizens studying abroad, submitting an original research project
 - **Where:** United States
 - **Link:** https://www.societyforscience.org/regeneron-sts/
@@ -551,7 +551,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Ron Brown Scholar Program
 
 - **Type:** scholarships · **Value:** $40,000
-- **Deadline:** Est. 2027 — Dec 1
+- **Deadline:** Est. Dec 1, 2027
 - **Who can apply:** Black/African American high school seniors who are US citizens or permanent residents, with financial need, academic excellence and community service
 - **Where:** United States
 - **Link:** https://ronbrown.org/ron-brown-scholarship/
@@ -567,7 +567,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Science Olympiad
 
 - **Type:** competitions · **Value:** Medals and trophies; team membership fees vary by state
-- **Deadline:** Est. 2027 — varies by state chapter
+- **Deadline:** Est. 2027, varies by state chapter
 - **Who can apply:** Students on a school or club team that joins through its State Chapter; Division C is the high school division.
 - **Where:** The Ohio State University, Columbus, OH
 - **Link:** https://www.soinc.org/
@@ -583,7 +583,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### SEES High School Summer Intern Program (UT Center for Space Research)
 
 - **Type:** internships · **Value:** No cost for scholarship recipients and virtual interns; $2,000 tuition if paying; travel to Austin not included unless a travel scholarship is awarded
-- **Deadline:** Est. 2027 — Feb 22
+- **Deadline:** Est. Feb 22, 2027
 - **Who can apply:** U.S. citizens who are sophomores or juniors and at least 16 by the program start; the page notes continuation depends on future funding, and the 2026 deadline was Feb 22, 2026.
 - **Where:** UT Center for Space Research, Austin, TX
 - **Link:** https://csr.utexas.edu/education-outreach/high-school-internships/sees/
@@ -599,7 +599,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Stanford Institutes of Medicine Summer Research Program (SIMR)
 
 - **Type:** summer programs · **Value:** No cost if selected ($50 application fee, waivable)
-- **Deadline:** Est. 2027 — late Feb
+- **Deadline:** Est. 2027, late Feb
 - **Who can apply:** Juniors and seniors (classes of 2027-2028) aged 16+ living and attending school in the U.S., and U.S. citizens or permanent residents. Selection favors Bay Area students; housing is not provided.
 - **Where:** Stanford University, Stanford, CA
 - **Link:** https://simr.stanford.edu/frequently-asked-questions.html
@@ -663,7 +663,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Teen Arts Council at the Museum of Fine Arts, Boston
 
 - **Type:** internships · **Value:** Paid ($15/hour)
-- **Deadline:** Est. 2027 — Summer (not yet announced)
+- **Deadline:** Est. Summer 2027 (not yet announced)
 - **Who can apply:** High school students in grades 10–12 who live in Boston or attend Boston Public Schools; must attend Thursday sessions 4–6:30pm. 2026–27 applications are closed.
 - **Where:** Museum of Fine Arts, Boston
 - **Link:** https://www.mfa.org/programs/teen-programs
@@ -671,7 +671,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Teen Gallery Guides @ Getty
 
 - **Type:** internships · **Value:** Paid (stipend)
-- **Deadline:** Est. 2027 — Feb/Mar (opens early Feb)
+- **Deadline:** Est. Feb/Mar 2027 (opens early Feb)
 - **Who can apply:** Rising juniors and rising seniors in Los Angeles County high schools, 16 by program start, living within 25 miles of the Getty Center.
 - **Where:** Getty Center, Los Angeles
 - **Link:** https://www.getty.edu/education/teen-programs/teen-gallery-guides/
@@ -687,7 +687,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### The Gates Scholarship
 
 - **Type:** scholarships · **Value:** Full cost of attendance
-- **Deadline:** Est. 2027 — Sep 15
+- **Deadline:** Est. Sep 15, 2027
 - **Who can apply:** High school seniors who are Pell-eligible US citizens or permanent residents, with a minimum 3.3 weighted GPA, planning to enroll full-time at a US four-year college
 - **Where:** United States
 - **Link:** https://www.thegatesscholarship.org/scholarship
@@ -711,7 +711,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### VFW Voice of Democracy Audio-Essay Program
 
 - **Type:** competitions · **Value:** Up to $35,000
-- **Deadline:** Est. 2027 — Oct 31
+- **Deadline:** Est. Oct 31, 2027
 - **Who can apply:** Students in grades 9-12; enter through a local VFW Post by the Oct 31 deadline
 - **Where:** United States
 - **Link:** https://www.vfw.org/community/youth-and-education/youth-scholarships
@@ -727,7 +727,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### YoungArts National Arts Competition
 
 - **Type:** competitions · **Value:** Awards of $250 to $10,000 ($35 application fee; waivers available)
-- **Deadline:** Est. 2027 — Oct 6
+- **Deadline:** Est. Oct 6, 2027
 - **Who can apply:** Artists in grades 10-12 or aged 15-18 who are U.S. citizens, permanent residents or otherwise legally able to receive taxable income in the U.S.; the 2027 competition closed Oct 6, 2026 and the 2028 cycle opens in summer 2027.
 - **Where:** United States
 - **Link:** https://youngarts.org/faq/
@@ -735,7 +735,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Youth Insights at the Whitney Museum
 
 - **Type:** summer programs · **Value:** Free (paid for YI Leaders)
-- **Deadline:** Est. 2027 — Summer (not yet announced)
+- **Deadline:** Est. Summer 2027 (not yet announced)
 - **Who can apply:** New York City high school students; YI Artists is for grades 9–12, summer programs for students entering grades 10–12, and YI Leaders for grades 11–12 who completed a prior YI program.
 - **Where:** Whitney Museum of American Art, New York
 - **Link:** https://www.whitney.org/education/teens/youth-insights
@@ -745,7 +745,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Arkwright Engineering Scholarships
 
 - **Type:** scholarships · **Value:** Scholarship (value not stated on page); £45 fee if applicable
-- **Deadline:** Est. 2027 — Dec
+- **Deadline:** Est. Dec 2027
 - **Who can apply:** UK residents in Year 11 (England, Wales), S4 (Scotland) or Year 12 (Northern Ireland) planning a two-year post-16 course such as A Levels, T Levels, BTEC or the IB; applications reopen in September 2027.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://smallpeicetrust.org.uk/i-am-a-future-scholar/
@@ -761,7 +761,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Belgian Olympiad in Informatics (be-OI)
 
 - **Type:** competitions · **Value:** No fee listed
-- **Deadline:** Est. 2027 — Nov 22
+- **Deadline:** Est. Nov 22, 2027
 - **Who can apply:** Pupils from the 4th year of primary school to the end of secondary school in Belgium; the 2026-27 qualification rounds were already closed to new registrations.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.be-oi.be/en/
@@ -769,7 +769,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### BiologieOlympiade Germany (IBO selection)
 
 - **Type:** competitions · **Value:** Free
-- **Deadline:** Est. 2027 — Sep 25
+- **Deadline:** Est. Sep 25, 2027
 - **Who can apply:** Pupils attending school in Germany up to age 20; registered on the ScienceOlympiaden portal once the supervising teacher has registered.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.scienceolympiaden.de/ibo
@@ -785,7 +785,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Bourse Zellidja
 
 - **Type:** grants · **Value:** Up to €900
-- **Deadline:** Est. 2027 — Feb 15
+- **Deadline:** Est. Feb 15, 2027
 - **Who can apply:** Young people aged at least 16 and under 21 at the start of the first trip; applications normally run from 1 November to 15 February.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.zellidja.com/
@@ -809,7 +809,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### BPhO Round 0 (British Physics Olympiad)
 
 - **Type:** competitions · **Value:** £14 per school entry
-- **Deadline:** Est. 2027 — Oct 7
+- **Deadline:** Est. Oct 7, 2027
 - **Who can apply:** Students in Year 13, Year 12 or below at UK schools, and international schools that sit it the following day; entered by teachers through the BPhO competition platform.
 - **Where:** UK, Ireland & Europe, Open worldwide · open to international students
 - **Link:** https://www.bpho.org.uk/bpho/round-0.html
@@ -849,7 +849,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Bundeswettbewerb Informatik
 
 - **Type:** competitions · **Value:** Free; winners are usually admitted to the Studienstiftung
-- **Deadline:** Est. 2027 — Nov 22
+- **Deadline:** Est. Nov 22, 2027
 - **Who can apply:** Young people up to age 21 who have not yet started university studies or a job; the first round needs little prior computer science knowledge.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://bwinf.de/
@@ -865,7 +865,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### ChemieOlympiade Germany (IChO selection)
 
 - **Type:** competitions · **Value:** Free
-- **Deadline:** Est. 2027 — Sep 7
+- **Deadline:** Est. Sep 7, 2027
 - **Who can apply:** Pupils attending a secondary school in the German system; under 20 on 1 July of the competition year; registered through a teacher on the ScienceOlympiaden portal.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.scienceolympiaden.de/icho
@@ -921,7 +921,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### European Charlemagne Youth Prize
 
 - **Type:** competitions · **Value:** Up to €7,500 (top three get €7,500, €5,000 and €2,500)
-- **Deadline:** Est. 2027 — Feb 1
+- **Deadline:** Est. Feb 1, 2027
 - **Who can apply:** Young people aged 16 to 30 living in an EU Member State, applying alone or as a group or organisation; the 2026 edition closed on 2 February 2026 and the 2027 date had not been published.
 - **Where:** UK, Ireland & Europe · open to international students
 - **Link:** https://youth.europarl.europa.eu/more-information/charlemagne-prize/about-the-prize.html
@@ -945,7 +945,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Informatik-Biber (Germany)
 
 - **Type:** competitions · **Value:** Free
-- **Deadline:** Est. 2027 — Nov 8
+- **Deadline:** Est. Nov 8, 2027
 - **Who can apply:** Pupils in grades 3 to 13 in Germany, registered by a school or institution coordinator; no prior knowledge required.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://bwinf.de/biber/
@@ -961,7 +961,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Jugend forscht (Germany)
 
 - **Type:** competitions · **Value:** Prizes and special awards (see official page)
-- **Deadline:** Est. 2027 — Nov 30
+- **Deadline:** Est. Nov 30, 2027
 - **Who can apply:** Ages 15 to 21 (Jugend forscht junior up to age 14), age counted on 31 December of the registration year; students may be at most in their first year of a first degree; judged on the project.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.jugend-forscht.de/
@@ -977,7 +977,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Jugend Innovativ (Austria)
 
 - **Type:** competitions · **Value:** Cash prizes and bonuses (amounts not listed)
-- **Deadline:** Est. 2027 — Nov 30
+- **Deadline:** Est. Nov 30, 2027
 - **Who can apply:** Pupils, apprentices and first-year vocational trainees aged 15 to 20 in Austria; the 2026/27 deadline was 30 November 2026.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.jugendinnovativ.at/
@@ -985,7 +985,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Juvenes Translatores (European Commission Translation Contest)
 
 - **Type:** competitions · **Value:** Free; winners get a trip to Brussels
-- **Deadline:** Est. 2027 — Oct 12
+- **Deadline:** Est. Oct 12, 2027
 - **Who can apply:** 17-year-old secondary school students in the EU (born 2009 for the 2026-27 edition); a teacher registers the school by mid-October and schools are chosen at random.
 - **Where:** UK, Ireland & Europe · open to international students
 - **Link:** https://translation.ec.europa.eu/get-involved-european-language-activities-and-initiatives/juvenes-translatores/juvenes-translatores-2025-2026-contest_en
@@ -1001,7 +1001,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### LSE Pathways to Law (Years 12–13)
 
 - **Type:** summer programs · **Value:** Free (event expenses reimbursed)
-- **Deadline:** Est. 2027 — Oct 19
+- **Deadline:** Est. Oct 19, 2027
 - **Who can apply:** Year 12 students in London who have always attended a state-funded school or college and live within commuting distance of LSE; selected on academic and widening-participation criteria.
 - **Where:** London School of Economics, London
 - **Link:** https://www.lse.ac.uk/study-at-lse/undergraduate/widening-participation/activities/pathways-to-law-london-years-12-13
@@ -1049,7 +1049,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Parlamentarisches Patenschafts-Programm (PPP)
 
 - **Type:** scholarships · **Value:** Bundestag scholarship for a one-year USA exchange (costs covered per official page)
-- **Deadline:** Est. 2027 — Sep 11
+- **Deadline:** Est. Sep 11, 2027
 - **Who can apply:** Pupils aged 15 to 17 on departure (31 July cutoff) whose main residence is in Germany and who have not completed the Abitur; US citizens and green card holders are excluded.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.bundestag.de/ppp
@@ -1057,7 +1057,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### PhysikOlympiade Germany (IPhO selection)
 
 - **Type:** competitions · **Value:** Free
-- **Deadline:** Est. 2027 — Sep 7
+- **Deadline:** Est. Sep 7, 2027
 - **Who can apply:** Pupils at schools in the German system who have not taken the Abitur and are under about 20; others may take part up to round 2; registered through a supervising teacher.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.scienceolympiaden.de/ipho
@@ -1105,7 +1105,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Sutton Trust Summer School at University of Cambridge
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — Feb
+- **Deadline:** Est. Feb 2027
 - **Who can apply:** UK students in Year 12 (S5 in Scotland, Year 13 in Northern Ireland) who have always attended a state-funded school or college; selection also considers widening-participation criteria such as first-generation status or free school meals
 - **Where:** University of Cambridge, Cambridge
 - **Link:** https://www.undergraduate.study.cam.ac.uk/events/summer-schools
@@ -1113,7 +1113,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Sutton Trust Summer School at University of Edinburgh
 
 - **Type:** summer programs · **Value:** Residential (fees not stated on page)
-- **Deadline:** Est. 2027 — Mar 5
+- **Deadline:** Est. Mar 5, 2027
 - **Who can apply:** Students in S5 (Scotland), Year 12 (England and Wales) or Year 13 (Northern Ireland) who have always attended a state-funded school or college; care-experienced applicants and refugees or asylum seekers get priority.
 - **Where:** University of Edinburgh, Edinburgh
 - **Link:** https://study.ed.ac.uk/undergraduate/access-edinburgh/secondary-school-students/sutton-trust-summer-school
@@ -1121,7 +1121,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Sutton Trust Summer School at University of Glasgow
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — early Mar
+- **Deadline:** Est. 2027, early Mar
 - **Who can apply:** UK students in Year 12 (S5 in Scotland, Year 13 in Northern Ireland) who have always attended a state-funded school or college; selection also considers widening-participation criteria such as first-generation status or free school meals
 - **Where:** University of Glasgow, Glasgow
 - **Link:** https://www.gla.ac.uk/study/wp/suttontrust
@@ -1129,7 +1129,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Sutton Trust Summer School at University of Nottingham
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — Mar 5
+- **Deadline:** Est. Mar 5, 2027
 - **Who can apply:** UK students in Year 12 (S5 in Scotland, Year 13 in Northern Ireland) who have always attended a state-funded school or college; selection also considers widening-participation criteria such as first-generation status or free school meals (home UK students)
 - **Where:** University of Nottingham, Nottingham
 - **Link:** https://www.nottingham.ac.uk/suttontrust
@@ -1137,7 +1137,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Sutton Trust Summer School at University of Sheffield
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — Mar
+- **Deadline:** Est. Mar 2027
 - **Who can apply:** UK students in Year 12 (S5 in Scotland, Year 13 in Northern Ireland) who have always attended a state-funded school or college; selection also considers widening-participation criteria such as first-generation status or free school meals
 - **Where:** University of Sheffield, Sheffield
 - **Link:** https://sheffield.ac.uk/schools/summer-schools/sutton-trust-summer-school-20-23-july-2027
@@ -1145,7 +1145,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Sutton Trust Summer School at University of Warwick
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — Mar
+- **Deadline:** Est. Mar 2027
 - **Who can apply:** UK students in Year 12 (S5 in Scotland, Year 13 in Northern Ireland) who have always attended a state-funded school or college; selection also considers widening-participation criteria such as first-generation status or free school meals
 - **Where:** University of Warwick, Coventry
 - **Link:** https://warwick.ac.uk/study/outreach/whatweoffer/summer-schools/
@@ -1153,7 +1153,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Swiss Olympiad in Informatics (SOI)
 
 - **Type:** competitions · **Value:** No fee listed
-- **Deadline:** Est. 2027 — Sep 25
+- **Deadline:** Est. Sep 25, 2027
 - **Who can apply:** Students attending a Swiss school and under 20, recommended from about age 12; sign-up through OlyPortal with an eduID account.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://soi.ch/
@@ -1161,7 +1161,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Swiss Youth in Science National Contest (Schweizer Jugend forscht)
 
 - **Type:** competitions · **Value:** Cash prizes and special prizes
-- **Deadline:** Est. 2027 — Oct 9
+- **Deadline:** Est. Oct 9, 2027
 - **Who can apply:** Young people from across Switzerland; projects may come from natural sciences, engineering, humanities, social sciences or art, alone or in groups of up to three.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://sjf.ch/
@@ -1169,7 +1169,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### TalentAkademie (Bildung & Begabung)
 
 - **Type:** summer programs · **Value:** Free (travel not covered)
-- **Deadline:** Est. 2027 — May 18
+- **Deadline:** Est. May 18, 2027
 - **Who can apply:** Pupils in grade 8 or 9 on the way to the intermediate school-leaving certificate, at schools in Germany.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.schuelerakademien.de/talentakademie
@@ -1177,7 +1177,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### TEKNOFEST High School Students Climate Change Research Projects Competition
 
 - **Type:** competitions · **Value:** Prizes: TRY 90,000 / 80,000 / 70,000 for top three (2026)
-- **Deadline:** Est. 2027 — Mar 24
+- **Deadline:** Est. Mar 24, 2027
 - **Who can apply:** High school students studying in Turkey and the TRNC; selected by project evaluation.
 - **Where:** Asia & Middle East, UK, Ireland & Europe
 - **Link:** https://www.teknofest.org/en/competitions/competition/89
@@ -1185,7 +1185,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### TEKNOFEST High School Students Polar Research Projects Competition
 
 - **Type:** competitions · **Value:** Prizes: TRY 90,000 / 80,000 / 70,000 for top three (2026)
-- **Deadline:** Est. 2027 — Mar 24
+- **Deadline:** Est. Mar 24, 2027
 - **Who can apply:** High school students studying in Turkey and the TRNC; selected by project evaluation.
 - **Where:** Asia & Middle East, UK, Ireland & Europe
 - **Link:** https://www.teknofest.org/en/competitions/competition/25
@@ -1217,7 +1217,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### UK Bebras Challenge
 
 - **Type:** competitions · **Value:** Free
-- **Deadline:** Est. 2027 — Nov
+- **Deadline:** Est. Nov 2027
 - **Who can apply:** Young people aged 6-19 in the UK, entered by a teacher coordinator (home-educated students can register via a form)
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.bebras.uk/
@@ -1233,7 +1233,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### UKMT British Mathematical Olympiad Round 1
 
 - **Type:** competitions · **Value:** Free for qualifiers (£40 per discretionary entry)
-- **Deadline:** Est. 2027 — Nov 17
+- **Deadline:** Est. Nov 17, 2027
 - **Who can apply:** Students in Year 13 or below (England, Wales, overseas), S6 or below (Scotland) or Year 14 or below (Northern Ireland); invited via the Senior Mathematical Challenge or entered by their school.
 - **Where:** UK, Ireland & Europe, Open worldwide · open to international students
 - **Link:** https://ukmt.org.uk/senior-challenges/british-maths-olympiad-round-1
@@ -1249,7 +1249,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### UKMT Mathematical Olympiad for Girls
 
 - **Type:** competitions · **Value:** 2 free entries per school, then £25 each
-- **Deadline:** Est. 2027 — Sep
+- **Deadline:** Est. Sep 2027
 - **Who can apply:** Girls and young women at UK schools only: Year 11 and above in England and Wales, S4 and above in Scotland, Year 12 and above in Northern Ireland; check UKMT's August 2026 eligibility update
 - **Where:** UK, Ireland & Europe
 - **Link:** https://ukmt.org.uk/mathematical-olympiad-for-girls
@@ -1257,7 +1257,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### UKMT Senior Mathematical Challenge
 
 - **Type:** competitions · **Value:** £16 per pack of 10 papers (paid by school)
-- **Deadline:** Est. 2027 — Sep 15 (school entry)
+- **Deadline:** Est. Sep 15, 2027 (school entry)
 - **Who can apply:** Students in Year 13 or below (S6 or below in Scotland, Year 14 or below in Northern Ireland); entry is through a registered school, including schools overseas
 - **Where:** UK, Ireland & Europe · open to international students
 - **Link:** https://ukmt.org.uk/senior-challenges/senior-mathematical-challenge
@@ -1265,7 +1265,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### UKMT Senior Team Maths Challenge
 
 - **Type:** competitions · **Value:** £50 per team (paid by school)
-- **Deadline:** Est. 2027 — Oct 13
+- **Deadline:** Est. Oct 13, 2027
 - **Who can apply:** Teams of four students in Year 12 and 13 (England, Wales), Year 13 and 14 (Northern Ireland) or S5 and S6 (Scotland), entered through a school or college.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://ukmt.org.uk/team-challenges/senior-team-mathematical-challenge
@@ -1281,7 +1281,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### University of Surrey Residential Summer Schools
 
 - **Type:** summer programs · **Value:** Free
-- **Deadline:** Est. 2027 — Mar 29
+- **Deadline:** Est. Mar 29, 2027
 - **Who can apply:** UK Year 12 students at a non-selective state school or college who are from under-represented groups in higher education (for example free school meals, low participation area, care experience, young carer)
 - **Where:** University of Surrey, Guildford
 - **Link:** https://surrey.ac.uk/schools-colleges/sixth-form-colleges/residential-summer-schools
@@ -1289,7 +1289,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### VorbilderAkademie (Bildung & Begabung)
 
 - **Type:** summer programs · **Value:** Free (travel not covered)
-- **Deadline:** Est. 2027 — May 18
+- **Deadline:** Est. May 18, 2027
 - **Who can apply:** Pupils in grade 9 or 10 on the way to the intermediate school-leaving certificate, usually about 15 to 18, at any school type in Germany.
 - **Where:** UK, Ireland & Europe
 - **Link:** https://www.schuelerakademien.de/vorbilderakademie
@@ -1323,7 +1323,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Indian National Science Olympiads (INAO, INChO, INPhO, INBO) – HBCSE
 
 - **Type:** competitions · **Value:** Rs 300 per student per subject (entry fee)
-- **Deadline:** Est. 2027 — Sep 14
+- **Deadline:** Est. Sep 14, 2027
 - **Who can apply:** Indian-passport-eligible students in Class X, XI or XII who have studied in India, within the cycle's birth-date window; selection by exam scores.
 - **Where:** Asia & Middle East
 - **Link:** https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/
@@ -1331,7 +1331,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Indian Olympiad Qualifier in Mathematics (IOQM) and Mathematical Olympiad Programme
 
 - **Type:** competitions · **Value:** Rs 300 entry fee (Rs 180 for KV/JNV students, 2026 cycle)
-- **Deadline:** Est. 2027 — Jul 25
+- **Deadline:** Est. Jul 25, 2027
 - **Who can apply:** Students in Classes 8-12 who are eligible to hold an Indian passport and studying in India, born within the cycle's window (2026: Aug 1, 2007 to Jul 31, 2014); selection by exam.
 - **Where:** Asia & Middle East
 - **Link:** https://ioqm.mtai.org.in
@@ -1339,7 +1339,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### INSPIRE Awards – MANAK
 
 - **Type:** competitions · **Value:** Rs 10,000 per selected idea
-- **Deadline:** Est. 2027 — Sep 15
+- **Deadline:** Est. Sep 15, 2027
 - **Who can apply:** Students of Classes 6 to 12 in Indian schools, nominated through the school (each school can nominate 5 ideas a year); selection by committee review.
 - **Where:** Asia & Middle East
 - **Link:** https://inspireawards-dst.gov.in
@@ -1347,7 +1347,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### ISRO Young Scientist Programme (YUVIKA)
 
 - **Type:** summer programs · **Value:** No fee listed on ISRO page
-- **Deadline:** Est. 2027 — Mar 31
+- **Deadline:** Est. Mar 31, 2027
 - **Who can apply:** Indian school students who have completed Class 9, selected on merit (2026: over 106,000 registered and 456 were selected).
 - **Where:** Asia & Middle East
 - **Link:** https://www.isro.gov.in/ISRO_EN/Young_Scientist_YUVIKA2026.html
@@ -1363,7 +1363,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Kotak Junior Scholarship
 
 - **Type:** scholarships · **Value:** INR 3,500 per month (INR 73,500 over 21 months)
-- **Deadline:** Est. 2027 — Jun 30
+- **Deadline:** Est. Jun 30, 2027
 - **Who can apply:** Students scoring 85% or more in the 2027 Class 10 board exam, admitted to Class 11 in Maharashtra, with annual family income of INR 3,20,000 or less; the application opens on the day SSC results are declared and the deadline is not yet announced.
 - **Where:** Asia & Middle East
 - **Link:** https://www.kotakeducationfoundation.org/kotak-junior
@@ -1379,7 +1379,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### MOE ASEAN Scholarship (Singapore)
 
 - **Type:** scholarships · **Value:** Scholarship (MOE-funded; amount on MOE page)
-- **Deadline:** Est. 2027 — Jan to May (varies by country)
+- **Deadline:** Est. Jan 2027 to May (varies by country)
 - **Who can apply:** Students from Brunei, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Thailand, the Philippines, Timor-Leste or Vietnam, applying for Secondary 1, Secondary 3 or Pre-U 1 entry (level varies by country). Mailing list on MOE page.
 - **Where:** Asia & Middle East · open to international students
 - **Link:** https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarship
@@ -1387,7 +1387,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### NSEJS and INJSO Junior Science Olympiad (IAPT)
 
 - **Type:** competitions · **Value:** Entry fee (amount in the annual brochure)
-- **Deadline:** Est. 2027 — Sep 14
+- **Deadline:** Est. Sep 14, 2027
 - **Who can apply:** Students in Class 8, 9 or 10 on Nov 30 of the exam year and born within the cycle's two-year window (2026: Jan 1, 2012 to Dec 31, 2013); selection by exam.
 - **Where:** Asia & Middle East
 - **Link:** https://www.iapt.org.in
@@ -1403,7 +1403,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Plaksha University YTS+ Summer Program
 
 - **Type:** summer programs · **Value:** ₹1,12,000 + GST
-- **Deadline:** Est. 2027 — Feb 22 (Round 1)
+- **Deadline:** Est. Feb 22, 2027 (Round 1)
 - **Who can apply:** Students in Classes 9-12 across all streams. The page does not state whether overseas students can apply. 2026 had three application rounds (Feb 22, Mar 29, Apr 19).
 - **Where:** Asia & Middle East
 - **Link:** https://plaksha.edu.in/hs/young-data-scientists
@@ -1427,7 +1427,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### S.-T. Yau High School Science Award (Asia)
 
 - **Type:** competitions · **Value:** Gold, Silver and Honourable Mention awards per category
-- **Deadline:** Est. 2027 — Jun 11
+- **Deadline:** Est. Jun 11, 2027
 - **Who can apply:** Current secondary school students in Hong Kong and the Asian region outside Mainland China; date is the 2026 registration deadline.
 - **Where:** Asia & Middle East · open to international students
 - **Link:** https://yauaward-asia.hk/
@@ -1459,7 +1459,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### TEKNOFEST Technologies for Humanity Competition (High School Level)
 
 - **Type:** competitions · **Value:** Prizes: TRY 90,000 / 80,000 / 70,000 for top three (2026)
-- **Deadline:** Est. 2027 — Mar 15
+- **Deadline:** Est. Mar 15, 2027
 - **Who can apply:** High school students (including open education) and graduates of up to three years, studying in Turkey or abroad, in teams of up to six.
 - **Where:** Asia & Middle East, Open worldwide · open to international students
 - **Link:** https://teknofest.org/en/competitions/technologies-for-humanity-competition-high-school-level/
@@ -1475,7 +1475,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Youth Empowerment Fund (Global Youth Mobilization Youth-Led Solutions Open Call)
 
 - **Type:** grants · **Value:** EUR 500 to EUR 5,000 grant
-- **Deadline:** Est. 2027 — Mar 31
+- **Deadline:** Est. Mar 31, 2027
 - **Who can apply:** Ages 14-30 (born 1996-2012) living in a country or territory eligible for official development assistance, excluding EU Neighbourhood countries. The most recent call closed Mar 31, 2026; a future call date is not yet announced.
 - **Where:** Africa, Asia & Middle East, Latin America · open to international students
 - **Link:** https://globalyouthmobilization.org/youth-led-solutions-open-call/
@@ -1485,7 +1485,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Australian Informatics Olympiad (AIO)
 
 - **Type:** competitions · **Value:** Check AMT site for fee
-- **Deadline:** Est. 2027 — held in August
+- **Deadline:** Est. 2027, held in August
 - **Who can apply:** Open to school students of any year level in Australia; check orac2.info and aio.edu.au for entry details.
 - **Where:** Australia & New Zealand
 - **Link:** https://orac2.info/hub/competitions/
@@ -1501,7 +1501,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Australian Science Olympiads (Biology, Chemistry, Earth and Environmental Science, Physics)
 
 - **Type:** competitions · **Value:** A$22 per exam (2026 fee)
-- **Deadline:** Est. 2027 — exams Jul 26-29
+- **Deadline:** Est. 2027, exams Jul 26-29
 - **Who can apply:** Australian high school students, ideally Years 9 to 12; students must be 15 or older on 1 January of the Summer School year. Registration via schools only; opens early 2027.
 - **Where:** Australia & New Zealand
 - **Link:** https://www.asi.edu.au/programs/australian-science-olympiads/
@@ -1517,7 +1517,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Junior Science Olympiad (Australia)
 
 - **Type:** competitions · **Value:** Exam fee paid via school
-- **Deadline:** Est. 2027 — exams Jun 9 and 11
+- **Deadline:** Est. 2027, exams Jun 9 and 11
 - **Who can apply:** Students in Years 7 to 10 at Australian high schools; registration is through schools only (opens early 2027).
 - **Where:** Australia & New Zealand
 - **Link:** https://www.asi.edu.au/programs/junior-science-olympiad/
@@ -1533,7 +1533,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### New Zealand Mathematical Olympiad (NZMO)
 
 - **Type:** competitions · **Value:** No registration needed
-- **Deadline:** Est. 2027 — Round 1 in Jun-Jul
+- **Deadline:** Est. 2027, Round 1 in Jun-Jul
 - **Who can apply:** Any student enrolled in the New Zealand education system at secondary school level or below. Round 2 is by invitation.
 - **Where:** Australia & New Zealand
 - **Link:** https://www.mathsolympiad.org.nz/competitions/nzmo/
@@ -1541,7 +1541,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### NYSF Year 12 Program (National Youth Science Forum)
 
 - **Type:** summer programs · **Value:** Paid program (AUD $3,180 plus $70 application fee; scholarships available)
-- **Deadline:** Est. 2027 — Jun 24
+- **Deadline:** Est. Jun 24, 2027
 - **Who can apply:** Australian students in Year 11 applying for the following year's Year 12 Program; selection is based on curiosity and motivation, not only academic results. The 2027 intake is closed, so this is the next intake (January 2028 sessions).
 - **Where:** Australia & New Zealand
 - **Link:** https://www.nysf.edu.au/year-12-program/
@@ -1565,7 +1565,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### University of Auckland Young Scholars Programme
 
 - **Type:** scholarships · **Value:** Free first course (tuition $0 and the $60 application fee waived)
-- **Deadline:** Est. 2027 — Jun 8
+- **Deadline:** Est. Jun 8, 2027
 - **Who can apply:** Year 13 students at a New Zealand high school who are NZ citizens or permanent residents and can attend classes and exams in Auckland. The page says applications usually close Dec 8 for Semester One and Jun 8 for Semester Two.
 - **Where:** University of Auckland, Auckland
 - **Link:** https://www.auckland.ac.nz/en/study/programmes-and-courses/undergraduate-study-options/young-scholars-programme.html
@@ -1573,7 +1573,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### University of Waikato Computer Science Undergraduate Scholarship
 
 - **Type:** scholarships · **Value:** NZ$5,000
-- **Deadline:** Est. 2027 — Aug 31
+- **Deadline:** Est. Aug 31, 2027
 - **Who can apply:** Students currently in Year 12 or 13 at a New Zealand secondary school intending to enrol full-time in a listed Waikato computing degree. 2026 round closed 31 Aug 2026.
 - **Where:** Australia & New Zealand
 - **Link:** https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/computer-science-undergraduate-scholarship/
@@ -1581,7 +1581,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### WA Youth Parliament
 
 - **Type:** volunteering · **Value:** Free
-- **Deadline:** Est. 2027 — Feb 19
+- **Deadline:** Est. Feb 19, 2027
 - **Who can apply:** Young people aged 15 to 25 living in Western Australia. The 2026 round closed 19 February 2026; the 2027 round is not yet announced.
 - **Where:** Australia & New Zealand
 - **Link:** https://www.wa.gov.au/organisation/department-of-communities/wa-youth-parliament
@@ -1589,7 +1589,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### YMCA South Australia Youth Parliament
 
 - **Type:** summer programs · **Value:** Paid program (AUD $550 participant fee; rural and regional travel scholarships available)
-- **Deadline:** Est. 2027 — Mar 12
+- **Deadline:** Est. Mar 12, 2027
 - **Who can apply:** South Australian residents aged 15 to 25; both the training weekend and Parliament Week are compulsory. The 2026 deadline was Mar 13, 2026, so the 2027 date is an estimate.
 - **Where:** Australia & New Zealand
 - **Link:** https://www.sa.ymca.org.au/assets/documents/YP-Program-FAQs-2026.pdf
@@ -1607,7 +1607,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### AIMS Ghana Girls in Mathematical Sciences Program (GMSP)
 
 - **Type:** summer programs · **Value:** Free (fully funded; no application fee)
-- **Deadline:** Est. 2027 — May 5
+- **Deadline:** Est. May 5, 2027
 - **Who can apply:** Ghanaian female students in SHS 1 or 2 nominated by their school (up to 5 per school) with strong maths aptitude, who submit a form, two terms of transcripts and a 3-minute motivation video. The latest deadline shown on the page was May 5, 2025.
 - **Where:** Africa
 - **Link:** https://aims.edu.gh/aimsgmsp/
@@ -1615,7 +1615,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Allan Gray Orbis Foundation Fellowship
 
 - **Type:** scholarships · **Value:** Full funding (accommodation, meals, textbooks, tutoring and monthly stipend) if household income is R1 million or less; needs-based above that
-- **Deadline:** Est. 2027 — Apr 30
+- **Deadline:** Est. Apr 30, 2027
 - **Who can apply:** South African citizens in Grade 12 and under 21, with at least 60% in Pure Mathematics or 80% in Mathematical Literacy and a 70% average in Grade 11; applicants must plan to study at a listed university. Selection involves interviews in July and a selection camp in September.
 - **Where:** Africa
 - **Link:** https://allangrayorbis.org/programmes/fellowship/
@@ -1623,7 +1623,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Anzisha Fellowship
 
 - **Type:** grants · **Value:** Funding and coaching (no application fee)
-- **Deadline:** Est. 2027 — Nov 17
+- **Deadline:** Est. Nov 17, 2027
 - **Who can apply:** Citizens of an African country aged 15-22 with a valid ID or passport, who are founding members of a business or project operating in Africa with customers, revenue or beneficiaries. The 2027 intake closed 17 November 2026.
 - **Where:** Africa · open to international students
 - **Link:** https://anzishaprize.org/fellowship/apply/
@@ -1631,7 +1631,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Eskom Expo for Young Scientists
 
 - **Type:** competitions · **Value:** Prizes and travel awards
-- **Deadline:** Est. 2027 — May 31
+- **Deadline:** Est. May 31, 2027
 - **Who can apply:** Learners in Grades 4-12 and TVET college students (NC(V) Level 2-4) in South Africa. The 2026 registration closed 31 May 2026; 2027 registration is due to open at the end of 2026.
 - **Where:** Africa
 - **Link:** https://exposcience.co.za/2026-registration-opens/
@@ -1639,7 +1639,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### National Science Olympiad (SAASTA)
 
 - **Type:** competitions · **Value:** R35 per learner per paper (fee relief available by letter)
-- **Deadline:** Est. 2027 — Apr 10
+- **Deadline:** Est. Apr 10, 2027
 - **Who can apply:** Learners in Grades 10 and 11 in South Africa and SADC countries such as Lesotho, Zimbabwe and Namibia, registered by their school or educator. The 2026 edition closed entries on Apr 10, 2026, so the 2027 date is an estimate.
 - **Where:** Africa · open to international students
 - **Link:** https://www.saasta.ac.za/competitions/national-science-olympiad/
@@ -1655,7 +1655,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Zawadi Africa Education Fund
 
 - **Type:** scholarships · **Value:** Scholarship placement support (amount not stated)
-- **Deadline:** Est. 2027 — Mar 16
+- **Deadline:** Est. Mar 16, 2027
 - **Who can apply:** Female applicants with an A plain or A minus in their national secondary exam (such as the KCSE), financial need and evidence of leadership, who finished high school no more than two years earlier. Kenya applications closed Mar 16, 2026 and the FAQ says applications close in April each year.
 - **Where:** Africa · open to international students
 - **Link:** https://zawadiafrica.org/apply-now/
@@ -1681,7 +1681,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Jovem Senador (Brazilian Senate Young Senator Program)
 
 - **Type:** competitions · **Value:** Free; trip to Brasília with all expenses paid
-- **Deadline:** Est. 2027 — Apr 30
+- **Deadline:** Est. Apr 30, 2027
 - **Who can apply:** Students in state public secondary schools in Brazil, entered by their school, which submits its best essay to the state education secretariat (2026 deadline Apr 30).
 - **Where:** Senado Federal, Brasília
 - **Link:** https://www12.senado.leg.br/jovemsenador
@@ -1689,7 +1689,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Líderes del Mañana (Tec de Monterrey LATAM Call)
 
 - **Type:** scholarships · **Value:** 100% tuition scholarship
-- **Deadline:** Est. 2027 — Feb 26
+- **Deadline:** Est. Feb 26, 2027
 - **Who can apply:** Applicants up to age 22 with no prior university studies, a high school average of at least 90/100 and financial need, from Belize, Guatemala, Honduras, El Salvador, Costa Rica, Panama or the Dominican Republic (2026 call closed Feb 27).
 - **Where:** Latin America · open to international students
 - **Link:** https://lideresdelmanana.tec.mx/convocatoria-lideres-del-manana
@@ -1697,7 +1697,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Mostratec (Mostra Internacional de Ciência e Tecnologia)
 
 - **Type:** competitions · **Value:** Prizes (see site)
-- **Deadline:** Est. 2027 — Jul 31
+- **Deadline:** Est. Jul 31, 2027
 - **Who can apply:** Young researchers from pre-school to high school and technical education, submitting projects directly (1-31 July in 2026) or through a fair affiliated with Mostratec. Check the site for foreign entries.
 - **Where:** Latin America
 - **Link:** https://mostratec.liberato.com.br
@@ -1705,7 +1705,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### OBMEP (Brazilian Mathematics Olympiad of Public Schools)
 
 - **Type:** competitions · **Value:** Free for public schools; fee for private schools
-- **Deadline:** Est. 2027 — Mar 16
+- **Deadline:** Est. Mar 16, 2027
 - **Who can apply:** Students in grades 6-9 of Ensino Fundamental and Ensino Médio at public and private schools in Brazil. Schools register students; 2026 registration closed 16 March.
 - **Where:** Latin America
 - **Link:** https://www.obmep.org.br/regulamento.htm
@@ -1713,7 +1713,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpiada Colombiana de Biología
 
 - **Type:** competitions · **Value:** About COP 17,000 individual entry fee (2026 price); medals
-- **Deadline:** Est. 2027 — May 13
+- **Deadline:** Est. May 13, 2027
 - **Who can apply:** Students in grades 10 and 11 in Colombia, registered by their school or individually (2026 first round was May 14).
 - **Where:** Latin America
 - **Link:** https://oc.uan.edu.co/olimpiada-colombiana-de-biologia
@@ -1721,7 +1721,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpiada Colombiana de Computación
 
 - **Type:** competitions · **Value:** About COP 17,000 individual entry fee (2026 price); medals
-- **Deadline:** Est. 2027 — Sep 7
+- **Deadline:** Est. Sep 7, 2027
 - **Who can apply:** Students in Colombia up to grade 9 (first level) or in grades 10 and 11 (higher level) (2026 first round was Sep 8).
 - **Where:** Latin America
 - **Link:** https://oc.uan.edu.co/olimpiada-colombiana-de-computacion
@@ -1729,7 +1729,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpiada Colombiana de Física
 
 - **Type:** competitions · **Value:** About COP 17,000 individual entry fee (2026 price); medals
-- **Deadline:** Est. 2027 — Apr 13
+- **Deadline:** Est. Apr 13, 2027
 - **Who can apply:** Students in grades 10 and 11 in Colombia, registered by their school or individually (2026 first round was Apr 14).
 - **Where:** Latin America
 - **Link:** https://oc.uan.edu.co/olimpiada-colombiana-de-fisica
@@ -1737,7 +1737,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpiada Colombiana de Inteligencia Artificial
 
 - **Type:** competitions · **Value:** About COP 17,000 individual entry fee (2026 price); medals
-- **Deadline:** Est. 2027 — Mar 25
+- **Deadline:** Est. Mar 25, 2027
 - **Who can apply:** Students in grades 8 to 11 in Colombia, registered by their school or individually (2026 first round was Mar 26).
 - **Where:** Latin America
 - **Link:** https://oc.uan.edu.co/olimpiada-colombiana-de-inteligencia-artificial
@@ -1745,7 +1745,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpiada Colombiana de Matemáticas
 
 - **Type:** competitions · **Value:** About COP 17,000 individual entry fee (2026 price); medals
-- **Deadline:** Est. 2027 — Mar 18
+- **Deadline:** Est. Mar 18, 2027
 - **Who can apply:** Students in grades 6 to 11 in Colombia, registered by their school or individually (2026 first round was Mar 19).
 - **Where:** Latin America
 - **Link:** https://oc.uan.edu.co/olimpiada-colombiana-de-matematicas
@@ -1753,7 +1753,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpiada Mexicana de Matemáticas (OMM)
 
 - **Type:** competitions · **Value:** See state call
-- **Deadline:** Est. 2027 — varies by state
+- **Deadline:** Est. 2027, varies by state
 - **Who can apply:** Students in Mexico of secondary and high school age; the 2026 calls required being born after 31 July 2007, and the 2027 age rule is not yet published. Register via your state committee.
 - **Where:** Latin America
 - **Link:** https://www.ommenlinea.org
@@ -1761,7 +1761,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpiada Nacional Escolar de Matemática (ONEM), Peru
 
 - **Type:** competitions · **Value:** Free; sponsor prizes for top four per level
-- **Deadline:** Est. 2027 — Jul 8
+- **Deadline:** Est. Jul 8, 2027
 - **Who can apply:** Students in grades 1 to 5 of secondary school (public and private) in Peru; the school-stage exam took place on Jul 8 in 2026.
 - **Where:** Latin America
 - **Link:** https://www.gob.pe/institucion/minedu/campa%C3%B1as/64318-xx-olimpiada-nacional-escolar-de-matematicas-onem
@@ -1769,7 +1769,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpíada Brasileira de Astronomia e Astronáutica (OBA) and Rocket Olympiad (OBAFOG)
 
 - **Type:** competitions · **Value:** School pays a share of certificate postage; medals
-- **Deadline:** Est. 2027 — May 1
+- **Deadline:** Est. May 1, 2027
 - **Who can apply:** Students from the first year of primary school to the last year of secondary school in Brazil, registered by their school (2026 student registration closed May 1).
 - **Where:** Latin America
 - **Link:** https://www.oba.org.br
@@ -1777,7 +1777,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpíada Brasileira de Informática (OBI)
 
 - **Type:** competitions · **Value:** Free
-- **Deadline:** Est. 2027 — Jun 8
+- **Deadline:** Est. Jun 8, 2027
 - **Who can apply:** Students from the 4th year of primary school through the first year of university in Brazil, registered by their school; level depends on school year.
 - **Where:** Latin America
 - **Link:** https://olimpiada.ic.unicamp.br
@@ -1785,7 +1785,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpíada Brasileira de Robótica (OBR)
 
 - **Type:** competitions · **Value:** Free to enter; medals
-- **Deadline:** Est. 2027 — Apr 30
+- **Deadline:** Est. Apr 30, 2027
 - **Who can apply:** Students in public or private primary, secondary or integrated technical schools in Brazil, registered by a teacher or guardian (practical track registration closed Apr 30 in 2026; theory track Jun 12).
 - **Where:** Latin America
 - **Link:** https://obr.robocup.org.br
@@ -1793,7 +1793,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Olimpíada Nacional de Ciências (ONC)
 
 - **Type:** competitions · **Value:** Free; medals
-- **Deadline:** Est. 2027 — Aug 24
+- **Deadline:** Est. Aug 24, 2027
 - **Who can apply:** Primary and secondary school students in Brazil, registered through the official site (2026 registration ran until Aug 24).
 - **Where:** Latin America
 - **Link:** https://www.onciencias.org
@@ -1801,7 +1801,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Prime Minister's National Youth Awards for Excellence (Jamaica)
 
 - **Type:** competitions · **Value:** Recognition award (no cash amount stated)
-- **Deadline:** Est. 2027 — Nov 30
+- **Deadline:** Est. Nov 30, 2027
 - **Who can apply:** Jamaican nationals aged 15 to 29, living in Jamaica or abroad, with outstanding achievement in their category (the 2023 nomination deadline was Nov 30).
 - **Where:** Latin America · open to international students
 - **Link:** https://moey.gov.jm/pms-national-youth-awards-nomination-form/
@@ -1843,7 +1843,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Berkeley Economic Review High School Essay Contest
 
 - **Type:** competitions · **Value:** Publication in Equilibrium magazine
-- **Deadline:** Est. 2027 — Mar 14
+- **Deadline:** Est. Mar 14, 2027
 - **Who can apply:** High school students, including graduates who have not started university; international students may submit; single-author essays only. The 2026 deadline was Mar 14, 2026.
 - **Where:** Open worldwide, Online · open to international students
 - **Link:** https://econreview.studentorg.berkeley.edu/high-school-essay
@@ -1851,7 +1851,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Bocconi Summer School for High School Students
 
 - **Type:** summer programs · **Value:** €2,700 (housing extra, about €1,600 for two weeks)
-- **Deadline:** Est. 2027 — Apr 9
+- **Deadline:** Est. Apr 9, 2027
 - **Who can apply:** Students in their third-to-last or second-to-last year of high school, in Italy or abroad, who have turned 15 by the program start; places fill on a first-come basis (2026 closed on April 9 and sold out).
 - **Where:** Bocconi University, Milan · open to international students
 - **Link:** https://www.unibocconi.it/en/programs/summer-school/high-school-students/info-and-applying
@@ -1859,7 +1859,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Boston University High School Honors
 
 - **Type:** summer programs · **Value:** Fee not yet posted ($75 application fee; limited aid)
-- **Deadline:** Est. 2027 — Mar (not yet announced)
+- **Deadline:** Est. Mar 2027 (not yet announced)
 - **Who can apply:** Students entering their junior or senior year; juniors should be in Honors or AP courses. Applications open Dec 15, 2026. International students are not eligible for aid.
 - **Where:** Boston University, Boston, MA · open to international students
 - **Link:** https://www.bu.edu/summer/high-school-programs/high-school-honors/how-to-apply/
@@ -1923,7 +1923,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### CUHK Summer Institute (Pre-University)
 
 - **Type:** summer programs · **Value:** Paid program (2026 non-local total HK$9,650–14,830 for two courses incl. accommodation; merit awards available)
-- **Deadline:** Est. 2027 — Apr 10
+- **Deadline:** Est. Apr 10, 2027
 - **Who can apply:** Students aged 16 or over, mainly Secondary 5 / Grade 11 / Year 12 or equivalent applying to university in 2028; Secondary 4 students may apply with lower priority. Date is the 2026 non-local deadline.
 - **Where:** The Chinese University of Hong Kong, Sha Tin, Hong Kong · open to international students
 - **Link:** https://www.summer.cuhk.edu.hk/
@@ -1939,7 +1939,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Girl Up Global Teen Advisor Program
 
 - **Type:** volunteering · **Value:** Free
-- **Deadline:** Est. 2027 — Aug 1
+- **Deadline:** Est. Aug 1, 2027
 - **Who can apply:** Girl Up leaders up to age 19 who are fluent in English and have prior experience with Girl Up programming such as a club or camp. The 2026 deadline was Aug 1, 2026; cohort ran Sept 2026 to Aug 2027.
 - **Where:** Open worldwide · open to international students
 - **Link:** https://girlup.org/?p=18559
@@ -1947,7 +1947,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Hampshire College Summer Studies in Mathematics (HCSSiM)
 
 - **Type:** summer programs · **Value:** $7,208 (2026 fee; financial aid available)
-- **Deadline:** Est. 2027 — Apr 17
+- **Deadline:** Est. Apr 17, 2027
 - **Who can apply:** Motivated high school students interested in mathematics. 2026 applications closed April 17, 2026; the 2027 date is not yet posted.
 - **Where:** Hampshire College, Amherst, MA · open to international students
 - **Link:** https://hcssim.org/apply
@@ -1955,7 +1955,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### HiMCM (High School Mathematical Contest in Modeling)
 
 - **Type:** competitions · **Value:** $100 registration fee per team; certificates and recognition
-- **Deadline:** Est. 2027 — Nov 3
+- **Deadline:** Est. Nov 3, 2027
 - **Who can apply:** Teams of up to four students in high school grades or below, from any country; the 2026 registration deadline was Nov 4, 2026.
 - **Where:** Open worldwide, Online · open to international students
 - **Link:** https://www.comap.com/contests/himcm-midmcm
@@ -1987,7 +1987,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### IE Pre-Tracks Summer Program (IE University)
 
 - **Type:** summer programs · **Value:** Paid program (fee listed on IE admissions page)
-- **Deadline:** Est. 2027 — Jun 30
+- **Deadline:** Est. Jun 30, 2027
 - **Who can apply:** High school students graduating in 2027 or 2028 who are under 18 at the start (aimed at ages 16 and 17); places are first-come, first-served and applications close in June.
 - **Where:** Open worldwide · open to international students
 - **Link:** https://www.ie.edu/ie-summer-school/pre-university/pre-tracks/ie-pre-tracks/
@@ -2019,7 +2019,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### International Children's Peace Prize (KidsRights)
 
 - **Type:** competitions · **Value:** EUR 50,000 project fund for winner
-- **Deadline:** Est. 2027 — date not yet announced
+- **Deadline:** Est. 2027, date not yet announced
 - **Who can apply:** Nominee must be older than 12 and under 18, from any country, with a record of action for children's rights. An adult must submit the nomination with the child's consent; self-nomination is not allowed. The 2026 nominations are closed.
 - **Where:** Open worldwide · open to international students
 - **Link:** https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/who-can-be-nominated/
@@ -2043,7 +2043,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### International Youth Math Challenge (IYMC)
 
 - **Type:** competitions · **Value:** Free qualification round (EUR 13 Pre-Final fee); prizes worth over $1,400
-- **Deadline:** Est. 2027 — Sep 26
+- **Deadline:** Est. Sep 26, 2027
 - **Who can apply:** Current high school and university students from any country; the 2026 qualification deadline was Sep 27, 2026.
 - **Where:** Open worldwide, Online · open to international students
 - **Link:** https://iymc.info/en/
@@ -2075,7 +2075,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### KISEI Symposium (Keio Summer Program for International Students)
 
 - **Type:** summer programs · **Value:** Paid program (US$4,000 in 2026, excluding airfare and insurance)
-- **Deadline:** Est. 2027 — Mar 20
+- **Deadline:** Est. Mar 20, 2027
 - **Who can apply:** Ages 15–18 and enrolled full time as a senior high school student outside Japan; 2026 selection used an application, statement of purpose, teacher recommendation and short online interview.
 - **Where:** Keio Senior High School, Hiyoshi, Yokohama · open to international students
 - **Link:** https://www.hs.keio.ac.jp/files/2026/1/16/schoollife/Program%20Overview%20KISEI%202026.pdf
@@ -2091,7 +2091,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### NASA International Space Apps Challenge
 
 - **Type:** competitions · **Value:** Global Nominees, Finalists and Winners recognition
-- **Deadline:** Est. 2027 — Oct/Nov (2026 event was Nov 14–15)
+- **Deadline:** Est. Oct/Nov 2027 (2026 event was Nov 14–15)
 - **Who can apply:** All ages, skill levels and backgrounds are welcome; participants register online and join a local or virtual event.
 - **Where:** Open worldwide, Online · open to international students
 - **Link:** https://www.spaceappschallenge.org/
@@ -2107,7 +2107,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### NYU Shanghai AI Summer Program
 
 - **Type:** summer programs · **Value:** CNY 26,800 (2026 fee)
-- **Deadline:** Est. 2027 — Mar 15
+- **Deadline:** Est. Mar 15, 2027
 - **Who can apply:** High school students aged 15-18, any nationality (2026 criteria; 2027 details not yet announced). Two application rounds in 2026.
 - **Where:** NYU Shanghai, Pudong, Shanghai · open to international students
 - **Link:** https://shanghai.nyu.edu/node/43100
@@ -2115,7 +2115,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### PolyU Summer Institute 2027
 
 - **Type:** summer programs · **Value:** Fees to be announced by end of Jan 2027
-- **Deadline:** Est. 2027 — Mar 31
+- **Deadline:** Est. Mar 31, 2027
 - **Who can apply:** Secondary 4 and 5 students or equivalent; in 2026 non-local applicants had to apply by Mar 31 and local applicants by May 31, and 2027 dates are not yet posted.
 - **Where:** The Hong Kong Polytechnic University, Hung Hom, Hong Kong · open to international students
 - **Link:** https://www.polyu.edu.hk/summerinstitute/
@@ -2139,7 +2139,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Tsinghua University EE Summer School
 
 - **Type:** summer programs · **Value:** Free (tuition and accommodation waived)
-- **Deadline:** Est. 2027 — Apr 7
+- **Deadline:** Est. Apr 7, 2027
 - **Who can apply:** Exceptionally talented high school students with strong STEM interest, undergraduates and master's students; nomination by a Tsinghua EE partner institution, with a limited number of individual spots. Date is the 2026 deadline.
 - **Where:** Tsinghua University, Haidian, Beijing · open to international students
 - **Link:** https://www.ee.tsinghua.edu.cn/en/info/1132/2506.htm
@@ -2147,7 +2147,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Türkiye Scholarships (Undergraduate)
 
 - **Type:** scholarships · **Value:** Full scholarship (tuition, monthly stipend, accommodation and other benefits)
-- **Deadline:** Est. 2027 — Feb 20
+- **Deadline:** Est. Feb 20, 2027
 - **Who can apply:** Citizens of any country except Türkiye who are under 21, have at least 70% academic achievement (90% for medicine, dentistry and pharmacy) and graduate by the end of the application year; selected on merit.
 - **Where:** Open worldwide · open to international students
 - **Link:** https://www.turkiyeburslari.gov.tr/
@@ -2171,7 +2171,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### UWC ISAK Japan Grade 10 Admission with Need-Based Financial Assistance
 
 - **Type:** scholarships · **Value:** Need-based aid (2026–27 tuition is JPY 4,900,000)
-- **Deadline:** Est. 2027 — Dec 1
+- **Deadline:** Est. Dec 1, 2027
 - **Who can apply:** Students born Jan 2011–Dec 2012 for the current round (about to finish US Grade 9 or equivalent), any nationality; aid is need-based, not merit-based, and requires the request by the application deadline. Date is last cycle's deadline, with 2028-entry applications opening Sep 1, 2027.
 - **Where:** UWC ISAK Japan, Karuizawa · open to international students
 - **Link:** https://uwcisak.jp/admissions/
@@ -2221,7 +2221,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Big Science Competition
 
 - **Type:** competitions · **Value:** A$9.35 per student
-- **Deadline:** Est. 2027 — registration opens early 2027
+- **Deadline:** Est. 2027, registration opens early 2027
 - **Who can apply:** Students in Years 7 to 10, in Australia or overseas; entered through a school or facilitator. Held 3-14 May 2027.
 - **Where:** Online · open to international students
 - **Link:** https://www.asi.edu.au/programs/big-science-competition/
@@ -2253,7 +2253,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Foyle Young Poets of the Year Award
 
 - **Type:** competitions · **Value:** Free to enter; publication and mentoring for 15 winners
-- **Deadline:** Est. 2027 — Jul 31
+- **Deadline:** Est. Jul 31, 2027
 - **Who can apply:** Poets aged 11-17 on the closing date; open to entrants worldwide (UK entrants may submit up to 3 poems, international entrants 1), poems up to 40 lines
 - **Where:** Online · open to international students
 - **Link:** https://poetrysociety.org.uk/competitions/foyle-young-poets-of-the-year-award/
@@ -2261,7 +2261,7 @@ Collected December 9, 2026 from each program's official page. "Est." deadlines a
 ### Hack Club Stardance
 
 - **Type:** summer programs · **Value:** Free; hardware prizes
-- **Deadline:** Est. 2027 — Oct 31
+- **Deadline:** Est. Oct 31, 2027
 - **Who can apply:** Teens aged 13 to 18 anywhere in the world; no experience needed. The page lists a June 1 to October 31 run.
 - **Where:** Online · open to international students
 - **Link:** https://stardance.hackclub.com
