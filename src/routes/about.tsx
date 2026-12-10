@@ -27,8 +27,7 @@ function AboutPage() {
             <h1>Built by students, for students</h1>
             <p className="prose-lead">
               {SITE.name} finds opportunities for high school students, links each one to its
-              official page, and puts them in one place so you spend less time searching and more
-              time applying.
+              official page, and puts them all in one place.
             </p>
           </div>
           <Mascot name="pip-wave" width={150} priority className="prose-page-mascot" />
@@ -45,7 +44,8 @@ function AboutPage() {
           <h2>How we check listings</h2>
           <p>
             Before a listing goes up we check the deadline, cost and eligibility against the
-            official page. If something changes or a link breaks, tell us and we'll fix it.
+            official page. Dates we couldn't confirm are marked "Est.", so check the official page
+            before you apply. If something changes or a link breaks, tell us and we'll fix it.
           </p>
 
           <h2>Follow along</h2>
