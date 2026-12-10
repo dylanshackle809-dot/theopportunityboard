@@ -14,8 +14,8 @@ export function SiteFooter() {
             <span className="brand-name">{SITE.name}</span>
           </Link>
           <p className="footer-tag">
-            Scholarships, competitions, programs and more for high school students. Checked by hand
-            and posted daily on Instagram.
+            Scholarships, competitions, programs and more for high school students. Every listing
+            links to its official page, and new ones are posted on Instagram.
           </p>
           <div className="footer-social">
             <a

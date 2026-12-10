@@ -9,7 +9,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Last-dollar scholarship for outstanding high school seniors from low-income households, covering the full cost of attendance not met by other aid.",
     amount: "Full cost of attendance",
-    deadline: "Est. 2027 — Sep 15",
+    deadline: "Est. Sep 15, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-15",
     eligibility:
@@ -31,7 +31,7 @@ export const worldListings: Opportunity[] = [
     description:
       "College admission and scholarship process that matches high-achieving, low-income seniors with full four-year scholarships at 55 partner colleges.",
     amount: "Full 4-year scholarship (valued over $360,000)",
-    deadline: "Est. 2027 — Oct 1",
+    deadline: "Est. Oct 1, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-01",
     eligibility:
@@ -53,7 +53,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Four-year scholarships judged on scholarship, leadership and financial need; 500 national semi-finalists are chosen and the top ranked receive larger awards.",
     amount: "$4,000 to $40,000 over four years",
-    deadline: "Est. 2027 — Nov 12",
+    deadline: "Est. Nov 12, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-12",
     eligibility:
@@ -119,7 +119,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Renewable scholarship and leadership program for African American high school seniors who show academic excellence, leadership and community service.",
     amount: "$40,000",
-    deadline: "Est. 2027 — Dec 1",
+    deadline: "Est. Dec 1, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-12-01",
     eligibility:
@@ -141,7 +141,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Selects thousands of students each year as HSF Scholars, who get support services and may receive a merit scholarship based on need and available funds.",
     amount: "$500 to $5,000",
-    deadline: "Est. 2027 — Feb 15",
+    deadline: "Est. Feb 15, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-15",
     eligibility:
@@ -163,7 +163,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Science research competition for high school seniors that awards Top 300 scholars and 40 finalists who compete in Washington, D.C.",
     amount: "Up to $250,000 ($3.1M total awards)",
-    deadline: "Est. 2027 — Nov 5",
+    deadline: "Est. Nov 5, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-05",
     eligibility:
@@ -229,7 +229,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Full-ride presidential scholarship covering tuition, room, board and expenses for four years at any accredited US college, with essays and finalist interviews in Vermont.",
     amount: "Full four-year scholarship",
-    deadline: "Est. 2027 — Dec 1",
+    deadline: "Est. Dec 1, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-12-01",
     eligibility:
@@ -251,7 +251,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Audio-essay contest on a patriotic theme, judged locally, by state and nationally for scholarships; state winners get a Washington-area leadership trip.",
     amount: "Up to $35,000",
-    deadline: "Est. 2027 — Oct 31",
+    deadline: "Est. Oct 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-31",
     eligibility: "Students in grades 9-12; enter through a local VFW Post by the Oct 31 deadline",
@@ -316,7 +316,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Honors high school students in categories such as STEM, media and public service with Gold, Silver and Bronze recipients receiving a one-time grant for college or community service.",
     amount: "One-time grant (amount varies)",
-    deadline: "Est. 2027 — Nov 1",
+    deadline: "Est. Nov 1, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-01",
     eligibility:
@@ -361,7 +361,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Six-week residential STEM program at MIT with five math, science and humanities courses, lab tours and college admissions counseling. All program costs are covered except travel to MIT.",
     amount: "Free (travel not covered)",
-    deadline: "Est. 2027 — Feb (not yet announced)",
+    deadline: "Est. Feb 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-02-01",
     eligibility:
@@ -407,7 +407,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Eight-week program placing high school students in Stanford biomedical research or bioengineering teams. There is no cost to selected students and limited needs-based stipends are offered.",
     amount: "No cost if selected ($50 application fee, waivable)",
-    deadline: "Est. 2027 — late Feb",
+    deadline: "Est. 2027, late Feb",
     deadlineStatus: "est",
     deadlineSort: "2027-02-26",
     eligibility:
@@ -453,7 +453,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Six-week residential summer math program where students spend most of each day doing mathematics at Hampshire College in Massachusetts.",
     amount: "$7,208 (2026 fee; financial aid available)",
-    deadline: "Est. 2027 — Apr 17",
+    deadline: "Est. Apr 17, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-17",
     eligibility:
@@ -499,7 +499,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Six-week residential or commuter program where rising juniors and seniors take two BU undergraduate courses for up to 8 college credits, June 27 to Aug 6, 2027 (dates pending approval).",
     amount: "Fee not yet posted ($75 application fee; limited aid)",
-    deadline: "Est. 2027 — Mar (not yet announced)",
+    deadline: "Est. Mar 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility:
@@ -544,7 +544,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Students research a historical topic tied to the annual theme and present it as a paper, exhibit, documentary, performance or website. Winners at local and state contests advance to the National Contest.",
     amount: "Free to enter; national awards",
-    deadline: "Est. 2027 — varies by local affiliate",
+    deadline: "Est. 2027, varies by local affiliate",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility:
@@ -567,7 +567,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Team STEM competition with standards-based events at invitational, regional, state and national tournaments. The 2027 National Tournament is hosted by The Ohio State University.",
     amount: "Medals and trophies; team membership fees vary by state",
-    deadline: "Est. 2027 — varies by state chapter",
+    deadline: "Est. 2027, varies by state chapter",
     deadlineStatus: "est",
     deadlineSort: "2027-02-01",
     eligibility:
@@ -723,7 +723,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Public speaking contest on the US Constitution with a prepared oration and an assigned topic. Over $203,500 in college scholarships were awarded in 2026.",
     amount: "College scholarships",
-    deadline: "Est. 2027 — varies by local Legion post",
+    deadline: "Est. 2027, varies by local Legion post",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility:
@@ -745,7 +745,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Largest academic competition in the US for speech and debate, with 2027 Nationals in Phoenix, AZ on June 13-18. Students qualify through district tournaments or a last-chance qualifier.",
     amount: "Trophies and national titles",
-    deadline: "Est. 2027 — spring district tournaments",
+    deadline: "Est. 2027, spring district tournaments",
     deadlineStatus: "est",
     deadlineSort: "2027-03-31",
     eligibility:
@@ -767,7 +767,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Nationwide high school visual art competition with a winner chosen in each congressional district. Winning works are displayed for one year at the US Capitol.",
     amount: "Free to enter; Capitol display",
-    deadline: "Est. 2027 — varies by district office (spring)",
+    deadline: "Est. 2027, varies by district office (spring)",
     deadlineStatus: "est",
     deadlineSort: "2027-04-15",
     eligibility:
@@ -856,7 +856,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A paid leadership program where 15 teens work with museum staff to design programs and resources for Chicagoland youth. Meets at the museum most Saturdays.",
     amount: "Paid",
-    deadline: "Est. 2027 — Jun 30",
+    deadline: "Est. Jun 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-06-30",
     eligibility:
@@ -879,7 +879,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Summer volunteer program where teens run hands-on activities in the PlayLab and facilitate interpretive carts with specimens in Stanley Field Hall.",
     amount: "Volunteer",
-    deadline: "Est. 2027 — Feb 28",
+    deadline: "Est. Feb 28, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-28",
     eligibility:
@@ -902,7 +902,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Paid summer internship where 15 Chicagoland high schoolers join a museum scientist on a five-week research project and build digital media skills.",
     amount: "Paid ($17.25/hour)",
-    deadline: "Est. 2027 — Spring (not yet announced)",
+    deadline: "Est. Spring 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-03-31",
     eligibility:
@@ -925,7 +925,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Paid leadership and career-readiness program where Boston teens help develop gallery labels, plan teen events and promote MFA programs.",
     amount: "Paid ($15/hour)",
-    deadline: "Est. 2027 — Summer (not yet announced)",
+    deadline: "Est. Summer 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-07-31",
     eligibility:
@@ -971,7 +971,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Four-week summer program for first-year teens covering zoo careers and conservation, with a week as a camp mentor and a week as a guest naturalist.",
     amount: "$325 (summer)",
-    deadline: "Est. 2027 — applications open Jan",
+    deadline: "Est. 2027, applications open Jan",
     deadlineStatus: "est",
     deadlineSort: "2027-02-28",
     eligibility:
@@ -994,7 +994,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Urban ecology research program run by WCS with Fordham University where Bronx teens do field research in summer and fall and present findings.",
     amount: "Paid ($750 summer stipend or SYEP wage)",
-    deadline: "Est. 2027 — Late Feb",
+    deadline: "Est. Late Feb 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-28",
     eligibility:
@@ -1063,7 +1063,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Free four-year college and career prep program with weekly workshops, a summer session and a rising-senior internship, held at the Franklin Institute.",
     amount: "Free",
-    deadline: "Est. 2027 — Fall (not yet announced)",
+    deadline: "Est. Fall 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-11-15",
     eligibility:
@@ -1086,7 +1086,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Paid six-week summer internship (after one week of training) in visitor services or interpretation, with weekly professional development and ocean advocacy courses.",
     amount: "Paid",
-    deadline: "Est. 2027 — Mar/Apr (application opens March)",
+    deadline: "Est. Mar/Apr 2027 (application opens March)",
     deadlineStatus: "est",
     deadlineSort: "2027-04-15",
     eligibility:
@@ -1109,7 +1109,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Free after-school and summer programs where NYC teens make art with contemporary artists and explore arts careers; graduates can apply for paid YI Leaders roles.",
     amount: "Free (paid for YI Leaders)",
-    deadline: "Est. 2027 — Summer (not yet announced)",
+    deadline: "Est. Summer 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-06-01",
     eligibility:
@@ -1132,7 +1132,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Paid summer internship at the Getty Center and Getty Villa where teens research artworks and lead gallery tours. Lunch and transportation are provided.",
     amount: "Paid (stipend)",
-    deadline: "Est. 2027 — Feb/Mar (opens early Feb)",
+    deadline: "Est. Feb/Mar 2027 (opens early Feb)",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility:
@@ -1155,7 +1155,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Paid museum employment where ten Boyle Heights teens develop a marine science project for museum guests, in spring Saturdays and a six-week summer session.",
     amount: "Paid",
-    deadline: "Est. 2027 — Feb/Mar (application opens Feb)",
+    deadline: "Est. Feb/Mar 2027 (application opens Feb)",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility:
@@ -1201,7 +1201,7 @@ export const worldListings: Opportunity[] = [
     description:
       "City-run paid summer program: ages 14–15 do paid project-based learning, ages 16–24 get paid summer jobs. Participants are chosen by lottery.",
     amount: "Paid",
-    deadline: "Est. 2027 — Mar 13",
+    deadline: "Est. Mar 13, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-13",
     eligibility:
@@ -1228,7 +1228,7 @@ export const worldListings: Opportunity[] = [
     description:
       "DC government program that places District youth in subsidized summer jobs in the private and government sectors.",
     amount: "Paid",
-    deadline: "Est. 2027 — Mar",
+    deadline: "Est. Mar 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility:
@@ -1251,7 +1251,7 @@ export const worldListings: Opportunity[] = [
     description:
       "City of Boston paid summer and school-year jobs placing youth with city agencies and community organizations. Applications run through the futureBOS portal.",
     amount: "Paid",
-    deadline: "Est. 2027 — Spring (not yet announced)",
+    deadline: "Est. Spring 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-04-15",
     eligibility:
@@ -1274,7 +1274,7 @@ export const worldListings: Opportunity[] = [
     description:
       "City of Chicago youth employment program with summer jobs, internships and training, plus a year-round Chicago Youth Service Corps.",
     amount: "Paid",
-    deadline: "Est. 2027 — Spring/Summer (not yet announced)",
+    deadline: "Est. 2027, Spring/Summer (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-06-01",
     eligibility:
@@ -1297,7 +1297,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Philadelphia youth program offering paid internships, service learning and project-based learning, with a stipend for participation.",
     amount: "Paid (stipend)",
-    deadline: "Est. 2027 — Spring (not yet announced)",
+    deadline: "Est. Spring 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-05-01",
     eligibility:
@@ -1320,7 +1320,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Nine-month, four-tier urban agriculture and environmental education program for teens, with a reimbursement of $600–$800 (Tier 4 earns $17/hour).",
     amount: "Stipend ($600–$800)",
-    deadline: "Est. 2027 — Dec 4",
+    deadline: "Est. Dec 4, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-12-04",
     eligibility:
@@ -1366,7 +1366,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Six-week summer program at the main hospital with workshops, hospitality volunteer duties and a group project, minimum 50 service hours.",
     amount: "Volunteer",
-    deadline: "Est. 2027 — Spring (2027 dates to be determined)",
+    deadline: "Est. Spring 2027 (2027 dates to be determined)",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility:
@@ -1389,7 +1389,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Two-day summer learn-and-serve program with service projects, a healthcare career panel and interactive trainings, ending in a certificate of participation.",
     amount: "Volunteer",
-    deadline: "Est. 2027 — Apr 9",
+    deadline: "Est. Apr 9, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-09",
     eligibility:
@@ -1458,7 +1458,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Summer and academic-year internships at the Museum of Science for high school students, with authentic work experience and professional skills training.",
     amount: "Varies by posting",
-    deadline: "Est. 2027 — Spring (summer postings Feb/Mar)",
+    deadline: "Est. Spring 2027 (summer postings Feb/Mar)",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility:
@@ -1547,7 +1547,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Grants for youth-led projects that address Sustainable Development Goal challenges, with funding levels from EUR 500 to EUR 5,000 plus capacity-building support. Individuals, informal groups and registered youth-led organisations can apply.",
     amount: "EUR 500 to EUR 5,000 grant",
-    deadline: "Est. 2027 — Mar 31",
+    deadline: "Est. Mar 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-31",
     eligibility:
@@ -1656,7 +1656,7 @@ export const worldListings: Opportunity[] = [
     description:
       "An annual prize for a young changemaker who stands up for children's rights. The winner receives a EUR 50,000 project fund, a study and care fund and a global platform; all eligible nominees are invited to State of Youth.",
     amount: "EUR 50,000 project fund for winner",
-    deadline: "Est. 2027 — date not yet announced",
+    deadline: "Est. 2027, date not yet announced",
     deadlineStatus: "est",
     deadlineSort: "2027-06-30",
     eligibility:
@@ -1724,7 +1724,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A free five-day residential at Nottingham with academic, social and personal development activities. Completers may be eligible for an enhanced contextual offer and the Nottingham Potential Bursary (currently £1,000 per year, under review for 2027 entry).",
     amount: "Free",
-    deadline: "Est. 2027 — Mar 5",
+    deadline: "Est. Mar 5, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-05",
     eligibility:
@@ -1747,7 +1747,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A free five-day subject-specific residential in Cambridge with teaching from academics, mock supervisions and student-life activities, plus online guidance before and after. Cambridge has said 2027 details will be posted in January 2027 and that its applications have closed earlier than other partners.",
     amount: "Free",
-    deadline: "Est. 2027 — Feb",
+    deadline: "Est. Feb 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-15",
     eligibility:
@@ -1770,7 +1770,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A free four-day residential (20-23 July 2027) at Sheffield with a choice of Biosciences, Law, Management and Economics, or Philosophy, Politics and Economics strands. Applications for 2027 are not yet open.",
     amount: "Free",
-    deadline: "Est. 2027 — Mar",
+    deadline: "Est. Mar 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-05",
     eligibility:
@@ -1793,7 +1793,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A free four-day residential at Warwick with taught academic sessions by subject stream, student ambassadors and campus activities. The 2026 edition ran 28-31 July; 2027 dates are not yet published.",
     amount: "Free",
-    deadline: "Est. 2027 — Mar",
+    deadline: "Est. Mar 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-06",
     eligibility:
@@ -1816,7 +1816,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A free summer school with one online day followed by a three-night residential, with academic sessions in four subject streams and undergraduate mentors. Completing the Academic Skills module can count toward an adjusted offer.",
     amount: "Free",
-    deadline: "Est. 2027 — early Mar",
+    deadline: "Est. 2027, early Mar",
     deadlineStatus: "est",
     deadlineSort: "2027-03-05",
     eligibility:
@@ -1839,7 +1839,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Free residential and virtual summer schools that let Year 12 students try a degree-level subject at Surrey. Part of the Surrey Scholars outreach programme.",
     amount: "Free",
-    deadline: "Est. 2027 — Mar 29",
+    deadline: "Est. Mar 29, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-29",
     eligibility:
@@ -1862,7 +1862,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A free international poetry competition run by The Poetry Society. The top 15 winners are published in a print anthology and receive a mentoring package; 85 commended poets are published online.",
     amount: "Free to enter; publication and mentoring for 15 winners",
-    deadline: "Est. 2027 — Jul 31",
+    deadline: "Est. Jul 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-07-31",
     eligibility:
@@ -1906,7 +1906,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A 90-minute multiple-choice maths challenge sat in school; high scorers are invited to the British Mathematical Olympiad Round 1. The 2026 sitting was 7 October 2026.",
     amount: "£16 per pack of 10 papers (paid by school)",
-    deadline: "Est. 2027 — Sep 15 (school entry)",
+    deadline: "Est. Sep 15, 2027 (school entry)",
     deadlineStatus: "est",
     deadlineSort: "2027-09-15",
     eligibility:
@@ -1928,7 +1928,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A 2.5-hour, five-problem olympiad for girls and young women, sat in school. The 2026 sitting was 22 September 2026; entry is at the school's discretion.",
     amount: "2 free entries per school, then £25 each",
-    deadline: "Est. 2027 — Sep",
+    deadline: "Est. Sep 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-01",
     eligibility:
@@ -1972,7 +1972,7 @@ export const worldListings: Opportunity[] = [
     description:
       "An online computational-thinking challenge of interactive puzzle tasks, run each November by the Raspberry Pi Foundation. Every participant gets a certificate, with extra certificates for school and national performance.",
     amount: "Free",
-    deadline: "Est. 2027 — Nov",
+    deadline: "Est. Nov 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-01",
     eligibility:
@@ -2195,7 +2195,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Two-week English-language AI pre-college course at NYU Shanghai covering maths for AI, Python, PyTorch and machine learning, with a final project. The 2026 edition has ended; the next edition is yet to be announced.",
     amount: "CNY 26,800 (2026 fee)",
-    deadline: "Est. 2027 — Mar 15",
+    deadline: "Est. Mar 15, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility:
@@ -2218,7 +2218,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Two-week project-based summer programme at Plaksha University in India with tracks in biology, data science/economics and robotics, ending in a demo day. 2027 dates are May 23-Jun 6.",
     amount: "₹1,12,000 + GST",
-    deadline: "Est. 2027 — Feb 22 (Round 1)",
+    deadline: "Est. Feb 22, 2027 (Round 1)",
     deadlineStatus: "est",
     deadlineSort: "2027-02-22",
     eligibility:
@@ -2286,7 +2286,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Singapore Ministry of Education scholarship for students from ASEAN countries to study in selected Singapore secondary schools or junior colleges. The 2026 round has closed; MOE says the next window opens in 2027.",
     amount: "Scholarship (MOE-funded; amount on MOE page)",
-    deadline: "Est. 2027 — Jan to May (varies by country)",
+    deadline: "Est. Jan 2027 to May (varies by country)",
     deadlineStatus: "est",
     deadlineSort: "2027-03-31",
     eligibility:
@@ -2375,7 +2375,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A 50-minute online science competition with real-life contexts, set at four paper levels for Years 7 to 10. Students get a certificate showing their performance; some Australian students are invited into ASI extension programs.",
     amount: "A$9.35 per student",
-    deadline: "Est. 2027 — registration opens early 2027",
+    deadline: "Est. 2027, registration opens early 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-05-03",
     eligibility:
@@ -2397,7 +2397,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Two-hour online exams in biology, chemistry, Earth and environmental science and physics for Years 7 to 10. Top students can be invited to a residential Spring School and international junior olympiads.",
     amount: "Exam fee paid via school",
-    deadline: "Est. 2027 — exams Jun 9 and 11",
+    deadline: "Est. 2027, exams Jun 9 and 11",
     deadlineStatus: "est",
     deadlineSort: "2027-06-09",
     eligibility:
@@ -2419,7 +2419,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Two-hour online qualifying exams in four sciences. High scorers are invited to the ASO Summer School and can be selected for Australia's teams at the International Science Olympiads.",
     amount: "A$22 per exam (2026 fee)",
-    deadline: "Est. 2027 — exams Jul 26-29",
+    deadline: "Est. 2027, exams Jul 26-29",
     deadlineStatus: "est",
     deadlineSort: "2027-07-26",
     eligibility:
@@ -2441,7 +2441,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A two-round maths problem-solving contest: a two-week take-home paper from June, then an invitation-only three-hour exam. Results feed into the NZ training camp and IMO team selection.",
     amount: "No registration needed",
-    deadline: "Est. 2027 — Round 1 in Jun-Jul",
+    deadline: "Est. 2027, Round 1 in Jun-Jul",
     deadlineStatus: "est",
     deadlineSort: "2027-07-15",
     eligibility:
@@ -2463,7 +2463,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A three-hour programming contest with six problems, solved in C, C++, Python or Java. Strong results lead to invitation-only training with the Australian Maths Trust and a chance at the International Olympiad in Informatics team.",
     amount: "Check AMT site for fee",
-    deadline: "Est. 2027 — held in August",
+    deadline: "Est. 2027, held in August",
     deadlineStatus: "est",
     deadlineSort: "2027-08-15",
     eligibility:
@@ -2485,7 +2485,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A youth-led leadership and advocacy program in Western Australia that ends with a camp where bills are debated in the real State Parliament. Passed bills go to the Government and Opposition.",
     amount: "Free",
-    deadline: "Est. 2027 — Feb 19",
+    deadline: "Est. Feb 19, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-19",
     eligibility:
@@ -2530,7 +2530,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A NZ$5,000 scholarship for school leavers who plan to study Computer Science or Software Engineering full-time at the University of Waikato.",
     amount: "NZ$5,000",
-    deadline: "Est. 2027 — Aug 31",
+    deadline: "Est. Aug 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-08-31",
     eligibility:
@@ -2574,7 +2574,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A multi-year fellowship for young African entrepreneurs already running a real business or project, with funding, coaching and a network. Applying is free.",
     amount: "Funding and coaching (no application fee)",
-    deadline: "Est. 2027 — Nov 17",
+    deadline: "Est. Nov 17, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-17",
     eligibility:
@@ -2623,7 +2623,7 @@ export const worldListings: Opportunity[] = [
     description:
       "South Africa's largest school science fair. Learners enter projects at district Expos and regional fairs; top projects go to the Eskom Expo International Science Fair and can represent South Africa abroad.",
     amount: "Prizes and travel awards",
-    deadline: "Est. 2027 — May 31",
+    deadline: "Est. May 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-05-31",
     eligibility:
@@ -2668,7 +2668,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A science and technology fair held each year in Novo Hamburgo, Brazil, billed as the largest in Latin America, with research projects from early years through high school and technical courses.",
     amount: "Prizes (see site)",
-    deadline: "Est. 2027 — Jul 31",
+    deadline: "Est. Jul 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-07-31",
     eligibility:
@@ -2690,7 +2690,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Brazil's national school maths olympiad: a first-phase test of objective questions followed by a second phase for top scorers, with medals and scholarship programs for winners.",
     amount: "Free for public schools; fee for private schools",
-    deadline: "Est. 2027 — Mar 16",
+    deadline: "Est. Mar 16, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-16",
     eligibility:
@@ -2712,7 +2712,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Mexico's national maths olympiad, run through state committees. Top students represent Mexico at the International and Iberoamerican Mathematical Olympiads.",
     amount: "See state call",
-    deadline: "Est. 2027 — varies by state",
+    deadline: "Est. 2027, varies by state",
     deadlineStatus: "est",
     deadlineSort: "2027-04-30",
     eligibility:
@@ -2734,7 +2734,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Germany's national youth research competition, held in regional, state and federal rounds. Students submit and present their own research projects in biology, chemistry, physics, technology, mathematics/computer science, geo/space science and work environment.",
     amount: "Prizes and special awards (see official page)",
-    deadline: "Est. 2027 — Nov 30",
+    deadline: "Est. Nov 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-30",
     eligibility:
@@ -2778,7 +2778,7 @@ export const worldListings: Opportunity[] = [
     description:
       "German national informatics competition with three rounds, starting each year on 1 September. Participants solve programming and algorithm tasks, and the best are used to select the German team for the International Olympiad in Informatics.",
     amount: "Free; winners are usually admitted to the Studienstiftung",
-    deadline: "Est. 2027 — Nov 22",
+    deadline: "Est. Nov 22, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-22",
     eligibility:
@@ -2822,7 +2822,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Free residential academy for pupils in grades 9 and 10 where participants explore careers and skills, and meet role models who describe the skills they use at work. The 2026 edition ran for eight days in Mengerskirchen.",
     amount: "Free (travel not covered)",
-    deadline: "Est. 2027 — May 18",
+    deadline: "Est. May 18, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-05-18",
     eligibility:
@@ -2844,7 +2844,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Free two-week residential academy where pupils work in teams on projects in areas such as climate protection, artificial intelligence, music production or theatre. In 2026 it was held in Velbert and Waren (Müritz).",
     amount: "Free (travel not covered)",
-    deadline: "Est. 2027 — May 18",
+    deadline: "Est. May 18, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-05-18",
     eligibility:
@@ -2910,7 +2910,7 @@ export const worldListings: Opportunity[] = [
     description:
       "German selection competition for the International Physics Olympiad, in four rounds. Round 1 is a take-home set of four problems solved individually, followed by a school exam and further rounds.",
     amount: "Free",
-    deadline: "Est. 2027 — Sep 7",
+    deadline: "Est. Sep 7, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-07",
     eligibility:
@@ -2932,7 +2932,7 @@ export const worldListings: Opportunity[] = [
     description:
       "German selection competition for the International Chemistry Olympiad with four rounds. Round 1 is a take-home assignment solved individually and marked by a teacher, followed by further written and practical rounds.",
     amount: "Free",
-    deadline: "Est. 2027 — Sep 7",
+    deadline: "Est. Sep 7, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-07",
     eligibility:
@@ -2954,7 +2954,7 @@ export const worldListings: Opportunity[] = [
     description:
       "German selection competition for the International Biology Olympiad. Round 1 consists of open biology problems, three of them done as take-home work, followed by a school exam and rounds at the IPN in Kiel.",
     amount: "Free",
-    deadline: "Est. 2027 — Sep 25",
+    deadline: "Est. Sep 25, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-25",
     eligibility:
@@ -2998,7 +2998,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Online computer science challenge held in two weeks each November, with tasks that need no prior knowledge. Students work alone, in pairs or as a class, and certificates and prizes are sent in January.",
     amount: "Free",
-    deadline: "Est. 2027 — Nov 8",
+    deadline: "Est. Nov 8, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-08",
     eligibility:
@@ -3042,7 +3042,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Scholarship from the German Bundestag for a one-year exchange in the USA with a host family and a US high school. Each participant is sponsored by a member of the Bundestag.",
     amount: "Bundestag scholarship for a one-year USA exchange (costs covered per official page)",
-    deadline: "Est. 2027 — Sep 11",
+    deadline: "Est. Sep 11, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-11",
     eligibility:
@@ -3064,7 +3064,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Austrian innovation competition run by Austria Wirtschaftsservice. Teams submit projects in six categories: design and creation, engineering, entrepreneurship, ICT and digital, science, and sustainability.",
     amount: "Cash prizes and bonuses (amounts not listed)",
-    deadline: "Est. 2027 — Nov 30",
+    deadline: "Est. Nov 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-30",
     eligibility:
@@ -3086,7 +3086,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Swiss national science competition run by the Swiss Youth Research Foundation for nearly 50 years. Participants present a methodical scientific project with posters, exhibits or video to a jury at a final in April.",
     amount: "Cash prizes and special prizes",
-    deadline: "Est. 2027 — Oct 9",
+    deadline: "Est. Oct 9, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-09",
     eligibility:
@@ -3108,7 +3108,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Swiss informatics olympiad that starts with a 35-minute online quiz of logic and algorithm questions, followed by a second round and workshops for the best. Offered in English, German, French and Italian.",
     amount: "No fee listed",
-    deadline: "Est. 2027 — Sep 25",
+    deadline: "Est. Sep 25, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-25",
     eligibility:
@@ -3218,7 +3218,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Belgian informatics olympiad with online qualification rounds from December to February, followed by a quarter-final, semi-final and national final. Contestants compete by age group and the best are considered for the international team.",
     amount: "No fee listed",
-    deadline: "Est. 2027 — Nov 22",
+    deadline: "Est. Nov 22, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-22",
     eligibility:
@@ -3328,7 +3328,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Travel grant for a solo study trip abroad of at least 31 days between June and October. Recipients research a self-chosen topic, keep a travel journal and write a study report; about 100 grants are awarded each year.",
     amount: "Up to €900",
-    deadline: "Est. 2027 — Feb 15",
+    deadline: "Est. Feb 15, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-15",
     eligibility:
@@ -3394,7 +3394,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A European Parliament and Charlemagne Prize Foundation award for youth projects that promote European identity, cooperation and young people's participation in democracy. Each EU country's jury picks one national winner, and a European jury chooses the three top laureates.",
     amount: "Up to €7,500 (top three get €7,500, €5,000 and €2,500)",
-    deadline: "Est. 2027 — Feb 1",
+    deadline: "Est. Feb 1, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-01",
     eligibility:
@@ -3416,7 +3416,7 @@ export const worldListings: Opportunity[] = [
     description:
       "The Turkish government's fully funded scholarship for international students to study for a bachelor's degree at a university in Türkiye. Winners are placed in a university and take a language course first where needed.",
     amount: "Full scholarship (tuition, monthly stipend, accommodation and other benefits)",
-    deadline: "Est. 2027 — Feb 20",
+    deadline: "Est. Feb 20, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-20",
     eligibility:
@@ -3438,7 +3438,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A two-week summer program at Bocconi University in Milan where students choose two labs from a list of 17, one per week, with topics such as data science, finance, game theory, machine learning and entrepreneurship. Students attend labs on campus and join extracurricular activities.",
     amount: "€2,700 (housing extra, about €1,600 for two weeks)",
-    deadline: "Est. 2027 — Apr 9",
+    deadline: "Est. Apr 9, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-09",
     eligibility:
@@ -3461,7 +3461,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Two-week summer programs in Madrid with tracks in business, law, STEM, global affairs and design, taught by IE University faculty. Students work on hands-on projects and real-world challenges in teams and present their ideas, with time also spent on the Segovia campus.",
     amount: "Paid program (fee listed on IE admissions page)",
-    deadline: "Est. 2027 — Jun 30",
+    deadline: "Est. Jun 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-06-30",
     eligibility:
@@ -3505,7 +3505,7 @@ export const worldListings: Opportunity[] = [
     description:
       "The European Commission's annual online translation contest for 17-year-old secondary school students across the EU. Students translate a text on contest day, and winners from each country travel to Brussels for an award ceremony.",
     amount: "Free; winners get a trip to Brussels",
-    deadline: "Est. 2027 — Oct 12",
+    deadline: "Est. Oct 12, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-12",
     eligibility:
@@ -3703,7 +3703,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A residential summer school at the University of Edinburgh for state-school students considering university. Participants spend several days in halls of residence trying university-level subject sessions and learning about applying to university.",
     amount: "Residential (fees not stated on page)",
-    deadline: "Est. 2027 — Mar 5",
+    deadline: "Est. Mar 5, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-05",
     eligibility:
@@ -3836,7 +3836,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A 3.5-hour olympiad of six problems needing full written solutions, and the entry point to the training and selection programme for international maths competitions. About 1,000 high scorers from the Senior Mathematical Challenge are invited to take part.",
     amount: "Free for qualifiers (£40 per discretionary entry)",
-    deadline: "Est. 2027 — Nov 17",
+    deadline: "Est. Nov 17, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-17",
     eligibility:
@@ -3858,7 +3858,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A team competition in which groups of four sixth-form students tackle varied maths activities at regional finals across the UK. High-scoring teams are invited to the National Final.",
     amount: "£50 per team (paid by school)",
-    deadline: "Est. 2027 — Oct 13",
+    deadline: "Est. Oct 13, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-13",
     eligibility:
@@ -3880,7 +3880,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A one-hour non-calculator physics problem-solving paper that is the first selection stage for the UK team for the International Physics Olympiad. It also acts as the pre-selection route into BPhO Round 1.",
     amount: "£14 per school entry",
-    deadline: "Est. 2027 — Oct 7",
+    deadline: "Est. Oct 7, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-07",
     eligibility:
@@ -4100,7 +4100,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A scholarship for students planning to study engineering, computing or technical design at A level or equivalent. Applicants are nominated by a teacher or youth leader, complete an application and online assessment, and interview with a panel of industry or education experts.",
     amount: "Scholarship (value not stated on page); £45 fee if applicable",
-    deadline: "Est. 2027 — Dec",
+    deadline: "Est. Dec 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-12-01",
     eligibility:
@@ -4122,7 +4122,7 @@ export const worldListings: Opportunity[] = [
     description:
       "An 18-month widening-participation programme for sixth-form students in London interested in studying and working in law. Participants attend events from November of Year 12 to April of Year 13, including taster lectures, university guidance and work experience.",
     amount: "Free (event expenses reimbursed)",
-    deadline: "Est. 2027 — Oct 19",
+    deadline: "Est. Oct 19, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-19",
     eligibility:
@@ -4214,7 +4214,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A multi-stage national olympiad programme in astronomy, biology, chemistry and physics run by HBCSE, leading to selection for the International Olympiads. Students sit the National Standard Examination first, then the Indian National Olympiad exams if shortlisted.",
     amount: "Rs 300 per student per subject (entry fee)",
-    deadline: "Est. 2027 — Sep 14",
+    deadline: "Est. Sep 14, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-14",
     eligibility:
@@ -4236,7 +4236,7 @@ export const worldListings: Opportunity[] = [
     description:
       "The first stage of India's mathematical olympiad pathway (IOQM, then RMO and INMO), organised by MTA(I) and HBCSE for the National Board for Higher Mathematics. Top performers go on to training camps and selection for the International Mathematical Olympiad.",
     amount: "Rs 300 entry fee (Rs 180 for KV/JNV students, 2026 cycle)",
-    deadline: "Est. 2027 — Jul 25",
+    deadline: "Est. Jul 25, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-07-25",
     eligibility:
@@ -4258,7 +4258,7 @@ export const worldListings: Opportunity[] = [
     description:
       "The National Standard Examination in Junior Science, run by the Indian Association of Physics Teachers, is the first stage of India's junior science olympiad. Students test physics, chemistry and biology up to Class 10 level.",
     amount: "Entry fee (amount in the annual brochure)",
-    deadline: "Est. 2027 — Sep 14",
+    deadline: "Est. Sep 14, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-14",
     eligibility:
@@ -4280,7 +4280,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A Government of India scheme in which schools nominate students' original ideas and innovations, with selected ideas receiving an award to build a model. Selected students go on to district and state exhibitions.",
     amount: "Rs 10,000 per selected idea",
-    deadline: "Est. 2027 — Sep 15",
+    deadline: "Est. Sep 15, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-15",
     eligibility:
@@ -4302,7 +4302,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A two-week residential programme at ISRO and Department of Space centres across India for school students who have completed Class 9. Selected students learn about space science and technology at one of nine centres.",
     amount: "No fee listed on ISRO page",
-    deadline: "Est. 2027 — Mar 31",
+    deadline: "Est. Mar 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-31",
     eligibility:
@@ -4324,7 +4324,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A scholarship from Kotak Education Foundation for students from low-income families starting Class 11. Scholars receive monthly financial support through Class 11 and 12.",
     amount: "INR 3,500 per month (INR 73,500 over 21 months)",
-    deadline: "Est. 2027 — Jun 30",
+    deadline: "Est. Jun 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-06-30",
     eligibility:
@@ -4395,7 +4395,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A TEKNOFEST technology competition in which high school teams develop projects that address human needs and present them to evaluators. Finalist teams receive transportation and accommodation support for the TEKNOFEST finals.",
     amount: "Prizes: TRY 90,000 / 80,000 / 70,000 for top three (2026)",
-    deadline: "Est. 2027 — Mar 15",
+    deadline: "Est. Mar 15, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility:
@@ -4417,7 +4417,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A TEKNOFEST competition where high school students research and present projects on climate change. Top teams win cash prizes.",
     amount: "Prizes: TRY 90,000 / 80,000 / 70,000 for top three (2026)",
-    deadline: "Est. 2027 — Mar 24",
+    deadline: "Est. Mar 24, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-24",
     eligibility:
@@ -4439,7 +4439,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A TEKNOFEST competition where high school students develop and present polar research projects, with applications handled through the TUBITAK system. Top teams win cash prizes.",
     amount: "Prizes: TRY 90,000 / 80,000 / 70,000 for top three (2026)",
-    deadline: "Est. 2027 — Mar 24",
+    deadline: "Est. Mar 24, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-24",
     eligibility:
@@ -4461,7 +4461,7 @@ export const worldListings: Opportunity[] = [
     description:
       "National programming olympiad run by the Institute of Computing at Unicamp with the Brazilian Computing Society. Students solve algorithmic problems in local, state and national phases, and the best-ranked are invited to the Semana Olímpica training week in Campinas.",
     amount: "Free",
-    deadline: "Est. 2027 — Jun 8",
+    deadline: "Est. Jun 8, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-06-08",
     eligibility:
@@ -4483,7 +4483,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Brazilian national robotics olympiad with a written theory track and a practical track in which teams build autonomous robots for rescue or artistic performance challenges. Teams compete in regional and state rounds before a national final.",
     amount: "Free to enter; medals",
-    deadline: "Est. 2027 — Apr 30",
+    deadline: "Est. Apr 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-30",
     eligibility:
@@ -4505,7 +4505,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Brazilian science olympiad organised by the Brazilian Physics Society, the Brazilian Chemistry Association, Instituto Butantan, the Brazilian Astronomical Society and Unicamp. Students take problem-solving exams in physics, chemistry, biology, astronomy, history of science and general science, and medallists receive national awards.",
     amount: "Free; medals",
-    deadline: "Est. 2027 — Aug 24",
+    deadline: "Est. Aug 24, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-08-24",
     eligibility:
@@ -4527,7 +4527,7 @@ export const worldListings: Opportunity[] = [
     description:
       "School-based Brazilian astronomy and astronautics exam, with an optional rocket-launch contest (OBAFOG) in which students build and launch water or similar rockets. Medals are awarded and top students can be invited to selection rounds for international olympiads.",
     amount: "School pays a share of certificate postage; medals",
-    deadline: "Est. 2027 — May 1",
+    deadline: "Est. May 1, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-05-01",
     eligibility:
@@ -4549,7 +4549,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Essay contest for public secondary school students on a theme set by the Senate (2027 theme: expanding women's participation in places of power). The 27 winners, one per state and the Federal District, spend a week in Brasília acting as senators, with expenses paid for them and their teacher.",
     amount: "Free; trip to Brasília with all expenses paid",
-    deadline: "Est. 2027 — Apr 30",
+    deadline: "Est. Apr 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-30",
     eligibility:
@@ -4594,7 +4594,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Colombian national mathematics olympiad run by Universidad Antonio Nariño, with qualifying, selective, semifinal and final rounds. The best students are invited to international competitions.",
     amount: "About COP 17,000 individual entry fee (2026 price); medals",
-    deadline: "Est. 2027 — Mar 18",
+    deadline: "Est. Mar 18, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-18",
     eligibility:
@@ -4616,7 +4616,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Colombian physics olympiad with a multiple-choice qualifying test on mechanics, a selective test with worked solutions, a semifinal and a final with theory and experimental parts. Diplomas, medals and special prizes go to the top students.",
     amount: "About COP 17,000 individual entry fee (2026 price); medals",
-    deadline: "Est. 2027 — Apr 13",
+    deadline: "Est. Apr 13, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-13",
     eligibility:
@@ -4638,7 +4638,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Colombian biology olympiad with multiple-choice problems on physiology, ecology and botany, then a final with theory and experimental phases in Bogotá. Top students are invited as preselected candidates for the International Biology Olympiad.",
     amount: "About COP 17,000 individual entry fee (2026 price); medals",
-    deadline: "Est. 2027 — May 13",
+    deadline: "Est. May 13, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-05-13",
     eligibility:
@@ -4660,7 +4660,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Colombian artificial intelligence olympiad that starts with logic and computational thinking and moves on to neural networks, computer vision and Python in later rounds. No prior programming is needed for the first round.",
     amount: "About COP 17,000 individual entry fee (2026 price); medals",
-    deadline: "Est. 2027 — Mar 25",
+    deadline: "Est. Mar 25, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-25",
     eligibility:
@@ -4682,7 +4682,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Programming olympiad run annually since 1990 by Universidad Antonio Nariño, in which students solve problems in a programming language across qualifying, semifinal and final rounds. The best students are invited to international events.",
     amount: "About COP 17,000 individual entry fee (2026 price); medals",
-    deadline: "Est. 2027 — Sep 7",
+    deadline: "Est. Sep 7, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-07",
     eligibility:
@@ -4731,7 +4731,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Tecnológico de Monterrey programme giving a 100 percent tuition scholarship for a full undergraduate degree to students with outstanding academic and social leadership records. The selection process includes online tests, admission to Tec, a socioeconomic study and evidence of community projects.",
     amount: "100% tuition scholarship",
-    deadline: "Est. 2027 — Feb 26",
+    deadline: "Est. Feb 26, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-26",
     eligibility:
@@ -4753,7 +4753,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Jamaican government awards, running since 1998, that recognise young people for achievement in areas such as academics, agriculture, arts and culture, entrepreneurship, science and technology, sports and community development. Nominees, including self-nominees, submit a form with proof of achievements and references and shortlisted candidates are interviewed.",
     amount: "Recognition award (no cash amount stated)",
-    deadline: "Est. 2027 — Nov 30",
+    deadline: "Est. Nov 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-30",
     eligibility:
@@ -4775,7 +4775,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Peruvian national school mathematics olympiad organised by the Ministry of Education with sponsor Aceros Arequipa. A simultaneous school exam leads to local, regional and national stages, with prizes for the top four scorers at each level in the final.",
     amount: "Free; sponsor prizes for top four per level",
-    deadline: "Est. 2027 — Jul 8",
+    deadline: "Est. Jul 8, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-07-08",
     eligibility:
@@ -4797,7 +4797,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A nine-day residential program held on university campuses in Canberra and Brisbane. Students tour science and technology facilities, join research sessions, meet industry partners and explore STEM career pathways.",
     amount: "Paid program (AUD $3,180 plus $70 application fee; scholarships available)",
-    deadline: "Est. 2027 — Jun 24",
+    deadline: "Est. Jun 24, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-06-24",
     eligibility:
@@ -4887,7 +4887,7 @@ export const worldListings: Opportunity[] = [
       "A university funding and entrepreneurship development program for South African Grade 12 learners. Fellows receive mentorship from a foundation staff member and a business mentor, an online entrepreneurship curriculum, workshops and an annual conference.",
     amount:
       "Full funding (accommodation, meals, textbooks, tutoring and monthly stipend) if household income is R1 million or less; needs-based above that",
-    deadline: "Est. 2027 — Apr 30",
+    deadline: "Est. Apr 30, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-30",
     eligibility:
@@ -4909,7 +4909,7 @@ export const worldListings: Opportunity[] = [
     description:
       "An annual South African science examination on Physical Sciences and Life Sciences that aims to identify talent. Learners write 3-hour multiple-choice papers at school.",
     amount: "R35 per learner per paper (fee relief available by letter)",
-    deadline: "Est. 2027 — Apr 10",
+    deadline: "Est. Apr 10, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-10",
     eligibility:
@@ -4931,7 +4931,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A program for academically strong girls from disadvantaged backgrounds who have finished secondary school in Kenya, Uganda or Ghana. Accepted students complete a nine-month coaching and preparation program to apply to partner schools that offer scholarships.",
     amount: "Scholarship placement support (amount not stated)",
-    deadline: "Est. 2027 — Mar 16",
+    deadline: "Est. Mar 16, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-16",
     eligibility:
@@ -4953,7 +4953,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A fully funded nine-month hybrid program for female Ghanaian senior high school students. Participants join monthly online meetings, masterclasses with scientists, career mentoring and science communication training; the top 50 attend residential mini-courses at the AIMS Ghana campus.",
     amount: "Free (fully funded; no application fee)",
-    deadline: "Est. 2027 — May 5",
+    deadline: "Est. May 5, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-05-05",
     eligibility:
@@ -4975,7 +4975,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A program that lets Year 13 students take one or two first-year University of Auckland courses while still at school. Credits can count toward a University of Auckland bachelor's degree.",
     amount: "Free first course (tuition $0 and the $60 application fee waived)",
-    deadline: "Est. 2027 — Jun 8",
+    deadline: "Est. Jun 8, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-06-08",
     eligibility:
@@ -5043,7 +5043,7 @@ export const worldListings: Opportunity[] = [
       "A leadership program in which young South Australians work in teams to develop a Youth Bill, attend a training weekend and take part in a residential Parliament Week in Adelaide. Participants debate their bills in the parliamentary chambers and elect a Youth Governor.",
     amount:
       "Paid program (AUD $550 participant fee; rural and regional travel scholarships available)",
-    deadline: "Est. 2027 — Mar 12",
+    deadline: "Est. Mar 12, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-12",
     eligibility:
@@ -5138,7 +5138,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A free, year-long remote research program in mathematics and bioinformatics for high school sophomores and juniors living in the U.S. outside the Greater Boston area. Students meet weekly online with mentors from MIT and other universities on research projects and guided reading.",
     amount: "Free",
-    deadline: "Est. 2027 — Nov 2",
+    deadline: "Est. Nov 2, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-02",
     eligibility:
@@ -5204,7 +5204,7 @@ export const worldListings: Opportunity[] = [
     description:
       "The first rounds of the U.S. Physics Team selection process run by AAPT. Students take the proctored F=ma exam, and top scorers advance to the USAPhO exam.",
     amount: "Per-school fee of $75 plus $15.50 per student (2026 rates)",
-    deadline: "Est. 2027 — Jan 21",
+    deadline: "Est. Jan 21, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-01-21",
     eligibility:
@@ -5226,7 +5226,7 @@ export const worldListings: Opportunity[] = [
     description:
       "An award for young environmental and climate leaders in North America. Winners receive a cash prize, a short film about their work, and a leadership trip, and join a network of youth leaders.",
     amount: "$3,000 cash prize plus film and trip",
-    deadline: "Est. 2027 — Mar 31",
+    deadline: "Est. Mar 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-31",
     eligibility:
@@ -5248,7 +5248,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A year-long leadership role for Girl Up members who work with the organization's team on ideas, campaigns and projects for gender equality. Advisors are chosen from existing Girl Up leaders.",
     amount: "Free",
-    deadline: "Est. 2027 — Aug 1",
+    deadline: "Est. Aug 1, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-08-01",
     eligibility:
@@ -5313,7 +5313,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A 10-week program at the Los Angeles County Museum of Art in which teens learn about museum education. Participants plan and run an art workshop together and receive a stipend.",
     amount: "Stipend (amount not stated)",
-    deadline: "Est. 2027 — Aug 21",
+    deadline: "Est. Aug 21, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-08-21",
     eligibility:
@@ -5364,7 +5364,7 @@ export const worldListings: Opportunity[] = [
     description:
       "U.S. Department of State merit-based scholarship program for language study abroad in Arabic, Mandarin Chinese, Korean or Russian, with summer (6-7 weeks) and academic-year (8-10 months) options, plus a 10-week virtual option. Students study the language and live with host families.",
     amount: "Merit-based scholarship (program costs not itemised on the page)",
-    deadline: "Est. 2027 — Nov 12",
+    deadline: "Est. Nov 12, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-12",
     eligibility:
@@ -5386,7 +5386,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Fully funded U.S. Department of State and German Bundestag scholarship for a year in Germany. Students live with a host family, attend a German high school and take language lessons; no prior German is required.",
     amount: "Fully funded scholarship",
-    deadline: "Est. 2027 — Nov 10",
+    deadline: "Est. Nov 10, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-10",
     eligibility:
@@ -5408,7 +5408,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Last-dollar scholarship for high-achieving high school seniors with financial need, applied through the Common App. Awards fund tuition, living costs, books and fees at any accredited four-year college.",
     amount: "Up to $55,000 per year",
-    deadline: "Est. 2027 — Nov 11",
+    deadline: "Est. Nov 11, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-11",
     eligibility:
@@ -5431,7 +5431,7 @@ export const worldListings: Opportunity[] = [
     description:
       "National competition for young artists in ten disciplines: classical music, dance, design, film, jazz, photography, theater, visual arts, voice and writing. Winners receive cash awards and may be invited to National YoungArts Week.",
     amount: "Awards of $250 to $10,000 ($35 application fee; waivers available)",
-    deadline: "Est. 2027 — Oct 6",
+    deadline: "Est. Oct 6, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-06",
     eligibility:
@@ -5453,7 +5453,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Six-week research program in which selected students work with Brookhaven Lab scientific, engineering and technical staff on hands-on projects. Students finish with a poster session or oral presentation.",
     amount: "No stipend listed; commuter program with no housing",
-    deadline: "Est. 2027 — Mar 20",
+    deadline: "Est. Mar 20, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-20",
     eligibility:
@@ -5476,7 +5476,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Summer research program in College of Natural Sciences labs at UT Austin, chosen on a personal essay and research interests. Participants earn three hours of UT course credit (NSC309).",
     amount: "$4,500 tuition; no housing or transport provided",
-    deadline: "Est. 2027 — Mar 15",
+    deadline: "Est. Mar 15, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility:
@@ -5592,7 +5592,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Free summer day camp on the UW Seattle campus combining demonstrations, field trips and lab work in materials science. The last days are a team-based, intensive problem-solving project.",
     amount: "Free",
-    deadline: "Est. 2027 — Mar 15",
+    deadline: "Est. Mar 15, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility:
@@ -5670,7 +5670,7 @@ export const worldListings: Opportunity[] = [
       "NASA-funded program in which interns use mission data for projects in areas such as aerospace, planetary science and remote sensing. Options include a two-week on-site stay in Austin or a virtual project, ending with a virtual science symposium.",
     amount:
       "No cost for scholarship recipients and virtual interns; $2,000 tuition if paying; travel to Austin not included unless a travel scholarship is awarded",
-    deadline: "Est. 2027 — Feb 22",
+    deadline: "Est. Feb 22, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-22",
     eligibility:
@@ -5951,7 +5951,7 @@ export const worldListings: Opportunity[] = [
     description:
       "An online mathematics competition with a Qualification Round in September, a Pre-Final Round in November and a supervised online Final in December. Students solve problem sets and submit solutions online.",
     amount: "Free qualification round (EUR 13 Pre-Final fee); prizes worth over $1,400",
-    deadline: "Est. 2027 — Sep 26",
+    deadline: "Est. Sep 26, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-26",
     eligibility:
@@ -5973,7 +5973,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A COMAP contest in which teams of up to four students model a real-world problem over a two-week window and submit a written solution paper. Teams choose one of two problems.",
     amount: "$100 registration fee per team; certificates and recognition",
-    deadline: "Est. 2027 — Nov 3",
+    deadline: "Est. Nov 3, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-11-03",
     eligibility:
@@ -6040,7 +6040,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A free online summer program from Hack Club in which teens build any technical project (websites, games, apps or hardware) and log their hours. Participants earn prizes such as Raspberry Pis and 3D printers; there are no judges or winners.",
     amount: "Free; hardware prizes",
-    deadline: "Est. 2027 — Oct 31",
+    deadline: "Est. Oct 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-10-31",
     eligibility:
@@ -6062,7 +6062,7 @@ export const worldListings: Opportunity[] = [
     description:
       "An annual essay contest run by the Berkeley Economic Review in which students answer one economics policy prompt in up to 1,000 words. Selected essays are published in the magazine Equilibrium and on its website.",
     amount: "Publication in Equilibrium magazine",
-    deadline: "Est. 2027 — Mar 14",
+    deadline: "Est. Mar 14, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-14",
     eligibility:
@@ -6106,7 +6106,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A two-day global hackathon where teams use NASA and partner space agency data to address challenges written by NASA experts, with local events worldwide. Topics include software development, astrophysics, space exploration and agriculture.",
     amount: "Global Nominees, Finalists and Winners recognition",
-    deadline: "Est. 2027 — Oct/Nov (2026 event was Nov 14–15)",
+    deadline: "Est. Oct/Nov 2027 (2026 event was Nov 14–15)",
     deadlineStatus: "est",
     deadlineSort: "2027-11-13",
     eligibility:
@@ -6248,7 +6248,7 @@ export const worldListings: Opportunity[] = [
     description:
       "The Hong Kong Polytechnic University holds a summer institute for high school students from around the world, with subject discovery courses, a new research taster track and an optional residential camp in student halls. Tentative course weeks are Jul 19–30, 2027.",
     amount: "Fees to be announced by end of Jan 2027",
-    deadline: "Est. 2027 — Mar 31",
+    deadline: "Est. Mar 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-31",
     eligibility:
@@ -6276,7 +6276,7 @@ export const worldListings: Opportunity[] = [
       "The Chinese University of Hong Kong offers a two-week summer programme for pre-university students, where participants take courses on campus and stay in university accommodation. Merit awards and early-bird discounts are available.",
     amount:
       "Paid program (2026 non-local total HK$9,650–14,830 for two courses incl. accommodation; merit awards available)",
-    deadline: "Est. 2027 — Apr 10",
+    deadline: "Est. Apr 10, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-10",
     eligibility:
@@ -6303,7 +6303,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A research competition organised by the Hong Kong Academy of Sciences in six categories: mathematics, physics, biology, chemistry, computer science, and economic and financial modeling. Participants submit a research outline and report, then defend them orally in Hong Kong, and Gold and Silver winners are nominated to the finale in Beijing.",
     amount: "Gold, Silver and Honourable Mention awards per category",
-    deadline: "Est. 2027 — Jun 11",
+    deadline: "Est. Jun 11, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-06-11",
     eligibility:
@@ -6352,7 +6352,7 @@ export const worldListings: Opportunity[] = [
     description:
       "UWC ISAK Japan is an international boarding school in Karuizawa that admits Grade 10 students into a three-year programme ending in the IB Diploma. Families can request need-based financial assistance with the application, and about 70 percent of students receive some support.",
     amount: "Need-based aid (2026–27 tuition is JPY 4,900,000)",
-    deadline: "Est. 2027 — Dec 1",
+    deadline: "Est. Dec 1, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-12-01",
     eligibility:
@@ -6375,7 +6375,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A one-week programme at Keio Senior High School in Yokohama where international and Keio students share research and views in morning seminars. Afternoons are cultural activities, including city tours, a Kamakura trip and a homestay.",
     amount: "Paid program (US$4,000 in 2026, excluding airfare and insurance)",
-    deadline: "Est. 2027 — Mar 20",
+    deadline: "Est. Mar 20, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-20",
     eligibility:
@@ -6421,7 +6421,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A two-week programme in Beijing run by Tsinghua's Department of Electronic Engineering, with lectures, labs, workshops and cultural visits; the 2026 theme was AI for urban sustainability. Tuition and accommodation are waived for accepted students.",
     amount: "Free (tuition and accommodation waived)",
-    deadline: "Est. 2027 — Apr 7",
+    deadline: "Est. Apr 7, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-07",
     eligibility:
