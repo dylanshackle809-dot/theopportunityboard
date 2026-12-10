@@ -7,7 +7,7 @@ export const SITE = {
   shortName: "Opportunity Board",
   tagline: "Find opportunities that fit you",
   description:
-    "Scholarships, competitions, summer programs, internships, volunteering and grants for high school students, plus real profiles of admitted students to learn from. Checked by hand and updated often.",
+    "Scholarships, competitions, summer programs, internships, volunteering and grants for high school students, plus real profiles of admitted students to learn from. Every listing links to its official page, and estimated dates are marked.",
   url: "https://theopportunityboard.org",
   instagramHandle: "@theoppboard",
   instagramUrl: "https://www.instagram.com/theoppboard/",
