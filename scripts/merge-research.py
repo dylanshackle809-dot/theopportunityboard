@@ -39,6 +39,7 @@ DROP_IN = {("online", "Foyle Young Poets of the Year Award"),
 FIX = {
     "Technion Ignite: International High School Summer Program": {
         "amount": "Paid program (see the Technion site for 2027 fees)",
+        "description": "An English-language summer program at the Technion for international high school students with a strong science and engineering background. Participants build entrepreneurial skills and learn about current research in science and technology.",
     },
     "MITES Summer (MIT)": {"deadline": "Est. Feb 2027 (not yet announced)"},
     "Boston University High School Honors": {"deadline": "Est. Mar 2027 (not yet announced)"},
@@ -54,31 +55,29 @@ REGION_NAME = {"USA": "United States", "Canada": "Canada", "Europe": "UK, Irelan
                "International": "Open worldwide", "Remote": "Online"}
 
 MON = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)"
+SEASON = r"(?:Spring|Summer|Fall|Winter)"
 
 
 def norm_deadline(s):
     """Deadline labels without em-dashes: 'Est. 2027 — Oct 16' -> 'Est. Oct 16, 2027'."""
     m = re.fullmatch(r"Est\.\s*(\d{4}) — (.+)", s)
-    if m:
-        y, rest = m.groups()
-        ms = re.fullmatch(rf"({MON}/{MON})( \(.*\))?", rest)
-        if ms:
-            return f"Est. {ms.group(1)} {y}{ms.group(2) or ''}"
-        mm = re.fullmatch(rf"({MON})( \d{{1,2}})?(.*)", rest)
-        if mm:
-            mon, day, tail = mm.groups()
-            return f"Est. {mon}{day}, {y}{tail}" if day else f"Est. {mon} {y}{tail}"
-        if re.fullmatch(rf"(Early|Late|Mid) {MON}", rest):
-            return f"Est. {rest} {y}"
-        if re.fullmatch(r"(Spring|Summer|Fall|Winter|Winter/Spring)( \(.*\))?", rest):
-            w, _, tail = rest.partition(" (")
-            return f"Est. {w} {y}" + (f" ({tail}" if tail else "")
-        lower = rest.split()[0] in ("Register", "Apply", "Intake", "Cohorts", "Season", "date")
-        return f"Est. {y}, {rest[0].lower() + rest[1:] if lower else rest}"
-    m = re.fullmatch(r"Est\. — (.+)", s)
-    if m:
-        return f"Est. {m.group(1)}"
-    return s.replace(" — ", ", ")
+    if not m:
+        m2 = re.fullmatch(r"Est\. — (.+)", s)
+        return f"Est. {m2.group(1)}" if m2 else s.replace(" — ", ", ")
+    y, rest = m.groups()
+    core, note = rest, ""
+    mp = re.fullmatch(r"(.*?)( \([^)]*\))", rest)
+    if mp:
+        core, note = mp.groups()
+    if re.search(r"\d{4}", core):
+        return f"Est. {rest[0].upper()}{rest[1:]}"
+    if re.match(rf"(?:(?:Early|Late|Mid)[ -])?{MON}\b", core):
+        sep = ", " if re.search(r"\d", core) else " "
+        return f"Est. {core}{sep}{y}{note}"
+    if re.fullmatch(rf"{SEASON}(?:/{SEASON})?", core):
+        return f"Est. {core} {y}{note}"
+    keep = re.match(r"[A-Z]{2}", rest)
+    return f"Est. {y}, {rest if keep else rest[0].lower() + rest[1:]}"
 
 
 entries = []

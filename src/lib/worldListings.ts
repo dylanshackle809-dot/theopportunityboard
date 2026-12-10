@@ -1274,7 +1274,7 @@ export const worldListings: Opportunity[] = [
     description:
       "City of Chicago youth employment program with summer jobs, internships and training, plus a year-round Chicago Youth Service Corps.",
     amount: "Paid",
-    deadline: "Est. 2027, Spring/Summer (not yet announced)",
+    deadline: "Est. Spring/Summer 2027 (not yet announced)",
     deadlineStatus: "est",
     deadlineSort: "2027-06-01",
     eligibility:
@@ -2286,7 +2286,7 @@ export const worldListings: Opportunity[] = [
     description:
       "Singapore Ministry of Education scholarship for students from ASEAN countries to study in selected Singapore secondary schools or junior colleges. The 2026 round has closed; MOE says the next window opens in 2027.",
     amount: "Scholarship (MOE-funded; amount on MOE page)",
-    deadline: "Est. Jan 2027 to May (varies by country)",
+    deadline: "Est. Jan to May 2027 (varies by country)",
     deadlineStatus: "est",
     deadlineSort: "2027-03-31",
     eligibility:
@@ -2375,7 +2375,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A 50-minute online science competition with real-life contexts, set at four paper levels for Years 7 to 10. Students get a certificate showing their performance; some Australian students are invited into ASI extension programs.",
     amount: "A$9.35 per student",
-    deadline: "Est. 2027, registration opens early 2027",
+    deadline: "Est. Registration opens early 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-05-03",
     eligibility:
@@ -2441,7 +2441,7 @@ export const worldListings: Opportunity[] = [
     description:
       "A two-round maths problem-solving contest: a two-week take-home paper from June, then an invitation-only three-hour exam. Results feed into the NZ training camp and IMO team selection.",
     amount: "No registration needed",
-    deadline: "Est. 2027, Round 1 in Jun-Jul",
+    deadline: "Est. 2027, round 1 in Jun-Jul",
     deadlineStatus: "est",
     deadlineSort: "2027-07-15",
     eligibility:
@@ -4143,7 +4143,7 @@ export const worldListings: Opportunity[] = [
     name: "Technion Ignite: International High School Summer Program",
     category: "summer-programs",
     description:
-      "An English-language summer program at the Technion for international high school students with a strong science and engineering background. Participants build entrepreneurial skills and learn about fields at the forefront of science and technology.",
+      "An English-language summer program at the Technion for international high school students with a strong science and engineering background. Participants build entrepreneurial skills and learn about current research in science and technology.",
     amount: "Paid program (see the Technion site for 2027 fees)",
     deadline: "Feb 12, 2027",
     deadlineStatus: "open",
