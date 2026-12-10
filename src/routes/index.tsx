@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, CalendarClock, Instagram, Sparkles } from "lucide-react";
+import { ArrowRight, CalendarClock, Instagram } from "lucide-react";
 import { pageMeta, SITE } from "@/lib/site";
 import { opportunities, categories } from "@/lib/opportunities";
 import { profiles } from "@/lib/profiles";
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/")({
 const PINS: GlobePin[] = opportunities.flatMap((o) => toPin(o));
 
 const stats = [
-  { n: opportunities.length, label: "opportunities, checked by hand" },
+  { n: opportunities.length, label: "opportunities, each with an official link" },
   { n: PINS.length, label: "pinned to a real place" },
   { n: profiles.length, label: "admitted student profiles" },
   { n: partners.length, label: "student-run organizations" },
@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "How do you check listings?",
-    a: "Before a listing goes up we check the deadline, cost and eligibility against the official page. Each one says who it's for, what it costs and when it's due. If something looks wrong, tell us and we'll fix it.",
+    a: "When a listing goes up we check the deadline, cost and eligibility against the official page. Dates we couldn't confirm are marked \"Est.\", so always confirm on the official page before you apply. If something looks wrong, tell us and we'll fix it.",
   },
   {
     q: "How does Build my board pick things for me?",
@@ -97,8 +97,8 @@ function Index() {
               </span>
             </h1>
             <p className="lp-hero-sub">
-              Scholarships, competitions, summer programs and more for high school students, checked
-              by hand. Answer 8 quick questions and we'll pick three for you.
+              Scholarships, competitions, summer programs and more for high school students, each
+              linked to its official page. Answer 8 quick questions and we'll pick three for you.
             </p>
             <div className="lp-hero-actions">
               <Link to="/start" className={buttonClass("primary", "lg")}>
@@ -281,7 +281,7 @@ function Index() {
               <p>No account. Three picks, each with a reason. New deadlines land every week.</p>
               <div className="lp-cta-actions">
                 <Link to="/start" className={buttonClass("secondary", "lg", "lp-cta-btn")}>
-                  <Sparkles size={18} aria-hidden="true" /> Build my board
+                  Build my board
                 </Link>
                 <a
                   href={SITE.instagramUrl}

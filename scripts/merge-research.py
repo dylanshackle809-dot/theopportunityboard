@@ -40,8 +40,8 @@ FIX = {
     "Technion Ignite: International High School Summer Program": {
         "amount": "Paid program (see the Technion site for 2027 fees)",
     },
-    "MITES Summer (MIT)": {"deadline": "Est. 2027 — Feb (not yet announced)"},
-    "Boston University High School Honors": {"deadline": "Est. 2027 — Mar (not yet announced)"},
+    "MITES Summer (MIT)": {"deadline": "Est. Feb 2027 (not yet announced)"},
+    "Boston University High School Honors": {"deadline": "Est. Mar 2027 (not yet announced)"},
     "Regeneron Science Talent Search": {
         "international": False,
         "eligibility": "High school seniors in the US or its territories, or US citizens studying abroad, submitting an original research project",
@@ -53,6 +53,34 @@ REGION_NAME = {"USA": "United States", "Canada": "Canada", "Europe": "UK, Irelan
                "Oceania": "Australia & New Zealand", "Africa": "Africa", "LatinAmerica": "Latin America",
                "International": "Open worldwide", "Remote": "Online"}
 
+MON = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)"
+
+
+def norm_deadline(s):
+    """Deadline labels without em-dashes: 'Est. 2027 — Oct 16' -> 'Est. Oct 16, 2027'."""
+    m = re.fullmatch(r"Est\.\s*(\d{4}) — (.+)", s)
+    if m:
+        y, rest = m.groups()
+        ms = re.fullmatch(rf"({MON}/{MON})( \(.*\))?", rest)
+        if ms:
+            return f"Est. {ms.group(1)} {y}{ms.group(2) or ''}"
+        mm = re.fullmatch(rf"({MON})( \d{{1,2}})?(.*)", rest)
+        if mm:
+            mon, day, tail = mm.groups()
+            return f"Est. {mon}{day}, {y}{tail}" if day else f"Est. {mon} {y}{tail}"
+        if re.fullmatch(rf"(Early|Late|Mid) {MON}", rest):
+            return f"Est. {rest} {y}"
+        if re.fullmatch(r"(Spring|Summer|Fall|Winter|Winter/Spring)( \(.*\))?", rest):
+            w, _, tail = rest.partition(" (")
+            return f"Est. {w} {y}" + (f" ({tail}" if tail else "")
+        lower = rest.split()[0] in ("Register", "Apply", "Intake", "Cohorts", "Season", "date")
+        return f"Est. {y}, {rest[0].lower() + rest[1:] if lower else rest}"
+    m = re.fullmatch(r"Est\. — (.+)", s)
+    if m:
+        return f"Est. {m.group(1)}"
+    return s.replace(" — ", ", ")
+
+
 entries = []
 for f in FILES:
     try:
@@ -63,6 +91,10 @@ for f in FILES:
         if e["name"] in DROP or (f, e["name"]) in DROP_IN:
             continue
         e.update(FIX.get(e["name"], {}))
+        e["deadline"] = norm_deadline(e["deadline"])
+        for k in ("description", "eligibility"):
+            if isinstance(e.get(k), str):
+                e[k] = e[k].replace(" — ", ", ")
         assert re.fullmatch(r"\d{4}-\d\d-\d\d", e["deadlineSort"]), e["name"]
         assert e["deadlineStatus"] in ("open", "est", "closed")
         assert e["difficulty"] in ("Easy", "Moderate", "Competitive")

@@ -9,7 +9,7 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: pageMeta({
       title: "About",
-      description: `${SITE.name} finds scholarships, competitions, programs and more for high school students, checks each one by hand, and shares them on Instagram at ${SITE.instagramHandle}.`,
+      description: `${SITE.name} finds scholarships, competitions, programs and more for high school students, links each one to its official page, and shares them on Instagram at ${SITE.instagramHandle}.`,
     }),
   }),
   component: AboutPage,
@@ -26,8 +26,9 @@ function AboutPage() {
             <span className="eyebrow">About</span>
             <h1>Built by students, for students</h1>
             <p className="prose-lead">
-              {SITE.name} finds opportunities for high school students, checks each one by hand, and
-              puts them in one place so you spend less time searching and more time applying.
+              {SITE.name} finds opportunities for high school students, links each one to its
+              official page, and puts them in one place so you spend less time searching and more
+              time applying.
             </p>
           </div>
           <Mascot name="pip-wave" width={150} priority className="prose-page-mascot" />
