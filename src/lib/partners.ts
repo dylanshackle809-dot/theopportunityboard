@@ -67,7 +67,7 @@ export const partners: Partner[] = [
     region: "BC/Canada",
     theme: "Youth Leadership",
     description:
-      "A student-led nonprofit dedicated to empowering youth leadership and student-led initiatives. In partnership with BCI on the Open Academy Project, they help equip the next generation with STEM, business, and leadership skills.",
+      "A student-led nonprofit that supports youth leaders and student-led initiatives. In partnership with BCI on the Open Academy Project, they help equip the next generation with STEM, business, and leadership skills.",
     opportunity: "Leadership roles and volunteering",
     opportunityType: "Leadership",
     instagram: "@openmindsfnd",
@@ -172,7 +172,7 @@ export const partners: Partner[] = [
     region: "International",
     theme: "Health & Nutrition",
     description:
-      "A youth-led nonprofit making nutrition education accessible, engaging, and empowering for underserved communities. Through workshops, outreach, and service projects, their volunteers promote healthy, sustainable habits and work to close nutrition gaps.",
+      "A youth-led nonprofit making nutrition education accessible and engaging for underserved communities. Through workshops, outreach, and service projects, their volunteers promote healthy, sustainable habits and work to close nutrition gaps.",
     opportunity: "Volunteer roles and Chapter Lead positions",
     opportunityType: "Volunteering",
     instagram: "@nourishnutritionproject",
@@ -238,7 +238,7 @@ export const partners: Partner[] = [
     region: "International",
     theme: "STEM & Social Impact",
     description:
-      "A youth-led organization making STEM more accessible, engaging, and meaningful for students, with a mission to bridge STEM and social impact. Through content, outreach, and community events, they inspire curiosity and empower the next generation of innovators.",
+      "A youth-led organization making STEM more accessible, engaging, and meaningful for students, with a mission to bridge STEM and social impact. Through content, outreach, and community events, they get students curious about STEM and help them build their own projects.",
     opportunity: "Leadership and volunteer roles across PR, events, media, writing, and design",
     opportunityType: "Leadership",
     instagram: "@stempathy.id",

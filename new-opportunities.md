@@ -103,7 +103,7 @@ Collected December 10, 2026 from each program's official page. "Est." deadlines 
 ### Chicago Youth Works (formerly One Summer Chicago)
 
 - **Type:** internships · **Value:** Paid
-- **Deadline:** Est. 2027, Spring/Summer (not yet announced)
+- **Deadline:** Est. Spring/Summer 2027 (not yet announced)
 - **Who can apply:** Chicago residents aged 14–24 across the program options; see the site for each track.
 - **Where:** Chicago City Hall, Chicago
 - **Link:** https://www.chicagoyouthworks.org/
@@ -1379,7 +1379,7 @@ Collected December 10, 2026 from each program's official page. "Est." deadlines 
 ### MOE ASEAN Scholarship (Singapore)
 
 - **Type:** scholarships · **Value:** Scholarship (MOE-funded; amount on MOE page)
-- **Deadline:** Est. Jan 2027 to May (varies by country)
+- **Deadline:** Est. Jan to May 2027 (varies by country)
 - **Who can apply:** Students from Brunei, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Thailand, the Philippines, Timor-Leste or Vietnam, applying for Secondary 1, Secondary 3 or Pre-U 1 entry (level varies by country). Mailing list on MOE page.
 - **Where:** Asia & Middle East · open to international students
 - **Link:** https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarship
@@ -1533,7 +1533,7 @@ Collected December 10, 2026 from each program's official page. "Est." deadlines 
 ### New Zealand Mathematical Olympiad (NZMO)
 
 - **Type:** competitions · **Value:** No registration needed
-- **Deadline:** Est. 2027, Round 1 in Jun-Jul
+- **Deadline:** Est. 2027, round 1 in Jun-Jul
 - **Who can apply:** Any student enrolled in the New Zealand education system at secondary school level or below. Round 2 is by invitation.
 - **Where:** Australia & New Zealand
 - **Link:** https://www.mathsolympiad.org.nz/competitions/nzmo/
@@ -2221,7 +2221,7 @@ Collected December 10, 2026 from each program's official page. "Est." deadlines 
 ### Big Science Competition
 
 - **Type:** competitions · **Value:** A$9.35 per student
-- **Deadline:** Est. 2027, registration opens early 2027
+- **Deadline:** Est. Registration opens early 2027
 - **Who can apply:** Students in Years 7 to 10, in Australia or overseas; entered through a school or facilitator. Held 3-14 May 2027.
 - **Where:** Online · open to international students
 - **Link:** https://www.asi.edu.au/programs/big-science-competition/
