@@ -26,10 +26,30 @@ class Boundary extends Component<
   }
 }
 
-function Placeholder({ note }: { note?: string }) {
+function Placeholder({ note, snapshot }: { note?: string; snapshot?: boolean }) {
   return (
     <div className="globe-placeholder" aria-hidden={note ? undefined : true}>
-      <span className="globe-placeholder-ball" />
+      {snapshot ? (
+        // A picture of the hero globe's first frame (scripts/snapshot-globe.cjs),
+        // so the globe shows at first paint; the live map fades in over it.
+        // Picked by screen width, not pixel density: the map shows more labels
+        // as the globe gets bigger, so each picture matches what the map draws.
+        <picture>
+          {/* Measured: no labels below ~470px wide, continent names to ~1105px,
+              country names above (the globe's size follows the page width). */}
+          <source media="(max-width: 469px)" srcSet="/globe-hero-phone.webp" />
+          <source media="(max-width: 1104px)" srcSet="/globe-hero-tablet.webp" />
+          <img
+            className="globe-snapshot"
+            src="/globe-hero-desktop.webp"
+            alt=""
+            fetchPriority="high"
+            decoding="async"
+          />
+        </picture>
+      ) : (
+        <span className="globe-placeholder-ball" />
+      )}
       {note && <p>{note}</p>}
     </div>
   );
@@ -37,7 +57,8 @@ function Placeholder({ note }: { note?: string }) {
 
 /**
  * The globe, safe to render anywhere. On the server and until it scrolls into
- * view it is a still blue ball; then the real map loads. Without WebGL2 it
+ * view it is a still blue ball (on the home page, a picture of the globe);
+ * then the real map loads. Without WebGL2 it
  * stays a ball with a short note, and the page's other filters still work.
  */
 export function Globe(props: GlobeProps) {
@@ -92,8 +113,8 @@ export function Globe(props: GlobeProps) {
         unsupported
       ) : (
         <>
-          {/* The ball stays until the real globe has drawn, then fades (CSS). */}
-          <Placeholder />
+          {/* The ball (or the hero's snapshot) stays until the real globe has drawn, then fades (CSS). */}
+          <Placeholder snapshot={props.variant === "hero"} />
           {state === "load" && (
             <Boundary fallback={unsupported}>
               <Suspense fallback={null}>
