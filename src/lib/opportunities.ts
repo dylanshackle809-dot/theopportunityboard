@@ -87,7 +87,7 @@ const listings: Opportunity[] = [
     description:
       "Canada's most coveted undergraduate STEM scholarships. 100 awards annually across 20 partner universities for entrepreneurial-minded students pursuing science, technology, engineering or math.",
     amount: "$100,000–$120,000 over 4 years",
-    deadline: "Est. 2027, Jan 28 / Feb 18",
+    deadline: "Est. Jan 28 / Feb 18, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-01-28",
     eligibility: "Canadian citizens, graduating HS/CEGEP, STEM program, school nomination required",
@@ -108,7 +108,7 @@ const listings: Opportunity[] = [
     description:
       "Recognizes students across Canada who have demonstrated community leadership and a commitment to making their communities more inclusive and sustainable.",
     amount: "$70,000 over 4 years",
-    deadline: "Est. Sep 2027t 3 – Oct 22",
+    deadline: "Est. Sept 3 – Oct 22, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-09-03",
     eligibility:
@@ -129,7 +129,7 @@ const listings: Opportunity[] = [
     description:
       "Need-based scholarships for students who have demonstrated integrity and perseverance in overcoming adversity, with a commitment to pursuing a bachelor's degree.",
     amount: "Up to $10,000",
-    deadline: "Est. Jan 1, 2027 – Mar 31",
+    deadline: "Est. Jan 1 – Mar 31, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-01-01",
     eligibility:
@@ -192,7 +192,7 @@ const listings: Opportunity[] = [
     description:
       "Intensive summer volunteer placements at The Hospital for Sick Children. Students gain hands-on experience in Hospital Support or Child Life roles in a world-class pediatric setting.",
     amount: "Volunteer",
-    deadline: "Est. Mar 11, 2027–19",
+    deadline: "Est. Mar 11–19, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-11",
     eligibility:
@@ -274,7 +274,7 @@ const listings: Opportunity[] = [
     description:
       "Canada's premier national advanced mathematics competition. Invitation-only, proof-based exam serving as the primary qualifier for Team Canada at the IMO.",
     amount: "$2,000 gold medal + scholarships",
-    deadline: "Est. 2027, Oct / Mar",
+    deadline: "Est. Oct / Mar 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility:
@@ -296,7 +296,7 @@ const listings: Opportunity[] = [
     description:
       "Canada's largest youth STEM competition. Nearly $1 million in cash awards. Students present original research projects over a week-long national event.",
     amount: "Nearly $1M in prizes total",
-    deadline: "Est. Feb 2027–Mar",
+    deadline: "Est. Feb–Mar 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-15",
     eligibility:
@@ -318,7 +318,7 @@ const listings: Opportunity[] = [
     description:
       "The only national, Olympic-style, multi-trade and technology competition for young students and apprentices. Winners may represent Canada at WorldSkills.",
     amount: "Medals + Team Canada qualification",
-    deadline: "Est. 2027, Provincial qualifiers",
+    deadline: "Est. 2027, provincial qualifiers",
     deadlineStatus: "est",
     deadlineSort: "2027-04-01",
     eligibility: "Secondary/post-secondary in skilled trades/technology, max age 29",
@@ -338,7 +338,7 @@ const listings: Opportunity[] = [
     description:
       "Hosted by the University of Waterloo CEMC. A programming contest for secondary students. Top Senior participants are invited to the Canadian Computing Olympiad.",
     amount: "$500 gold / $200 silver + CCO invite",
-    deadline: "Est. Feb 20, 202727",
+    deadline: "Est. Feb 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-18",
     eligibility: "Canadian secondary students, born on/after July 1, 2006, Junior or Senior level",
@@ -359,7 +359,7 @@ const listings: Opportunity[] = [
     description:
       "Provincial business case competition covering marketing, finance, hospitality, and entrepreneurship. Top performers qualify for ICDC.",
     amount: "Medals + ICDC qualification",
-    deadline: "Est. Dec 20, 202726 / Feb 2027",
+    deadline: "Est. Dec 2026 / Feb 2027",
     deadlineStatus: "est",
     deadlineSort: "2026-12-12",
     eligibility:
@@ -782,7 +782,7 @@ const listings: Opportunity[] = [
     description:
       "Canada International Model United Nations, Vancouver's premier MUN conference and one of the largest in Canada. Over 1,000 participants compete in two dozen unique committees at the Sheraton Vancouver Wall Centre.",
     amount: "Awards + Best Delegate recognition",
-    deadline: "Est. 2027, registration opens May 2026",
+    deadline: "Est. Registration opens May 2026",
     deadlineStatus: "est",
     deadlineSort: "2027-02-01",
     eligibility:
@@ -804,7 +804,7 @@ const listings: Opportunity[] = [
     description:
       "Canadian High Schools Model United Nations, one of North America's largest MUN conferences, held annually in Vancouver. 22 committees covering diplomacy, security, and international policy.",
     amount: "Awards + Best Delegate recognition",
-    deadline: "Est. Apr 9, 2027–11",
+    deadline: "Est. Apr 9–11, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-09",
     eligibility:
@@ -826,7 +826,7 @@ const listings: Opportunity[] = [
     description:
       "The training-focused sister conference of CAHSMUN, held in Richmond BC. Emphasizes delegate development and accessible MUN experience with smaller committees and intensive coaching.",
     amount: "Awards + Best Delegate recognition",
-    deadline: "Est. Dec 4, 2026–6",
+    deadline: "Est. Dec 4–6, 2026",
     deadlineStatus: "est",
     deadlineSort: "2026-12-04",
     eligibility:
@@ -870,7 +870,7 @@ const listings: Opportunity[] = [
     description:
       "Canada's premier youth business conference and case competition for high school students. Includes mentorship workshops, networking with business leaders, overnight stay at the Hyatt Regency Vancouver, and a $2,000 prize for top teams.",
     amount: "$2,000 top prize + Prosper Ivey Invitational qualification",
-    deadline: "Est. Apr 25, 2027–26",
+    deadline: "Est. Apr 25–26, 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-25",
     eligibility:
@@ -892,7 +892,7 @@ const listings: Opportunity[] = [
     description:
       "Tech-centric business case competition for high school students held at UBC Sauder School of Business. Founded in 2016 to provide a technology-focused business competition experience for students in the Lower Mainland and across Canada.",
     amount: "Cash prizes + recognition",
-    deadline: "Est. Feb 20, 202727",
+    deadline: "Est. Feb 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-21",
     eligibility:
@@ -913,9 +913,9 @@ const listings: Opportunity[] = [
     name: "Enhance Vancouver",
     category: "competitions",
     description:
-      "Vancouver's premier student-led business case competition held at UBC Sauder. Founded by Vancouver high school students to transform the high school business landscape through innovative experiences.",
+      "A student-led business case competition for high school students, held at UBC Sauder in Vancouver. It was founded by Vancouver high school students.",
     amount: "Cash prizes + recognition",
-    deadline: "Est. Apr 20, 202727",
+    deadline: "Est. Apr 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-04",
     eligibility: "High school students in BC, team-based, all experience levels welcome",
@@ -936,7 +936,7 @@ const listings: Opportunity[] = [
     description:
       "Lower Mainland's first case competition with two difficulty streams, Novice and Advanced. Strong emphasis on learning and feedback sessions after the conference. Top teams qualify for the Prosper Ivey Invitational.",
     amount: "$500 Novice / $750 Advanced + Ivey Invitational qualification",
-    deadline: "Est. Nov 20, 202626",
+    deadline: "Est. Nov 2026",
     deadlineStatus: "est",
     deadlineSort: "2026-11-15",
     eligibility:
@@ -956,7 +956,7 @@ const listings: Opportunity[] = [
     name: "Envision Case Competition",
     category: "competitions",
     description:
-      "Student-led business case competition in Vancouver empowering high school students through innovation, teamwork, and real-world business challenges.",
+      "Student-led business case competition in Vancouver where high school teams work through real-world business problems.",
     amount: "Cash prizes + recognition",
     deadline: "Est. 2027, date TBA",
     deadlineStatus: "est",
@@ -979,7 +979,7 @@ const listings: Opportunity[] = [
     description:
       "Hosted by Ivey Business School at Western University. Students collaborate in teams to solve real-world business cases and present to a panel of judges. Vancouver edition held at Mulgrave School.",
     amount: "Recognition + Ivey Business School exposure",
-    deadline: "Est. Apr 20, 202727",
+    deadline: "Est. Apr 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-18",
     eligibility:
@@ -1478,7 +1478,7 @@ const listings: Opportunity[] = [
     description:
       "A neuroscience competition where students study the brain, memory, emotion, disease and more, advancing from regional bees to national and international championships.",
     amount: "$500–$1,500 + lab internship",
-    deadline: "Est. 2027, Regionals Jan–Mar",
+    deadline: "Est. 2027, regionals Jan–Mar",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility: "High school students Grades 9–12; must first win a regional Brain Bee in Canada",
@@ -1566,7 +1566,7 @@ const listings: Opportunity[] = [
     description:
       "An international varsity-style robotics competition where student teams design, build and program a robot in six weeks to compete in regional and championship events.",
     amount: "Awards + scholarship access",
-    deadline: "Est. 2027, Kickoff in January",
+    deadline: "Est. 2027, kickoff in January",
     deadlineStatus: "est",
     deadlineSort: "2027-01-10",
     eligibility: "High school students on registered teams; build and compete as a team",
@@ -1632,7 +1632,7 @@ const listings: Opportunity[] = [
     description:
       "A bilingual recitation competition for Canadian students who memorize and perform poems, advancing from classroom rounds to school and national finals.",
     amount: "Prizes for students and schools",
-    deadline: "Est. 2027, School rounds in winter",
+    deadline: "Est. 2027, school rounds in winter",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility:
@@ -1698,7 +1698,7 @@ const listings: Opportunity[] = [
     description:
       "An annual essay contest open to students under 19 with district and international awards, run through local Optimist Clubs.",
     amount: "$2,500 scholarship (top award)",
-    deadline: "Est. 2027, Varies by club",
+    deadline: "Est. 2027, varies by club",
     deadlineStatus: "est",
     deadlineSort: "2027-02-28",
     eligibility:
@@ -1720,7 +1720,7 @@ const listings: Opportunity[] = [
     description:
       "A prestigious international honour recognizing young people (9–25) for their social action and humanitarian impact, awarded through nomination.",
     amount: "Recognition (no cash award)",
-    deadline: "Est. 2027, Nomination windows",
+    deadline: "Est. 2027, nomination windows",
     deadlineStatus: "est",
     deadlineSort: "2027-05-01",
     eligibility:
@@ -1742,7 +1742,7 @@ const listings: Opportunity[] = [
     description:
       "A North American award celebrating young people who have led positive change for people and the planet, with cash prizes for top winners.",
     amount: "US$10,000 (top winners)",
-    deadline: "Est. 2027, Spring/Summer",
+    deadline: "Est. Spring/Summer 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-15",
     eligibility: "Youth ages 8–18 in Canada/US who have led a service or environmental project",
@@ -1763,7 +1763,7 @@ const listings: Opportunity[] = [
     description:
       "A global talent program for 15–17-year-olds that identifies promising young people and supports them with scholarships, mentorship and funding for life.",
     amount: "Scholarships + lifelong support",
-    deadline: "Est. 2027, Closes in winter",
+    deadline: "Est. 2027, closes in winter",
     deadlineStatus: "est",
     deadlineSort: "2027-01-31",
     eligibility: "Youth ages 15–17 worldwide who create a project addressing a community need",
@@ -1784,7 +1784,7 @@ const listings: Opportunity[] = [
     description:
       "A federal program funding paid summer job placements for young people with employers and non-profits across Canada.",
     amount: "Paid (minimum wage+)",
-    deadline: "Est. 2027, Postings in spring",
+    deadline: "Est. 2027, postings in spring",
     deadlineStatus: "est",
     deadlineSort: "2027-04-01",
     eligibility:
@@ -1829,7 +1829,7 @@ const listings: Opportunity[] = [
     description:
       "An after-school program where students launch and run a real company over a semester, learning business, finance and leadership from mentors.",
     amount: "Program (work experience)",
-    deadline: "Est. 2026, Fall cohorts",
+    deadline: "Est. 2026, fall cohorts",
     deadlineStatus: "est",
     deadlineSort: "2026-10-01",
     eligibility: "BC high school students, no experience required, mentor-supported teams",
@@ -1961,7 +1961,7 @@ const listings: Opportunity[] = [
     description:
       "An intensive summer training program and national tour for Canada's most accomplished young classical musicians, coached by professional orchestral players.",
     amount: "Tuition-free training + stipend",
-    deadline: "Est. 2027, Auditions in winter",
+    deadline: "Est. 2027, auditions in winter",
     deadlineStatus: "est",
     deadlineSort: "2027-01-31",
     eligibility: "Advanced young musicians (typically 16–28) by audition, Canadian residents",
@@ -2069,7 +2069,7 @@ const listings: Opportunity[] = [
     description:
       "Micro-grants for youth-led projects that connect and strengthen communities, from events and skill-sharing to neighbourhood improvements.",
     amount: "$50–$500",
-    deadline: "Est. 2027, Opens Mar/Apr",
+    deadline: "Est. 2027, opens Mar/Apr",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility: "BC residents ages 12–24 with a community-building project idea",
@@ -2112,7 +2112,7 @@ const listings: Opportunity[] = [
     description:
       "Grants supporting projects that help children and youth thrive, including youth-led community initiatives, funded through Canada Post's community foundation.",
     amount: "Up to $5,000 (community grants)",
-    deadline: "Est. 2027, Spring intake",
+    deadline: "Est. 2027, spring intake",
     deadlineStatus: "est",
     deadlineSort: "2027-04-15",
     eligibility: "Schools, charities and community groups serving youth in Canada",
@@ -2176,7 +2176,7 @@ const listings: Opportunity[] = [
     description:
       "A school-based program where student teams research local charities and compete to direct a $5,000 grant to the cause they find most compelling.",
     amount: "$5,000 grant to chosen charity",
-    deadline: "Est. 2027, Runs during school year",
+    deadline: "Est. 2027, runs during school year",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility: "Students at participating YPI schools across Canada, team-based",
@@ -2309,7 +2309,7 @@ const listings: Opportunity[] = [
     description:
       "A free online competitive-programming contest with four levels, open to students worldwide, that builds algorithmic problem-solving skills.",
     amount: "Recognition + promotion levels",
-    deadline: "Est. 2026, Contests Dec–Feb",
+    deadline: "Est. 2026, contests Dec–Feb",
     deadlineStatus: "est",
     deadlineSort: "2026-12-15",
     eligibility: "Pre-college students worldwide; register free and compete online",
@@ -2399,7 +2399,7 @@ const listings: Opportunity[] = [
     description:
       "A global STEM innovation-and-entrepreneurship competition where teams design an original product to solve a real-world problem, judged by experts.",
     amount: "Scholarships + trip to finals",
-    deadline: "Est. 2026, Registration opens Aug",
+    deadline: "Est. 2026, registration opens Aug",
     deadlineStatus: "est",
     deadlineSort: "2027-04-01",
     eligibility: "Teams of 2–5 students ages 13–18 in high school worldwide",
@@ -2464,7 +2464,7 @@ const listings: Opportunity[] = [
     description:
       "A free global finance competition where student teams manage a virtual portfolio for a real client and present their strategy, run by Wharton.",
     amount: "Global finale at Wharton",
-    deadline: "Est. 2026, Registration in fall",
+    deadline: "Est. 2026, registration in fall",
     deadlineStatus: "est",
     deadlineSort: "2027-02-01",
     eligibility: "Teams of 4–6 students in Grades 9–12 with a teacher advisor, worldwide",
@@ -2485,7 +2485,7 @@ const listings: Opportunity[] = [
     description:
       "A global academic team competition combining debate, writing, quizzing and collaborative challenges, advancing from regional rounds to a global final.",
     amount: "Medals + Tournament of Champions",
-    deadline: "Est. 2027, Regional rounds in spring",
+    deadline: "Est. 2027, regional rounds in spring",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility: "Students in teams of three, worldwide, junior and senior divisions",
@@ -2549,7 +2549,7 @@ const listings: Opportunity[] = [
     description:
       "A global economics and finance olympiad with national rounds leading to an international final testing economics, finance and business cases.",
     amount: "Medals + Team Canada selection",
-    deadline: "Est. 2027, National round in spring",
+    deadline: "Est. 2027, national round in spring",
     deadlineStatus: "est",
     deadlineSort: "2027-04-15",
     eligibility: "Secondary students; Canadians compete via the national selection round",
@@ -2571,7 +2571,7 @@ const listings: Opportunity[] = [
     description:
       "A collaborative debate-style competition where student teams analyze real ethical dilemmas and reason through them before judges.",
     amount: "Recognition + national event",
-    deadline: "Est. 2027, Regionals in winter",
+    deadline: "Est. 2027, regionals in winter",
     deadlineStatus: "est",
     deadlineSort: "2027-02-01",
     eligibility: "High school teams across Canada; regional then national rounds",
@@ -2592,7 +2592,7 @@ const listings: Opportunity[] = [
     description:
       "A global STEM challenge where teams design, build and race miniature CO2-powered cars while running the project like a business.",
     amount: "Awards + world finals",
-    deadline: "Est. 2027, Regional events in spring",
+    deadline: "Est. 2027, regional events in spring",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility: "Student teams ages 9–19 worldwide; regional to national to world finals",
@@ -2658,7 +2658,7 @@ const listings: Opportunity[] = [
     description:
       "A hands-on environmental-science team competition covering forestry, soils, aquatics, wildlife and a current issue, with provincial and continental levels.",
     amount: "Awards + North American final",
-    deadline: "Est. 2027, Provincial events in spring",
+    deadline: "Est. 2027, provincial events in spring",
     deadlineStatus: "est",
     deadlineSort: "2027-04-15",
     eligibility:
@@ -2681,7 +2681,7 @@ const listings: Opportunity[] = [
     description:
       "National debating championships bringing together the top student debaters from across Canada's provincial and territorial associations.",
     amount: "Recognition + national title",
-    deadline: "Est. 2027, Qualify via provincials",
+    deadline: "Est. 2027, qualify via provincials",
     deadlineStatus: "est",
     deadlineSort: "2027-04-01",
     eligibility:
@@ -2724,7 +2724,7 @@ const listings: Opportunity[] = [
     description:
       "A national program bringing young people together to lead ocean- and waterway-conservation service projects while building leadership skills.",
     amount: "Funded program (service-based)",
-    deadline: "Est. 2027, Applications in spring",
+    deadline: "Est. 2027, applications in spring",
     deadlineStatus: "est",
     deadlineSort: "2027-03-01",
     eligibility: "Canadian residents ages 18–30; travel and program costs covered",
@@ -3128,7 +3128,7 @@ const listings: Opportunity[] = [
     description:
       "Grants that help schools and youth groups plant trees and green their grounds, funding hands-on environmental and greening projects.",
     amount: "Up to $3,500",
-    deadline: "Est. 2027, Fall intake",
+    deadline: "Est. 2027, fall intake",
     deadlineStatus: "est",
     deadlineSort: "2026-10-01",
     eligibility: "Schools and youth groups across Canada with a tree-planting/greening project",
@@ -3234,7 +3234,7 @@ const listings: Opportunity[] = [
     description:
       "One of the largest and most prestigious student-run math competitions, with individual and team rounds held at Harvard and MIT.",
     amount: "Awards + recognition",
-    deadline: "Est. Nov 2026 & Feb events",
+    deadline: "Est. Nov & Feb events 2026",
     deadlineStatus: "est",
     deadlineSort: "2026-11-14",
     eligibility: "High school students worldwide competing in teams; registration by team",
@@ -4452,7 +4452,7 @@ const listings: Opportunity[] = [
     description:
       "Scholarships awarded by BC School Sports to graduating BC high school student-athletes in each of the province's athletic zones, recognizing achievement in both sport and academics.",
     amount: "Varies by zone, typically several hundred to a few thousand dollars",
-    deadline: "Est. Apr 2027–May",
+    deadline: "Est. Apr–May 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-01",
     eligibility:
@@ -5282,7 +5282,7 @@ const listings: Opportunity[] = [
     description:
       "A free case-study based leadership and business program at Western University's Ivey Business School for high school students in grades 9-11.",
     amount: "Program (free)",
-    deadline: "Est. Apr 2027–May",
+    deadline: "Est. Apr–May 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-04-01",
     eligibility: "Canadian high school students in grades 9-11",
@@ -5324,7 +5324,7 @@ const listings: Opportunity[] = [
     description:
       "An Alberta Innovates paid summer research internship placing Alberta high school students in university labs to work alongside researchers on real STEM projects.",
     amount: "Paid stipend",
-    deadline: "Est. Feb 2027–Mar",
+    deadline: "Est. Feb–Mar 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-01",
     eligibility: "Alberta high school students, typically grades 11-12",
@@ -6207,7 +6207,7 @@ const listings: Opportunity[] = [
     description:
       "Newfoundland and Labrador Housing Corporation youth and adult scholarships for residents of NLHC-subsidized housing pursuing post-secondary education, awarded across three regions.",
     amount: "$1,000 each",
-    deadline: "Est. Sep 2026t 30",
+    deadline: "Est. Sept 30, 2026",
     deadlineStatus: "est",
     deadlineSort: "2026-09-30",
     eligibility:
@@ -6506,9 +6506,9 @@ const listings: Opportunity[] = [
     name: "Jim Button Youth Grant",
     category: "grants",
     description:
-      "Youth Central grants empowering young people to lead community-impact projects in the Calgary area.",
+      "Youth Central grants that fund young people leading community projects in the Calgary area.",
     amount: "Varies",
-    deadline: "Est. 2026, Oct / Apr",
+    deadline: "Est. Oct / Apr 2026",
     deadlineStatus: "est",
     deadlineSort: "2026-10-15",
     eligibility:
@@ -6894,7 +6894,7 @@ const listings: Opportunity[] = [
     description:
       "Free global online competition from the Network for Teaching Entrepreneurship challenging young people to design solutions advancing the UN Sustainable Development Goals.",
     amount: "Free; prizes $300–$1,500",
-    deadline: "Est. 2026, Mid-Dec",
+    deadline: "Est. Mid-Dec 2026",
     deadlineStatus: "est",
     deadlineSort: "2026-12-15",
     eligibility: "Ages 5–24 (Impact League ages 13–24); solo or teams; no citizenship requirement",
@@ -6959,7 +6959,7 @@ const listings: Opportunity[] = [
     description:
       "Intensive residential research program where teams of three conduct authentic original research in astrophysics, biochemistry, genomics, synthetic chemistry or cell biology.",
     amount: "Sliding-scale fee; free for lower-income families",
-    deadline: "Est. Jan 2027–Feb",
+    deadline: "Est. Jan–Feb 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-01-25",
     eligibility:
@@ -7026,7 +7026,7 @@ const listings: Opportunity[] = [
     description:
       "Davidson Institute scholarships for students 18-and-under who have completed a 'significant piece of work' at near-college-graduate level in STEM, literature, music, philosophy or 'outside the box.'",
     amount: "$25,000, $50,000 or $100,000",
-    deadline: "Est. 2027, Mid-Feb",
+    deadline: "Est. Mid-Feb 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-02-15",
     eligibility:
@@ -7070,7 +7070,7 @@ const listings: Opportunity[] = [
     description:
       "Paid summer internship placing community-minded high schoolers with a local nonprofit, plus an all-expenses-paid leadership summit in Washington, DC.",
     amount: "Paid internship + covered summit travel",
-    deadline: "Est. 2027, Mid-Mar",
+    deadline: "Est. Mid-Mar 2027",
     deadlineStatus: "est",
     deadlineSort: "2027-03-15",
     eligibility: "High school juniors and seniors residing in an eligible US program location",
