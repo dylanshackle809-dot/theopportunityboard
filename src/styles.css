@@ -4018,6 +4018,15 @@ a.pf-chip--blue:hover {
 .lp-hero-globe .globe-placeholder-ball {
   width: 100%;
 }
+.globe-placeholder picture {
+  display: contents;
+}
+.globe-snapshot {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .lp-hero-pip {
   position: absolute;
   left: -2%;
