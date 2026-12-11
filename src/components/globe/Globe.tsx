@@ -26,10 +26,29 @@ class Boundary extends Component<
   }
 }
 
-function Placeholder({ note, snapshot }: { note?: string; snapshot?: boolean }) {
+function Placeholder({ note, snapshot }: { note?: string; snapshot?: "hero" | "dir" }) {
   return (
     <div className="globe-placeholder" aria-hidden={note ? undefined : true}>
-      {snapshot ? (
+      {snapshot === "dir" ? (
+        // The directory globe's starting view, drawn square; it is centred and
+        // sized to the panel's shorter side, as the live map's globe is.
+        // Measured: no labels below a ~415px globe, continent names to ~500px,
+        // country names above. Under 960px the panel is the page's width.
+        <picture>
+          <source media="(max-width: 464px)" srcSet="/globe-dir-small.webp" />
+          <source
+            media="(max-width: 549px), (min-width: 961px) and (max-width: 1054px)"
+            srcSet="/globe-dir-mid.webp"
+          />
+          <img
+            className="globe-snapshot globe-snapshot--dir"
+            src="/globe-dir-wide.webp"
+            alt=""
+            fetchPriority="high"
+            decoding="async"
+          />
+        </picture>
+      ) : snapshot === "hero" ? (
         // A picture of the hero globe's first frame (scripts/snapshot-globe.cjs),
         // so the globe shows at first paint; the live map fades in over it.
         // Picked by screen width, not pixel density: the map shows more labels
@@ -57,7 +76,8 @@ function Placeholder({ note, snapshot }: { note?: string; snapshot?: boolean }) 
 
 /**
  * The globe, safe to render anywhere. On the server and until it scrolls into
- * view it is a still blue ball (on the home page, a picture of the globe);
+ * view it is a picture of the globe's starting view (or a still blue ball when
+ * the page opens on a filtered view);
  * then the real map loads. Without WebGL2 it
  * stays a ball with a short note, and the page's other filters still work.
  */
@@ -114,7 +134,15 @@ export function Globe(props: GlobeProps) {
       ) : (
         <>
           {/* The ball (or the hero's snapshot) stays until the real globe has drawn, then fades (CSS). */}
-          <Placeholder snapshot={props.variant === "hero"} />
+          <Placeholder
+            snapshot={
+              props.variant === "hero"
+                ? "hero"
+                : (props.where ?? "all") === "all"
+                  ? "dir" // a picture only of the starting view; a filtered view keeps the ball
+                  : undefined
+            }
+          />
           {state === "load" && (
             <Boundary fallback={unsupported}>
               <Suspense fallback={null}>
