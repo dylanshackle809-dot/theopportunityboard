@@ -21,7 +21,7 @@
   --brand-yellow-text: #8a5a00; /* amber text on white */
   --brand-yellow-soft: #ffeb99; /* clearly yellow, never cream */
   --brand-green: #12b76a;
-  --brand-green-text: #0a7f58;
+  --brand-green-text: #0a7c56;
   --brand-green-soft: #ddf7ec;
   --brand-purple: #7c4dff;
   --brand-purple-soft: #efe9ff;
@@ -2864,6 +2864,7 @@ a.pf-chip--blue:hover {
 }
 .opps-search input {
   flex: 1;
+  align-self: stretch;
   min-width: 0;
   border: 0;
   background: none;
@@ -4638,7 +4639,7 @@ a.pf-chip--blue:hover {
 .lp-cta p {
   max-width: 30rem;
   margin: 0.75rem 0 1.4rem;
-  color: rgba(255, 255, 255, 0.92);
+  color: #fff;
   font-size: 1.05rem;
 }
 .lp-cta-actions {
@@ -5106,6 +5107,38 @@ a.pf-chip--blue:hover {
   content: "";
   position: absolute;
   inset: -5px;
+}
+
+/*
+ * Touch screens: grow small controls' tap areas toward 44x44 px (Apple HIG,
+ * accessibility.md > Mobility) without changing how they look.
+ */
+@media (pointer: coarse) {
+  .save-btn::after,
+  .share-btn::after {
+    inset: -8px;
+  }
+  .hp-social,
+  .footer-social a,
+  .lp-cats a,
+  .fchip {
+    position: relative;
+  }
+  .hp-social::after,
+  .footer-social a::after,
+  .lp-cats a::after,
+  .fchip::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+  }
+  .hp-social::after {
+    inset: -7px;
+  }
+  .footer-links a {
+    padding-block: 4px;
+    margin-block: -4px;
+  }
 }
 
 /* ------------------------------------------------------------------ */
