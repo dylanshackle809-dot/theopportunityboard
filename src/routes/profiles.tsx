@@ -109,7 +109,7 @@ const hasUsAcceptance = (p: Profile) =>
   p.acceptedSchoolIds.some((id) => schoolById[id]?.country === "US");
 
 /** Profiles shown before "Show all". */
-const PREVIEW = 8;
+const PREVIEW = 12;
 
 const PROFILE_SORT_LABELS: Record<string, string> = {
   featured: "Featured",

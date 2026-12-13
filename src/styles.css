@@ -3811,9 +3811,9 @@ a.pf-chip--blue:hover {
 }
 .opps-globe {
   position: relative;
-  /* Near-square and never taller than the window, so the whole globe stays in view. */
-  height: min(calc(100vh - 170px), 660px);
-  min-height: 460px;
+  /* Tall, but never taller than the window, so the whole globe stays in view. */
+  height: min(calc(100vh - 110px), 860px);
+  min-height: 560px;
   overflow: hidden;
   border: 1px solid var(--border-color);
   border-radius: 28px;
@@ -3877,7 +3877,7 @@ a.pf-chip--blue:hover {
     position: static;
   }
   .opps-globe {
-    height: 68vh;
+    height: 80vh;
   }
 }
 
@@ -4026,6 +4026,13 @@ a.pf-chip--blue:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+/* Fills the whole panel (a grid row's height can fall short of it), with the
+   square picture centred, as the live globe is. */
+.globe-snapshot.globe-snapshot--dir {
+  position: absolute;
+  inset: 0;
+  object-fit: contain;
 }
 .lp-hero-pip {
   position: absolute;
